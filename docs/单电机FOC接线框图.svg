@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',Helvetica,Arial,sans-serif">
+  <defs>
+    <marker id="aBlue" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto">
+      <path d="M0,0 L11,4.5 L0,9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="aGreen" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto">
+      <path d="M0,0 L11,4.5 L0,9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="aOrange" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto">
+      <path d="M0,0 L11,4.5 L0,9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="aGray" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto">
+      <path d="M0,0 L11,4.5 L0,9 z" fill="#475569"/>
+    </marker>
+    <marker id="aGrayS" markerWidth="11" markerHeight="9" refX="2" refY="4.5" orient="auto">
+      <path d="M11,0 L0,4.5 L11,9 z" fill="#475569"/>
+    </marker>
+    <marker id="aPurple" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto">
+      <path d="M0,0 L11,4.5 L0,9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="aPurpleS" markerWidth="11" markerHeight="9" refX="2" refY="4.5" orient="auto">
+      <path d="M11,0 L0,4.5 L11,9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="aDark" markerWidth="11" markerHeight="9" refX="9" refY="4.5" orient="auto">
+      <path d="M0,0 L11,4.5 L0,9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="1440" height="900" fill="#ffffff"/>
+
+  <!-- ============ 标题 ============ -->
+  <text x="720" y="44" text-anchor="middle" font-size="23" font-weight="700" fill="#0f172a">单电机 FOC 接线框图</text>
+  <text x="720" y="72" text-anchor="middle" font-size="13.5" fill="#64748b">STM32F407ZGT6　·　SimpleFOC mini V2（DRV8316C）　·　无刷电机 + Hall</text>
+
+  <!-- ============ STM32 主控 ============ -->
+  <rect x="340" y="250" width="300" height="400" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="490" y="300" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">STM32F407ZGT6</text>
+  <line x1="358" y1="318" x2="622" y2="318" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g font-size="12.5" fill="#1e293b">
+    <text x="362" y="345">TIM1　PWM 40 kHz → IN1/IN2/IN3</text>
+    <text x="362" y="378">TIM3　Hall 捕获 → 电角度 / 转速</text>
+    <text x="362" y="411">ADC1　三相电流采样（注入组）</text>
+    <text x="362" y="444">TIM6　10 kHz 控制节拍</text>
+    <text x="362" y="477">GPIO　PE0 使能 / PE3 故障</text>
+    <text x="362" y="510">USART6　调试串口 115200</text>
+  </g>
+  <line x1="358" y1="530" x2="622" y2="530" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="490" y="562" text-anchor="middle" font-size="13" font-weight="600" fill="#1d4ed8">速度环 → 电流环 → SVPWM</text>
+  <text x="490" y="594" text-anchor="middle" font-size="11.5" fill="#64748b">10 kHz　双环 PI　中点注入</text>
+
+  <!-- ============ 驱动板 ============ -->
+  <rect x="800" y="250" width="220" height="400" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="910" y="296" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">SimpleFOC mini V2</text>
+  <text x="910" y="316" text-anchor="middle" font-size="11.5" fill="#64748b">DRV8316C</text>
+  <line x1="816" y1="332" x2="1004" y2="332" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g font-size="11.5" fill="#1e293b">
+    <text x="816" y="358">IN1 IN2 IN3　PWM 输入</text>
+    <text x="816" y="388">M1 M2 M3　电机输出</text>
+    <text x="816" y="418">SOA SOB SOC　电流输出</text>
+    <text x="816" y="470">nSLEEP　片选使能</text>
+    <text x="816" y="500">FLT　故障输出</text>
+    <text x="816" y="530">VREF 3.3 V ／ GND</text>
+  </g>
+  <line x1="816" y1="552" x2="1004" y2="552" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="910" y="582" text-anchor="middle" font-size="11" fill="#64748b">8~35 V　3 A 连续</text>
+  <text x="910" y="604" text-anchor="middle" font-size="11" fill="#b45309">3PWM 模式，不能六步换相</text>
+
+  <!-- ============ 电机 ============ -->
+  <rect x="1200" y="300" width="180" height="220" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="1290" y="342" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">无刷电机</text>
+  <text x="1290" y="362" text-anchor="middle" font-size="11" fill="#64748b">ECU22032H18-S001</text>
+  <line x1="1216" y1="375" x2="1364" y2="375" stroke="#cbd5e1" stroke-width="1.5"/>
+  <g font-size="12" fill="#1e293b" text-anchor="middle">
+    <text x="1290" y="402">U / V / W 三相</text>
+    <text x="1290" y="430">Hall 蓝 / 紫 / 灰</text>
+  </g>
+  <text x="1290" y="462" text-anchor="middle" font-size="11" fill="#64748b">18 V　14750 rpm</text>
+  <text x="1290" y="484" text-anchor="middle" font-size="11" fill="#64748b">1 对极　Kt 9.68 mNm/A</text>
+
+  <!-- ============ USB-TTL ============ -->
+  <rect x="40" y="390" width="140" height="90" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="110" y="422" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">USB-TTL</text>
+  <text x="110" y="445" text-anchor="middle" font-size="11" fill="#64748b">115200 8N1</text>
+  <text x="110" y="464" text-anchor="middle" font-size="11" fill="#64748b">接电脑调试</text>
+
+  <!-- ============ PWM：STM32 → 驱动板 ============ -->
+  <g stroke="#2563eb" stroke-width="2" fill="none">
+    <line x1="640" y1="320" x2="796" y2="320" marker-end="url(#aBlue)"/>
+    <line x1="640" y1="350" x2="796" y2="350" marker-end="url(#aBlue)"/>
+    <line x1="640" y1="380" x2="796" y2="380" marker-end="url(#aBlue)"/>
+  </g>
+  <g font-size="11" fill="#2563eb" text-anchor="middle">
+    <text x="720" y="313">PE9 → IN1</text>
+    <text x="720" y="343">PE13 → IN2</text>
+    <text x="720" y="373">PE11 → IN3</text>
+  </g>
+  <text x="720" y="403" text-anchor="middle" font-size="10.5" fill="#2563eb" opacity="0.85">PWM 40 kHz 中心对齐</text>
+
+  <!-- ============ 三相输出：驱动板 → 电机 ============ -->
+  <g stroke="#334155" stroke-width="2" fill="none">
+    <line x1="1020" y1="352" x2="1196" y2="352" marker-end="url(#aDark)"/>
+    <line x1="1020" y1="382" x2="1196" y2="382" marker-end="url(#aDark)"/>
+    <line x1="1020" y1="412" x2="1196" y2="412" marker-end="url(#aDark)"/>
+  </g>
+  <g font-size="10.5" fill="#334155" text-anchor="middle">
+    <text x="1108" y="346">M1 → U</text>
+    <text x="1108" y="376">M2 → V</text>
+    <text x="1108" y="406">M3 → W</text>
+  </g>
+
+  <!-- ============ Hall：电机 → STM32 ============ -->
+  <g stroke="#16a34a" stroke-width="2" fill="none" stroke-linejoin="round">
+    <path d="M1250,300 L1250,150 L470,150 L470,246" marker-end="url(#aGreen)"/>
+    <path d="M1280,300 L1280,175 L485,175 L485,246" marker-end="url(#aGreen)"/>
+    <path d="M1310,300 L1310,200 L500,200 L500,246" marker-end="url(#aGreen)"/>
+  </g>
+  <text x="900" y="138" text-anchor="middle" font-size="11.5" fill="#15803d">Hall 蓝 → PA6　紫 → PA7　灰 → PB0　（TIM3 XOR 捕获）</text>
+
+  <!-- ============ 电流采样：驱动板 → STM32 ============ -->
+  <g stroke="#ea580c" stroke-width="2" fill="none" stroke-linejoin="round">
+    <path d="M870,650 L870,760 L470,760 L470,654" marker-end="url(#aOrange)"/>
+    <path d="M900,650 L900,745 L485,745 L485,654" marker-end="url(#aOrange)"/>
+    <path d="M930,650 L930,730 L500,730 L500,654" marker-end="url(#aOrange)"/>
+  </g>
+  <text x="700" y="790" text-anchor="middle" font-size="11.5" fill="#c2410c">SOA → PC0　SOB → PC1　SOC → PC2　（ADC1 注入组）</text>
+
+  <!-- ============ nSLEEP ============ -->
+  <line x1="640" y1="490" x2="796" y2="490" stroke="#475569" stroke-width="2" marker-end="url(#aGray)"/>
+  <text x="720" y="483" text-anchor="middle" font-size="11" fill="#475569">PE0 → nSLEEP</text>
+
+  <!-- ============ FLT 故障 ============ -->
+  <line x1="800" y1="560" x2="644" y2="560" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aDark)"/>
+  <text x="722" y="553" text-anchor="middle" font-size="11" fill="#dc2626">FLT → PE3（裸焊盘，需飞线）</text>
+
+  <!-- ============ 串口 ============ -->
+  <line x1="180" y1="437" x2="336" y2="437" stroke="#7c3aed" stroke-width="2"
+        marker-start="url(#aPurpleS)" marker-end="url(#aPurple)"/>
+  <text x="258" y="430" text-anchor="middle" font-size="10.5" fill="#6d28d9">USART6</text>
+  <text x="258" y="462" text-anchor="middle" font-size="10.5" fill="#6d28d9">PC6 / PC7</text>
+
+  <!-- ============ 图例 ============ -->
+  <g font-size="11" fill="#475569">
+    <line x1="60" y1="700" x2="100" y2="700" stroke="#2563eb" stroke-width="2"/>
+    <text x="108" y="704">PWM 输出</text>
+    <line x1="60" y1="726" x2="100" y2="726" stroke="#16a34a" stroke-width="2"/>
+    <text x="108" y="730">Hall 反馈</text>
+    <line x1="60" y1="752" x2="100" y2="752" stroke="#ea580c" stroke-width="2"/>
+    <text x="108" y="756">电流采样</text>
+    <line x1="60" y1="778" x2="100" y2="778" stroke="#7c3aed" stroke-width="2"/>
+    <text x="108" y="782">串口通信</text>
+  </g>
+
+  <!-- ============ 注释 ============ -->
+  <line x1="40" y1="822" x2="1400" y2="822" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g font-size="11.5" fill="#64748b">
+    <text x="40" y="846">注 1：nSLEEP 必须拉高到 3.3 V，驱动板才会工作；悬空或接地电机不动。</text>
+    <text x="40" y="866">注 2：FLT 在 V2 板上只引到一个丝印为“FLT”的裸焊盘，不在排针上，要用必须自己焊飞线到 PE3。</text>
+    <text x="40" y="886">注 3：VREF 接 3.3 V；驱动板 GND 与 STM32 必须共地；SOA/SOB/SOC 建议串 330 Ω + 22 pF 到 ADC。</text>
+  </g>
+</svg>

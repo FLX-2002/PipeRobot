@@ -1,0 +1,7 @@
+﻿.easyeda/
+.claude/
+资料/
+Antigravity.lnk
+hardware/*/work/
+*.zip
+__pycache__/
