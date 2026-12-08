@@ -1,0 +1,69 @@
+{
+  "lineIds": [
+    "02c47a3964705a35",
+    "0685e88a934b9fd0",
+    "0fea2eb4bcd4d27d",
+    "109fc41ea496c6e2",
+    "1428f13151f86f86",
+    "2a28a5c3682b2cb6",
+    "2c14ac1116f3337f",
+    "2c8ce3fc1c601abc",
+    "2f8e8342243bc3a0",
+    "38813f6cd9f3bee4",
+    "3da4ef215ab0b5a4",
+    "5758e0a2b9584a15",
+    "5cff4170f62905b1",
+    "5faaf3050c054d0e",
+    "628719c8fcfb24a9",
+    "7d107d3851c88894",
+    "8d623508346966d5",
+    "8f7a9808a4e91409",
+    "988ed650567de8fd",
+    "98cdab85ac45fbef",
+    "a0d493b61cd61edc",
+    "a9e5f237662bb651",
+    "b551a6fc4789c2d2",
+    "bb5b76da1896ef93",
+    "c11f046d1b2f237c",
+    "c6b5088762ce6924",
+    "c96eb28ab5609705",
+    "cdce3db28bbb8207",
+    "d27f83de4c373d4f",
+    "d4984b37fb2f6864",
+    "d4a8b1e53fcb2dce",
+    "dadfc88e09df8873",
+    "db4753d1dc8bb418",
+    "dc96327d2be8dc11",
+    "edfd4bb628286fe0",
+    "f39284ad0e5faed9"
+  ],
+  "viaIds": [
+    "49028b62eac4d770",
+    "997c04f31e0ec61a",
+    "af810e891a93c939",
+    "e94ca3127348fd9e",
+    "f3a55798a76813e3"
+  ],
+  "stillFailed": [
+    [
+      "HALL3_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_W_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_U_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_U_C",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_V_C",
+      "comp 1 unrouted"
+    ]
+  ]
+}

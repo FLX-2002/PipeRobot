@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "v2_close_pass4",
+    "doc": "bd72e44179f90a0c"
+  },
+  "defaults": {
+    "timeoutSec": 30,
+    "retry": 1
+  },
+  "steps": [
+    {
+      "id": "del4",
+      "action": "pcb.route.delete",
+      "payload": {
+        "primitiveIds": [
+          "9a16756ed03938ac",
+          "10dfc3c620c9bf1e",
+          "593cc8d0fbabaaeb",
+          "a2e0250d629c4e51"
+        ]
+      }
+    },
+    {
+      "id": "p4l1",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3015.0,
+        "startY": 710.0,
+        "endX": 3000.0,
+        "endY": 725.0,
+        "lineWidth": 7.5,
+        "net": "MODE_C"
+      }
+    },
+    {
+      "id": "p4l2",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3000.0,
+        "startY": 725.0,
+        "endX": 3000.0,
+        "endY": 775.0,
+        "lineWidth": 7.5,
+        "net": "MODE_C"
+      }
+    },
+    {
+      "id": "p4l3",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3000.0,
+        "startY": 775.0,
+        "endX": 3015.0,
+        "endY": 790.0,
+        "lineWidth": 7.5,
+        "net": "MODE_C"
+      }
+    },
+    {
+      "id": "p4l4",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3210.0,
+        "startY": 1515.0,
+        "endX": 3170.0,
+        "endY": 1560.0,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "p4l5",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3170.0,
+        "startY": 1560.0,
+        "endX": 3185.0,
+        "endY": 1570.0,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "p4l6",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3185.0,
+        "startY": 1570.0,
+        "endX": 3165.0,
+        "endY": 1570.0,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    }
+  ]
+}

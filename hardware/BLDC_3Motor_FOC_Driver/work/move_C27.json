@@ -1,0 +1,26 @@
+{
+  "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+  "documentUuid": "689fe382153e54f6",
+  "primitiveId": "11f0e8c3fa5ed330",
+  "x": 846,
+  "y": 275,
+  "expected": {
+    "AlignMode": null,
+    "Bold": false,
+    "Color": null,
+    "FillColor": null,
+    "FontName": null,
+    "FontSize": 6.75,
+    "Italic": false,
+    "Key": "Designator",
+    "KeyVisible": false,
+    "ParentPrimitiveId": "1f07e9a65d60c6f6",
+    "Rotation": 0,
+    "UnderLine": false,
+    "Value": "C27",
+    "ValueVisible": true,
+    "X": 845,
+    "Y": 290,
+    "primitiveId": "11f0e8c3fa5ed330"
+  }
+}

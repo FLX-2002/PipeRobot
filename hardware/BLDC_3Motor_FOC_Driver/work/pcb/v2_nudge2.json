@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "nudge2",
+    "doc": "bd72e44179f90a0c"
+  },
+  "defaults": {
+    "timeoutSec": 30,
+    "retry": 1
+  },
+  "steps": [
+    {
+      "id": "f1_C15",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "bdee3f4e9d78f597",
+        "patch": {
+          "x": 1660.0,
+          "y": 1400.0,
+          "rotation": 270
+        }
+      }
+    },
+    {
+      "id": "f2_C25",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "ccc5376f293e570f",
+        "patch": {
+          "x": 1812.0,
+          "y": 915.0,
+          "rotation": 180
+        }
+      }
+    }
+  ]
+}

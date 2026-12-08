@@ -1,0 +1,321 @@
+{
+  "availability": {
+    "components": "available",
+    "copper": "available",
+    "footprintNonPadPrimitives": "unsupported",
+    "layers": "available",
+    "outline": "available",
+    "routedLines": "available",
+    "rules": "available",
+    "silk": "available"
+  },
+  "bytes": 991333,
+  "capture": {
+    "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "bd72e44179f90a0c",
+    "documentType": "pcb",
+    "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "startedAt": "2026-12-01T08:17:38.0494791Z",
+    "completedAt": "2026-12-01T08:17:38.6191164Z",
+    "consistency": "sequential-response-boundaries",
+    "identityVerified": true,
+    "requests": [
+      {
+        "action": "pcb.components.list",
+        "requestId": "req_12248",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.0494791Z",
+        "completedAt": "2026-12-01T08:17:38.2634413Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.2095337Z",
+        "resultSha256": "06f378a701fbb6e4196f9381ccf86b844ff09cecabab4fc31b7190b597162a39",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8628,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.outline.get",
+        "requestId": "req_12249",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.2714279Z",
+        "completedAt": "2026-12-01T08:17:38.2832253Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.282141Z",
+        "resultSha256": "6ca132a624fc16b06de292905b2662e06366b6cb851fd1e40b982efa2213b286",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8629,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_12250",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.2832253Z",
+        "completedAt": "2026-12-01T08:17:38.2892133Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.2881887Z",
+        "resultSha256": "3e1cbb7e2283b7c0baef63908866616c731413c4f78e606b35342f216a671364",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8630,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.silk.list",
+        "requestId": "req_12251",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.2892133Z",
+        "completedAt": "2026-12-01T08:17:38.3821735Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.3577064Z",
+        "resultSha256": "a4c2213933e14aafb7a6df32816fbab893f6b350be4574523928bb9f24f84dc2",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8631,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.drc.rules",
+        "requestId": "req_12252",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.3853578Z",
+        "completedAt": "2026-12-01T08:17:38.3919633Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.3909384Z",
+        "resultSha256": "ce389e9f7c3001d61acce8f668c48dfe8b68aea62baf93e7097fd99d5c38a49b",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8632,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.layers.list",
+        "requestId": "req_12253",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.3924802Z",
+        "completedAt": "2026-12-01T08:17:38.4612517Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.4564458Z",
+        "resultSha256": "fcfcf83a0eb81089930d28a0f892dac2ac2d8c19486146c2901b66bcd748e258",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8633,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_12254",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.4617677Z",
+        "completedAt": "2026-12-01T08:17:38.5056831Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.5051783Z",
+        "resultSha256": "3e1cbb7e2283b7c0baef63908866616c731413c4f78e606b35342f216a671364",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8634,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.via.list",
+        "requestId": "req_12255",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.5056831Z",
+        "completedAt": "2026-12-01T08:17:38.5203405Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.5197293Z",
+        "resultSha256": "3ebdd5ba8869fde231f904ec153c60513572e2fa13fe0b2f9349ca0b8ae8aece",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8635,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.pour.list",
+        "requestId": "req_12256",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.5203405Z",
+        "completedAt": "2026-12-01T08:17:38.5993189Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.5987988Z",
+        "resultSha256": "450c1cb71382370ba8aaffcab65e3f244b157175ee7fdae5ee286b048694be4d",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8636,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.poured.list",
+        "requestId": "req_12257",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.5993189Z",
+        "completedAt": "2026-12-01T08:17:38.6044519Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.6039369Z",
+        "resultSha256": "99bf61aee1b2bb697d7f52221cb28c641915e092d295d3aa1bbf1a59ba48b4fe",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8637,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.region.list",
+        "requestId": "req_12258",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.6044519Z",
+        "completedAt": "2026-12-01T08:17:38.612886Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.6123684Z",
+        "resultSha256": "f858a9032a00adb1e2dfffb8d72dc83cfa3c090279c9dbf7324ce67aa2452a78",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8638,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.fill.list",
+        "requestId": "req_12259",
+        "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+        "startedAt": "2026-12-01T08:17:38.612886Z",
+        "completedAt": "2026-12-01T08:17:38.6191164Z",
+        "responseCreatedAt": "2026-12-01T08:17:38.6186002Z",
+        "resultSha256": "ea420ac52d20a751ad5c295d56b098af8035d5be42a4061b0af4d89c67f3e066",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 8639,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      }
+    ]
+  },
+  "capturedAt": "2026-12-01T08:17:38.0494791Z",
+  "kind": "pcb-dump-file",
+  "partial": null,
+  "sha256": "37c4bc8d625b919be8f5cc5d5e2ce6d4e29a6c51c67dbcf571973c0ea2e88814",
+  "snapshot": "board_r1b.json",
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "lineIds": [
+    "114764e903687e30",
+    "29278bb8fca466da",
+    "43e69df853a74546",
+    "59c85550b663ea3a",
+    "7633b2d973ef7d50",
+    "7a8670c7304dd0d2",
+    "7e67f4770efa513c",
+    "8ed8bb2d9e3a0ef6",
+    "98537c4208e6893c",
+    "ac135fbb77a0551d",
+    "b0912e9e468c5fcd",
+    "e00b7962353697a0",
+    "e8d119f132bf29fd"
+  ],
+  "viaIds": [],
+  "stillFailed": [
+    [
+      "HALL3_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "AVDD_B",
+      "comp 2 unrouted"
+    ],
+    [
+      "AVDD_B",
+      "comp 3 unrouted"
+    ]
+  ]
+}

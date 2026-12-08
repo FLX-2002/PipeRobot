@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "v2_close_pass5",
+    "doc": "bd72e44179f90a0c"
+  },
+  "defaults": {
+    "timeoutSec": 30,
+    "retry": 1
+  },
+  "steps": [
+    {
+      "id": "del_gnd_detour",
+      "action": "pcb.route.delete",
+      "payload": {
+        "primitiveIds": [
+          "c7a98a5f70de6263",
+          "a076afef7c8523e4",
+          "8e63523f53a8abcd"
+        ]
+      }
+    }
+  ]
+}

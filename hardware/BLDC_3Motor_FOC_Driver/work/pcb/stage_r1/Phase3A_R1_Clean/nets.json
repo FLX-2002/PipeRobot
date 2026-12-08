@@ -1,0 +1,1145 @@
+{
+  "count": 114,
+  "nets": [
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "GND"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "VIN_RAW"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HSE_IN"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HSE_OUT"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "NRST"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "VCAP1"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "VCAP2"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "+3V3"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "+3V3_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "VM_18V"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BUCK_SW"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BUCK_BOOT"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "+5V"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "VBUS_ADC"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BUCK_COMP_RC"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BUCK_COMP"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CP_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CPH_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CPL_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "AVDD_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "FB_BK_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOA_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOB_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOC_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CP_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CPH_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CPL_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "AVDD_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "FB_BK_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOA_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOB_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOC_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CP_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CPH_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CPL_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "AVDD_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "FB_BK_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOA_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOB_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOC_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "LED0_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "LED1_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "Q1_GATE"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "LED_5V_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "LED_3V3_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "NFAULT_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "FLT_LED_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "NFAULT_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "FLT_LED_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "NFAULT_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "FLT_LED_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "VIN_FUSED"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BOOT0_NET"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SWDIO"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SWCLK"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CAN_TERM"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CANL"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CANH"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "UART6_TX"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "UART6_RX"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MOT_U_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MOT_V_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MOT_W_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HALL1_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HALL2_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HALL3_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MOT_U_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MOT_V_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MOT_W_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HALL1_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HALL2_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HALL3_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MOT_U_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MOT_V_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 1,
+        "g": 0.5019607843137255,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MOT_W_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HALL1_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HALL2_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "HALL3_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "LED0_NET"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "LED1_NET"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BUCK_FB"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "BUCK_RT"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SW_BK_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MODE_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "DRVOFF_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "NSLEEP_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOA_DRV_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOB_DRV_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOC_DRV_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SW_BK_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MODE_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "DRVOFF_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "NSLEEP_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOA_DRV_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOB_DRV_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOC_DRV_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SW_BK_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "MODE_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "DRVOFF_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "NSLEEP_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOA_DRV_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOB_DRV_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "SOC_DRV_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PWM_U_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PWM_W_C"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PWM_U_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PWM_V_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PWM_W_B"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PWM_U_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PWM_V_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PWM_W_A"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CAN1_RX"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "CAN1_TX"
+    },
+    {
+      "color": {
+        "alpha": 1,
+        "b": 0,
+        "g": 0,
+        "r": 0
+      },
+      "length": 0,
+      "net": "PWM_V_C"
+    }
+  ]
+}

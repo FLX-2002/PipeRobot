@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "nudge_pass4",
+    "doc": "bd72e44179f90a0c"
+  },
+  "steps": [
+    {
+      "id": "rot_C106",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "0b233639c87dd1c3",
+        "patch": {
+          "x": 3166.0,
+          "y": 1980.4,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "id": "rot_C206",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "23a10b29f3ea931f",
+        "patch": {
+          "x": 3166.0,
+          "y": 1230.4,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "id": "rot_C306",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "6518de4dfd8093f2",
+        "patch": {
+          "x": 3166.0,
+          "y": 480.4,
+          "rotation": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3932 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "v2_route_1",
+    "doc": "bd72e44179f90a0c"
+  },
+  "defaults": {
+    "timeoutSec": 30,
+    "retry": 1
+  },
+  "steps": [
+    {
+      "id": "del_stubs",
+      "action": "pcb.route.delete",
+      "payload": {
+        "primitiveIds": [
+          "71e79cebac860558",
+          "86170b0221ded7c9",
+          "0adf0fbd941f54ec",
+          "eb736c05ad4dc8d8"
+        ]
+      }
+    },
+    {
+      "id": "dv1",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1785.0,
+        "y": 730.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv2",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1750.0,
+        "y": 935.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv3",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 495.0,
+        "y": 930.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "VM_18V"
+      }
+    },
+    {
+      "id": "dv4",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1090.0,
+        "y": 1405.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv5",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1305.0,
+        "y": 1405.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv6",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1915.0,
+        "y": 1555.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv7",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1960.0,
+        "y": 1845.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv8",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1905.0,
+        "y": 2010.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv9",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1465.0,
+        "y": 2450.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv10",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1305.0,
+        "y": 2480.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv11",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 875.0,
+        "y": 1970.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv12",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1805.0,
+        "y": 955.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv13",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 690.0,
+        "y": 2105.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv14",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1735.0,
+        "y": 1295.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv15",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1665.0,
+        "y": 1020.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv16",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1840.0,
+        "y": 2295.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv17",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1030.0,
+        "y": 2365.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv18",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 965.0,
+        "y": 1555.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv19",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1000.0,
+        "y": 1555.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv20",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1150.0,
+        "y": 2525.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv21",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2860.0,
+        "y": 1980.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_A"
+      }
+    },
+    {
+      "id": "dv22",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3000.0,
+        "y": 2115.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_A"
+      }
+    },
+    {
+      "id": "dv23",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2860.0,
+        "y": 1230.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_B"
+      }
+    },
+    {
+      "id": "dv24",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3000.0,
+        "y": 1365.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_B"
+      }
+    },
+    {
+      "id": "dv25",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2860.0,
+        "y": 480.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_C"
+      }
+    },
+    {
+      "id": "dv26",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3000.0,
+        "y": 615.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_C"
+      }
+    },
+    {
+      "id": "dv27",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1765.0,
+        "y": 2265.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "dv28",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3135.0,
+        "y": 2305.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "dv29",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2990.0,
+        "y": 2240.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_U_A"
+      }
+    },
+    {
+      "id": "dv30",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3175.0,
+        "y": 2270.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_U_A"
+      }
+    },
+    {
+      "id": "dv31",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2330.0,
+        "y": 1605.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_U_C"
+      }
+    },
+    {
+      "id": "dv32",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3175.0,
+        "y": 770.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_U_C"
+      }
+    },
+    {
+      "id": "dv33",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3250.0,
+        "y": 1590.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_B"
+      }
+    },
+    {
+      "id": "dv34",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3245.0,
+        "y": 1520.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_B"
+      }
+    },
+    {
+      "id": "dv35",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3200.0,
+        "y": 1640.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_B"
+      }
+    },
+    {
+      "id": "dv36",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1035.0,
+        "y": 1630.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_B"
+      }
+    },
+    {
+      "id": "dv37",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1470.0,
+        "y": 2410.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_U_B"
+      }
+    },
+    {
+      "id": "dv38",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3040.0,
+        "y": 1645.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_U_B"
+      }
+    },
+    {
+      "id": "dv39",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3250.0,
+        "y": 840.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dv40",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3245.0,
+        "y": 770.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dv41",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2505.0,
+        "y": 1115.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dv42",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1050.0,
+        "y": 1440.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dv43",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3250.0,
+        "y": 2340.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_A"
+      }
+    },
+    {
+      "id": "dv44",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3245.0,
+        "y": 2270.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_A"
+      }
+    },
+    {
+      "id": "dv45",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1765.0,
+        "y": 1795.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "dv46",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2185.0,
+        "y": 1655.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "dv47",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2720.0,
+        "y": 1350.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "dv48",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3135.0,
+        "y": 835.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "dv49",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1905.0,
+        "y": 1215.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_B"
+      }
+    },
+    {
+      "id": "dv50",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1620.0,
+        "y": 1415.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_B"
+      }
+    },
+    {
+      "id": "dv51",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2375.0,
+        "y": 1190.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_B"
+      }
+    },
+    {
+      "id": "dv52",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2170.0,
+        "y": 1415.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_B"
+      }
+    },
+    {
+      "id": "dv53",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1905.0,
+        "y": 1510.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_B"
+      }
+    },
+    {
+      "id": "dv54",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1765.0,
+        "y": 1605.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_B"
+      }
+    },
+    {
+      "id": "dv55",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1940.0,
+        "y": 1680.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_A"
+      }
+    },
+    {
+      "id": "dv56",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1585.0,
+        "y": 1655.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_A"
+      }
+    },
+    {
+      "id": "dv57",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2505.0,
+        "y": 1080.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_B"
+      }
+    },
+    {
+      "id": "dv58",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2110.0,
+        "y": 1415.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_B"
+      }
+    },
+    {
+      "id": "dv59",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1910.0,
+        "y": 1480.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_B"
+      }
+    },
+    {
+      "id": "dv60",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1845.0,
+        "y": 1525.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_B"
+      }
+    },
+    {
+      "id": "dv61",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1950.0,
+        "y": 1880.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_A"
+      }
+    },
+    {
+      "id": "dv62",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1580.0,
+        "y": 1685.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_A"
+      }
+    },
+    {
+      "id": "dv63",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1885.0,
+        "y": 1935.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dv64",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1535.0,
+        "y": 1655.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dv65",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1995.0,
+        "y": 735.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dv66",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1275.0,
+        "y": 1415.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dv67",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2005.0,
+        "y": 690.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dv68",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1785.0,
+        "y": 1415.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dv69",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1770.0,
+        "y": 1465.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dv70",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1370.0,
+        "y": 1560.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dv71",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2440.0,
+        "y": 300.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dv72",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1955.0,
+        "y": 1100.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dv73",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1905.0,
+        "y": 1150.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dv74",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1445.0,
+        "y": 1400.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dv75",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2810.0,
+        "y": 395.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dv76",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1810.0,
+        "y": 1395.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dv77",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3350.0,
+        "y": 240.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dv78",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2050.0,
+        "y": 1115.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dv79",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2050.0,
+        "y": 1190.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dv80",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1850.0,
+        "y": 1390.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dv81",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3355.0,
+        "y": 210.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dv82",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3620.0,
+        "y": 465.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dv83",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2365.0,
+        "y": 410.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dv84",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2030.0,
+        "y": 1090.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dv85",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2075.0,
+        "y": 1170.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dv86",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2075.0,
+        "y": 1280.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dv87",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2155.0,
+        "y": 1465.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dv88",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1715.0,
+        "y": 1605.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dv89",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2390.0,
+        "y": 1815.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dv90",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3485.0,
+        "y": 2025.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dv91",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2685.0,
+        "y": 350.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv92",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2725.0,
+        "y": 405.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv93",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2855.0,
+        "y": 550.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv94",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3035.0,
+        "y": 865.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv95",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3145.0,
+        "y": 875.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv96",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3490.0,
+        "y": 1220.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv97",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2345.0,
+        "y": 355.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv98",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1205.0,
+        "y": 1370.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv99",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 930.0,
+        "y": 1550.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv100",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 895.0,
+        "y": 1735.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dv101",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2870.0,
+        "y": 300.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dv102",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2910.0,
+        "y": 330.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dv103",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3040.0,
+        "y": 380.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dv104",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3570.0,
+        "y": 1275.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dv105",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2710.0,
+        "y": 330.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dv106",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1460.0,
+        "y": 1150.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dv107",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 920.0,
+        "y": 1505.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dv108",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 885.0,
+        "y": 1680.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dv109",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2755.0,
+        "y": 215.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dv110",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2950.0,
+        "y": 330.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dv111",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3080.0,
+        "y": 385.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dv112",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3575.0,
+        "y": 1220.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dv113",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2675.0,
+        "y": 210.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dv114",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1035.0,
+        "y": 1670.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dv115",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1050.0,
+        "y": 125.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "BUCK_COMP_RC"
+      }
+    },
+    {
+      "id": "dv116",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1000.0,
+        "y": 210.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "BUCK_COMP_RC"
+      }
+    },
+    {
+      "id": "dv117",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 840.0,
+        "y": 2170.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "CAN1_RX"
+      }
+    },
+    {
+      "id": "dv118",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 705.0,
+        "y": 2195.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "CAN1_RX"
+      }
+    },
+    {
+      "id": "dv119",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 845.0,
+        "y": 2140.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "CAN1_TX"
+      }
+    },
+    {
+      "id": "dv120",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 555.0,
+        "y": 2140.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "CAN1_TX"
+      }
+    },
+    {
+      "id": "dv121",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 975.0,
+        "y": 2295.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "UART6_RX"
+      }
+    },
+    {
+      "id": "dv122",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 915.0,
+        "y": 1970.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "UART6_RX"
+      }
+    },
+    {
+      "id": "dv123",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1155.0,
+        "y": 2490.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "UART6_TX"
+      }
+    },
+    {
+      "id": "dv124",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1375.0,
+        "y": 2445.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SWCLK"
+      }
+    },
+    {
+      "id": "dv125",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 915.0,
+        "y": 2270.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SWCLK"
+      }
+    },
+    {
+      "id": "dv126",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1790.0,
+        "y": 2320.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NRST"
+      }
+    },
+    {
+      "id": "dv127",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1695.0,
+        "y": 2220.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NRST"
+      }
+    },
+    {
+      "id": "dv128",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1530.0,
+        "y": 1820.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NRST"
+      }
+    },
+    {
+      "id": "dv129",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1525.0,
+        "y": 1685.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NRST"
+      }
+    },
+    {
+      "id": "dv130",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1525.0,
+        "y": 2475.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "BOOT0_NET"
+      }
+    },
+    {
+      "id": "dv131",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 875.0,
+        "y": 1710.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "BOOT0_NET"
+      }
+    },
+    {
+      "id": "dv132",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3015.0,
+        "y": 1395.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv133",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3025.0,
+        "y": 970.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv134",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3010.0,
+        "y": 885.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv135",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2965.0,
+        "y": 730.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv136",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2915.0,
+        "y": 2115.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv137",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2835.0,
+        "y": 1675.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv138",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1615.0,
+        "y": 1770.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv139",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1720.0,
+        "y": 2100.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv140",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1765.0,
+        "y": 2150.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv141",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2920.0,
+        "y": 2165.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv142",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3145.0,
+        "y": 1535.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "dv143",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3205.0,
+        "y": 1520.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "dv144",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3090.0,
+        "y": 1650.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "dv145",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3015.0,
+        "y": 1685.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "dv146",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3485.0,
+        "y": 1275.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv147",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3640.0,
+        "y": 1275.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv148",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3485.0,
+        "y": 525.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv149",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3640.0,
+        "y": 525.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dv150",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2475.0,
+        "y": 1975.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_A"
+      }
+    },
+    {
+      "id": "dv151",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2640.0,
+        "y": 2100.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_A"
+      }
+    },
+    {
+      "id": "dv152",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2840.0,
+        "y": 2100.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_A"
+      }
+    },
+    {
+      "id": "dv153",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2840.0,
+        "y": 2050.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_A"
+      }
+    },
+    {
+      "id": "dv154",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3000.0,
+        "y": 2050.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_A"
+      }
+    },
+    {
+      "id": "dv155",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3015.0,
+        "y": 2095.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_A"
+      }
+    },
+    {
+      "id": "dv156",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2390.0,
+        "y": 1135.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_B"
+      }
+    },
+    {
+      "id": "dv157",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2735.0,
+        "y": 1165.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_B"
+      }
+    },
+    {
+      "id": "dv158",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3000.0,
+        "y": 1300.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_B"
+      }
+    },
+    {
+      "id": "dv159",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3010.0,
+        "y": 1340.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_B"
+      }
+    },
+    {
+      "id": "dv160",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2440.0,
+        "y": 375.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_C"
+      }
+    },
+    {
+      "id": "dv161",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2605.0,
+        "y": 525.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_C"
+      }
+    },
+    {
+      "id": "dv162",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2795.0,
+        "y": 510.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_C"
+      }
+    },
+    {
+      "id": "dv163",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3015.0,
+        "y": 595.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_C"
+      }
+    },
+    {
+      "id": "dv164",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1760.0,
+        "y": 2235.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_A"
+      }
+    },
+    {
+      "id": "dv165",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2280.0,
+        "y": 2240.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_A"
+      }
+    },
+    {
+      "id": "dv166",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2330.0,
+        "y": 2290.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_A"
+      }
+    },
+    {
+      "id": "dv167",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2990.0,
+        "y": 2290.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_A"
+      }
+    },
+    {
+      "id": "dv168",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3095.0,
+        "y": 2365.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_A"
+      }
+    },
+    {
+      "id": "dv169",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3095.0,
+        "y": 2275.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_A"
+      }
+    },
+    {
+      "id": "dv170",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3280.0,
+        "y": 1575.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_B"
+      }
+    },
+    {
+      "id": "dv171",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3270.0,
+        "y": 1535.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_B"
+      }
+    },
+    {
+      "id": "dv172",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3210.0,
+        "y": 1550.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_B"
+      }
+    },
+    {
+      "id": "dv173",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2465.0,
+        "y": 1505.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_B"
+      }
+    },
+    {
+      "id": "dv174",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2160.0,
+        "y": 1330.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_B"
+      }
+    },
+    {
+      "id": "dv175",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1860.0,
+        "y": 1425.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_B"
+      }
+    },
+    {
+      "id": "dv176",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1835.0,
+        "y": 1465.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_B"
+      }
+    },
+    {
+      "id": "dv177",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1155.0,
+        "y": 1560.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_B"
+      }
+    },
+    {
+      "id": "dv178",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1250.0,
+        "y": 2415.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "dv179",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2430.0,
+        "y": 2175.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "dv180",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2505.0,
+        "y": 2100.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "dv181",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2515.0,
+        "y": 2050.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "dv182",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2770.0,
+        "y": 1930.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "dv183",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2810.0,
+        "y": 1795.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "dv184",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2990.0,
+        "y": 1535.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "dv185",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3080.0,
+        "y": 1520.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "dv186",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1715.0,
+        "y": 2280.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "dv187",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2365.0,
+        "y": 2175.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "dv188",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2365.0,
+        "y": 2125.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "dv189",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2805.0,
+        "y": 1680.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "dv190",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2865.0,
+        "y": 1700.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "dv191",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2920.0,
+        "y": 1725.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "dv192",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3120.0,
+        "y": 1525.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "dv193",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2080.0,
+        "y": 1990.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_C"
+      }
+    },
+    {
+      "id": "dv194",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2400.0,
+        "y": 1670.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_C"
+      }
+    },
+    {
+      "id": "dv195",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2825.0,
+        "y": 1265.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_C"
+      }
+    },
+    {
+      "id": "dv196",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3105.0,
+        "y": 890.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_C"
+      }
+    },
+    {
+      "id": "dv197",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3090.0,
+        "y": 775.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_W_C"
+      }
+    },
+    {
+      "id": "dv198",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3280.0,
+        "y": 825.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_C"
+      }
+    },
+    {
+      "id": "dv199",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3270.0,
+        "y": 785.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_C"
+      }
+    },
+    {
+      "id": "dv200",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2540.0,
+        "y": 1030.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_C"
+      }
+    },
+    {
+      "id": "dv201",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1990.0,
+        "y": 1385.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_C"
+      }
+    },
+    {
+      "id": "dv202",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1555.0,
+        "y": 1365.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_C"
+      }
+    },
+    {
+      "id": "dv203",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1155.0,
+        "y": 1440.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_C"
+      }
+    },
+    {
+      "id": "dv204",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3280.0,
+        "y": 2325.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_A"
+      }
+    },
+    {
+      "id": "dv205",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3270.0,
+        "y": 2285.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_A"
+      }
+    },
+    {
+      "id": "dv206",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3225.0,
+        "y": 2295.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_A"
+      }
+    },
+    {
+      "id": "dv207",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2375.0,
+        "y": 2240.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_A"
+      }
+    },
+    {
+      "id": "dv208",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1925.0,
+        "y": 2180.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_A"
+      }
+    },
+    {
+      "id": "dv209",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1745.0,
+        "y": 2175.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_A"
+      }
+    },
+    {
+      "id": "dv210",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1555.0,
+        "y": 1980.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_A"
+      }
+    },
+    {
+      "id": "dv211",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1230.0,
+        "y": 1655.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NFAULT_A"
+      }
+    },
+    {
+      "id": "dv212",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1595.0,
+        "y": 2475.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "LED1_NET"
+      }
+    },
+    {
+      "id": "dv213",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1590.0,
+        "y": 2445.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "LED1_NET"
+      }
+    },
+    {
+      "id": "dv214",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3060.0,
+        "y": 770.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "dv215",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3165.0,
+        "y": 805.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "dv216",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3060.0,
+        "y": 770.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "dv217",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2985.0,
+        "y": 835.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "dv218",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2925.0,
+        "y": 975.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "dv219",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2745.0,
+        "y": 1995.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_DRV_A"
+      }
+    },
+    {
+      "id": "dv220",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2785.0,
+        "y": 1880.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_DRV_A"
+      }
+    },
+    {
+      "id": "dv221",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2860.0,
+        "y": 1945.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_DRV_A"
+      }
+    },
+    {
+      "id": "dv222",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3030.0,
+        "y": 2045.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_DRV_A"
+      }
+    },
+    {
+      "id": "dv223",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3035.0,
+        "y": 1020.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "+3V3_A"
+      }
+    },
+    {
+      "id": "dv224",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2785.0,
+        "y": 1210.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_DRV_B"
+      }
+    },
+    {
+      "id": "dv225",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2810.0,
+        "y": 1170.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_DRV_B"
+      }
+    },
+    {
+      "id": "dv226",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2860.0,
+        "y": 1195.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_DRV_B"
+      }
+    },
+    {
+      "id": "dv227",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3010.0,
+        "y": 1280.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOA_DRV_B"
+      }
+    },
+    {
+      "id": "dv228",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2390.0,
+        "y": 365.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_C"
+      }
+    },
+    {
+      "id": "dv229",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2530.0,
+        "y": 600.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_C"
+      }
+    },
+    {
+      "id": "dv230",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3165.0,
+        "y": 2320.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "dv231",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3125.0,
+        "y": 2270.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "dv232",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3225.0,
+        "y": 1615.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "DRVOFF_B"
+      }
+    },
+    {
+      "id": "dv233",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3300.0,
+        "y": 1525.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "DRVOFF_B"
+      }
+    },
+    {
+      "id": "dv234",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2250.0,
+        "y": 1380.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dv235",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1040.0,
+        "y": 1345.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dv236",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 845.0,
+        "y": 1725.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dv237",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 915.0,
+        "y": 1760.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dv238",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1065.0,
+        "y": 1655.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dv239",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2125.0,
+        "y": 1255.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "VBUS_ADC"
+      }
+    },
+    {
+      "id": "dv240",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2055.0,
+        "y": 1400.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "VBUS_ADC"
+      }
+    },
+    {
+      "id": "dv241",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1220.0,
+        "y": 2425.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_U_A"
+      }
+    },
+    {
+      "id": "dv242",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2225.0,
+        "y": 2415.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_U_A"
+      }
+    },
+    {
+      "id": "dv243",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3100.0,
+        "y": 970.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "DRVOFF_C"
+      }
+    },
+    {
+      "id": "dv244",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3230.0,
+        "y": 995.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "DRVOFF_C"
+      }
+    },
+    {
+      "id": "dv245",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3365.0,
+        "y": 970.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "DRVOFF_C"
+      }
+    },
+    {
+      "id": "dv246",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3335.0,
+        "y": 810.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "DRVOFF_C"
+      }
+    },
+    {
+      "id": "dv247",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3225.0,
+        "y": 2365.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "DRVOFF_A"
+      }
+    },
+    {
+      "id": "dv248",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3300.0,
+        "y": 2275.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "DRVOFF_A"
+      }
+    },
+    {
+      "id": "dv249",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3265.0,
+        "y": 2395.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "NSLEEP_A"
+      }
+    },
+    {
+      "id": "dv250",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1620.0,
+        "y": 2450.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "BOOT0_NET"
+      }
+    },
+    {
+      "id": "dv251",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2550.0,
+        "y": 1350.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOB_DRV_B"
+      }
+    },
+    {
+      "id": "dv252",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2510.0,
+        "y": 1150.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_B"
+      }
+    },
+    {
+      "id": "dv253",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2510.0,
+        "y": 1350.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_B"
+      }
+    },
+    {
+      "id": "dv254",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2660.0,
+        "y": 1375.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_B"
+      }
+    },
+    {
+      "id": "dv255",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2850.0,
+        "y": 1375.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_DRV_B"
+      }
+    },
+    {
+      "id": "dv256",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2500.0,
+        "y": 260.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dv257",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2255.0,
+        "y": 340.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dv258",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2325.0,
+        "y": 410.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dv259",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 300.0,
+        "y": 250.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv260",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 300.0,
+        "y": 570.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv261",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 300.0,
+        "y": 890.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv262",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 300.0,
+        "y": 1210.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv263",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 300.0,
+        "y": 1530.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv264",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 300.0,
+        "y": 1850.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv265",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 300.0,
+        "y": 2170.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv266",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 300.0,
+        "y": 2490.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv267",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 570.0,
+        "y": 200.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv268",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 620.0,
+        "y": 570.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv269",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 665.0,
+        "y": 890.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv270",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 620.0,
+        "y": 1210.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv271",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 620.0,
+        "y": 1530.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv272",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 620.0,
+        "y": 1850.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv273",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 580.0,
+        "y": 2510.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv274",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 935.0,
+        "y": 225.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv275",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 960.0,
+        "y": 590.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv276",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 940.0,
+        "y": 1210.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv277",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 915.0,
+        "y": 1850.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv278",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 910.0,
+        "y": 2200.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv279",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 940.0,
+        "y": 2490.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv280",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1260.0,
+        "y": 250.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv281",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1320.0,
+        "y": 605.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv282",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1260.0,
+        "y": 890.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv283",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1290.0,
+        "y": 1560.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv284",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1260.0,
+        "y": 1850.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv285",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1260.0,
+        "y": 2170.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv286",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1580.0,
+        "y": 250.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv287",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1600.0,
+        "y": 530.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv288",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1560.0,
+        "y": 870.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv289",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1600.0,
+        "y": 1170.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv290",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1610.0,
+        "y": 1560.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv291",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1580.0,
+        "y": 1850.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv292",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1580.0,
+        "y": 2170.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv293",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1900.0,
+        "y": 250.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv294",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1900.0,
+        "y": 570.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv295",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1905.0,
+        "y": 915.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv296",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 1920.0,
+        "y": 2470.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv297",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2265.0,
+        "y": 250.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv298",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2220.0,
+        "y": 570.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv299",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2215.0,
+        "y": 1505.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv300",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2220.0,
+        "y": 2490.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv301",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2540.0,
+        "y": 250.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv302",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2540.0,
+        "y": 890.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv303",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2535.0,
+        "y": 1875.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv304",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2540.0,
+        "y": 2490.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv305",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2860.0,
+        "y": 890.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv306",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2885.0,
+        "y": 1530.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv307",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2860.0,
+        "y": 1850.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv308",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2860.0,
+        "y": 2490.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv309",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3180.0,
+        "y": 250.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv310",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3170.0,
+        "y": 1190.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv311",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3180.0,
+        "y": 1850.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv312",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3180.0,
+        "y": 2490.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv313",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3500.0,
+        "y": 250.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv314",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3500.0,
+        "y": 1850.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dv315",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3500.0,
+        "y": 2490.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "GND"
+      }
+    },
+    {
+      "id": "dl1",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 625.0,
+        "startY": 279.4,
+        "endX": 560.0,
+        "endY": 280.0,
+        "lineWidth": 24.0,
+        "net": "VM_18V"
+      }
+    },
+    {
+      "id": "dl2",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1541,
+        "startY": 820,
+        "endX": 1774.9,
+        "endY": 820,
+        "lineWidth": 30.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl3",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1774.9,
+        "startY": 820,
+        "endX": 1785.0,
+        "endY": 730.0,
+        "lineWidth": 18.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl4",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1774.9,
+        "startY": 820,
+        "endX": 1750.0,
+        "endY": 935.0,
+        "lineWidth": 18.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl5",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 473.1,
+        "startY": 890,
+        "endX": 495.0,
+        "endY": 930.0,
+        "lineWidth": 12.0,
+        "net": "VM_18V"
+      }
+    },
+    {
+      "id": "dl6",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1126.4,
+        "startY": 1407,
+        "endX": 1090.0,
+        "endY": 1405.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl7",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1342.4,
+        "startY": 1407,
+        "endX": 1305.0,
+        "endY": 1405.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl8",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1915,
+        "startY": 1591.4,
+        "endX": 1915.0,
+        "endY": 1555.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl9",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1915,
+        "startY": 1847.4,
+        "endX": 1960.0,
+        "endY": 1845.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl10",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1915,
+        "startY": 2044.4,
+        "endX": 1905.0,
+        "endY": 2010.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl11",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1500.4,
+        "startY": 2440,
+        "endX": 1465.0,
+        "endY": 2450.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl12",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1283.4,
+        "startY": 2440,
+        "endX": 1305.0,
+        "endY": 2480.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl13",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 885,
+        "startY": 2004.4,
+        "endX": 875.0,
+        "endY": 1970.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl14",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1784.4,
+        "startY": 915,
+        "endX": 1805.0,
+        "endY": 955.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl15",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 652.6,
+        "startY": 2105,
+        "endX": 690.0,
+        "endY": 2105.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl16",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1772.4,
+        "startY": 1295,
+        "endX": 1735.0,
+        "endY": 1295.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl17",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1629.7,
+        "startY": 1020,
+        "endX": 1665.0,
+        "endY": 1020.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl18",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1825.2,
+        "startY": 2268.4,
+        "endX": 1840.0,
+        "endY": 2295.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl19",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1055.5,
+        "startY": 2349.1,
+        "endX": 1030.0,
+        "endY": 2365.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl20",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 974.8,
+        "startY": 1599.1,
+        "endX": 965.0,
+        "endY": 1555.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl21",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 974.8,
+        "startY": 1579.4,
+        "endX": 1000.0,
+        "endY": 1555.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl22",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1104.8,
+        "startY": 2524,
+        "endX": 1150.0,
+        "endY": 2525.0,
+        "lineWidth": 10.0,
+        "net": "+3V3"
+      }
+    },
+    {
+      "id": "dl23",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1055.5,
+        "startY": 1498.7,
+        "endX": 1055.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "NSLEEP_C"
+      }
+    },
+    {
+      "id": "dl24",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1075.2,
+        "startY": 1498.7,
+        "endX": 1075.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "NFAULT_A"
+      }
+    },
+    {
+      "id": "dl25",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1094.9,
+        "startY": 1498.7,
+        "endX": 1095.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "NFAULT_B"
+      }
+    },
+    {
+      "id": "dl26",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1114.6,
+        "startY": 1498.7,
+        "endX": 1115.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "NFAULT_C"
+      }
+    },
+    {
+      "id": "dl27",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1291.7,
+        "startY": 1498.7,
+        "endX": 1290.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl28",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1311.4,
+        "startY": 1498.7,
+        "endX": 1310.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl29",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1331.1,
+        "startY": 1498.7,
+        "endX": 1330.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl30",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1527.9,
+        "startY": 1498.7,
+        "endX": 1530.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "NRST"
+      }
+    },
+    {
+      "id": "dl31",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1547.6,
+        "startY": 1498.7,
+        "endX": 1550.0,
+        "endY": 1420.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl32",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1567.3,
+        "startY": 1498.7,
+        "endX": 1565.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "SOB_A"
+      }
+    },
+    {
+      "id": "dl33",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1587,
+        "startY": 1498.7,
+        "endX": 1585.0,
+        "endY": 1420.0,
+        "lineWidth": 7.5,
+        "net": "SOC_A"
+      }
+    },
+    {
+      "id": "dl34",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1606.7,
+        "startY": 1498.7,
+        "endX": 1605.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "SOA_B"
+      }
+    }
+  ]
+}

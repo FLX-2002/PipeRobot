@@ -1,0 +1,44 @@
+{
+  "connections": [
+    {
+      "pin": "R_FB1:2",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "R_FB1:1",
+      "kind": "net_label",
+      "net": "+5V"
+    },
+    {
+      "pin": "R_FB2:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_FB2:1",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "R_CAN_TERM:2",
+      "kind": "net_label",
+      "net": "CANL"
+    },
+    {
+      "pin": "R_CAN_TERM:1",
+      "kind": "net_label",
+      "net": "CAN_TERM_SW"
+    },
+    {
+      "pin": "F1:1",
+      "kind": "net_label",
+      "net": "VM_RAW"
+    },
+    {
+      "pin": "F1:2",
+      "kind": "net_label",
+      "net": "VM_24V"
+    }
+  ]
+}

@@ -1,0 +1,2338 @@
+{
+ "options": {
+  "PadGap": 4,
+  "BodyGap": 2,
+  "LabelGap": 3,
+  "EdgeGap": 15,
+  "MaxDist": 120,
+  "Step": 6,
+  "RotPenalty": 25,
+  "Rotations": [
+   0,
+   90
+  ]
+ },
+ "placed": [
+  {
+   "text": "C1",
+   "primitiveId": "3ed0ec165689f411e18",
+   "designator": "C1",
+   "x": 1267.84,
+   "y": 1241.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1267.8445,
+    "MinY": 1241.2769998359993,
+    "MaxX": 1310.0445,
+    "MaxY": 1286.276999835999
+   },
+   "distance": 4.8
+  },
+  {
+   "text": "C10",
+   "primitiveId": "f89d9f8d78c5382fe18",
+   "designator": "C10",
+   "x": 1949.96,
+   "y": 2045.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1949.9555000000003,
+    "MinY": 2045.2769998359993,
+    "MaxX": 2021.0555000000004,
+    "MaxY": 2090.276999835999
+   },
+   "distance": 5.53
+  },
+  {
+   "text": "C101",
+   "primitiveId": "29a2dfecd3bd1204e22",
+   "designator": "C101",
+   "x": 2581.23,
+   "y": 2617.75,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2581.2299999999996,
+    "MinY": 2617.7479999999996,
+    "MaxX": 2670.2299999999996,
+    "MaxY": 2662.7479999999996
+   },
+   "distance": 17.44
+  },
+  {
+   "text": "C102",
+   "primitiveId": "169e2fde50dabee3e20",
+   "designator": "C102",
+   "x": 2764.43,
+   "y": 1906.09,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2764.4249999999997,
+    "MinY": 1906.093,
+    "MaxX": 2864.4249999999997,
+    "MaxY": 1951.093
+   },
+   "distance": 6.53
+  },
+  {
+   "text": "C103",
+   "primitiveId": "356b8d58b45b87f4e20",
+   "designator": "C103",
+   "x": 2923.43,
+   "y": 1805.09,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2923.4249999999997,
+    "MinY": 1805.093,
+    "MaxX": 3023.4249999999997,
+    "MaxY": 1850.093
+   },
+   "distance": 7.24
+  },
+  {
+   "text": "C104",
+   "primitiveId": "fbd684a98e932cc6e18",
+   "designator": "C104",
+   "x": 3354.95,
+   "y": 1945.68,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3354.9539999999997,
+    "MinY": 1945.678999835999,
+    "MaxX": 3456.154,
+    "MaxY": 1990.678999835999
+   },
+   "distance": 6.28
+  },
+  {
+   "text": "C105",
+   "primitiveId": "4a48dab2d87d139ae18",
+   "designator": "C105",
+   "x": 3188.27,
+   "y": 1847.44,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3188.274999958987,
+    "MinY": 1847.443,
+    "MaxX": 3288.274999958987,
+    "MaxY": 1892.443
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C107",
+   "primitiveId": "b7412a14d3f6ac39e18",
+   "designator": "C107",
+   "x": 2931.28,
+   "y": 2245.04,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2931.276999835999,
+    "MinY": 2245.0445,
+    "MaxX": 3031.276999835999,
+    "MaxY": 2290.0445
+   },
+   "distance": 7.29
+  },
+  {
+   "text": "C108",
+   "primitiveId": "773c7a4ec6f17344e18",
+   "designator": "C108",
+   "x": 2908.04,
+   "y": 2196.72,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2908.0444999999995,
+    "MinY": 2196.7230000410136,
+    "MaxX": 3008.0444999999995,
+    "MaxY": 2241.7230000410136
+   },
+   "distance": 6.21
+  },
+  {
+   "text": "C109",
+   "primitiveId": "a770214c5e3a4756e20",
+   "designator": "C109",
+   "x": 3029.89,
+   "y": 1841.83,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3029.8929999999996,
+    "MinY": 1841.8250000000003,
+    "MaxX": 3128.6929999999998,
+    "MaxY": 1886.8250000000003
+   },
+   "distance": 5.15
+  },
+  {
+   "text": "C11",
+   "primitiveId": "3714a0e6c99dc080e18",
+   "designator": "C11",
+   "x": 1498.18,
+   "y": 2474.96,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1498.1769998359991,
+    "MinY": 2474.9555,
+    "MaxX": 1558.276999835999,
+    "MaxY": 2519.9555
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C110",
+   "primitiveId": "e84517735a92337be18",
+   "designator": "C110",
+   "x": 2661.73,
+   "y": 1991.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2661.725000041013,
+    "MinY": 1991.046,
+    "MaxX": 2750.725000041013,
+    "MaxY": 2036.046
+   },
+   "distance": 7.31
+  },
+  {
+   "text": "C111",
+   "primitiveId": "583b879bdc5005c4e18",
+   "designator": "C111",
+   "x": 2661.73,
+   "y": 1908.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2661.725000041013,
+    "MinY": 1908.046,
+    "MaxX": 2739.7250000410136,
+    "MaxY": 1953.046
+   },
+   "distance": 7.04
+  },
+  {
+   "text": "C112",
+   "primitiveId": "0bab47110df48453e18",
+   "designator": "C112",
+   "x": 2661.73,
+   "y": 1852.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2661.725000041013,
+    "MinY": 1852.046,
+    "MaxX": 2750.725000041013,
+    "MaxY": 1897.046
+   },
+   "distance": 7.4
+  },
+  {
+   "text": "C113",
+   "primitiveId": "350dab2eee4383f5e18",
+   "designator": "C113",
+   "x": 1911.04,
+   "y": 234.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1911.0429999999997,
+    "MinY": 234.27899983599895,
+    "MaxX": 2000.043,
+    "MaxY": 279.27899983599895
+   },
+   "distance": 6.06
+  },
+  {
+   "text": "C114",
+   "primitiveId": "faa1176c8112e909e18",
+   "designator": "C114",
+   "x": 2066.84,
+   "y": 301.73,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2066.8429999999994,
+    "MinY": 301.7250000410136,
+    "MaxX": 2157.0429999999997,
+    "MaxY": 346.7250000410136
+   },
+   "distance": 6.21
+  },
+  {
+   "text": "C115",
+   "primitiveId": "bc32ab4fc5e40e5ce18",
+   "designator": "C115",
+   "x": 2229.95,
+   "y": 234.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2229.954,
+    "MinY": 234.27899983599895,
+    "MaxX": 2318.954,
+    "MaxY": 279.27899983599895
+   },
+   "distance": 6.06
+  },
+  {
+   "text": "C12",
+   "primitiveId": "f0ada692b3d967fce18",
+   "designator": "C12",
+   "x": 1282.18,
+   "y": 2474.96,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1282.1769998359991,
+    "MinY": 2474.9555,
+    "MaxX": 1353.276999835999,
+    "MaxY": 2519.9555
+   },
+   "distance": 4.89
+  },
+  {
+   "text": "C13",
+   "primitiveId": "f1c1f9c067086a80e18",
+   "designator": "C13",
+   "x": 778.94,
+   "y": 2005.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 778.9445,
+    "MinY": 2005.2769998359993,
+    "MaxX": 850.0445,
+    "MaxY": 2050.276999835999
+   },
+   "distance": 5.53
+  },
+  {
+   "text": "C14",
+   "primitiveId": "4d4c483fe3dcb566e20",
+   "designator": "C14",
+   "x": 770.13,
+   "y": 1563.69,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 770.125,
+    "MinY": 1563.693,
+    "MaxX": 842.425,
+    "MaxY": 1608.693
+   },
+   "distance": 5.84
+  },
+  {
+   "text": "C15",
+   "primitiveId": "bdee3f4e9d78f597e18",
+   "designator": "C15",
+   "x": 1553.95,
+   "y": 1373.27,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1553.946,
+    "MinY": 1373.2749999589864,
+    "MaxX": 1625.046,
+    "MaxY": 1418.2749999589864
+   },
+   "distance": 5.53
+  },
+  {
+   "text": "C16",
+   "primitiveId": "402245749f89aa03e18",
+   "designator": "C16",
+   "x": 1744.96,
+   "y": 1373.27,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1744.957,
+    "MinY": 1373.2749999589864,
+    "MaxX": 1814.8570000000002,
+    "MaxY": 1418.2749999589864
+   },
+   "distance": 5.5
+  },
+  {
+   "text": "C17",
+   "primitiveId": "bb67243e281d5ec6e20",
+   "designator": "C17",
+   "x": 513.32,
+   "y": 213.69,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 513.3249999999999,
+    "MinY": 213.69299999999998,
+    "MaxX": 584.425,
+    "MaxY": 258.693
+   },
+   "distance": 5.81
+  },
+  {
+   "text": "C18",
+   "primitiveId": "7fda3f1fe09fd6dfe20",
+   "designator": "C18",
+   "x": 677.33,
+   "y": 112.69,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 677.3249999999999,
+    "MinY": 112.69299999999998,
+    "MaxX": 748.425,
+    "MaxY": 157.69299999999998
+   },
+   "distance": 7.24
+  },
+  {
+   "text": "C19",
+   "primitiveId": "a0d435bed17ebdd1e18",
+   "designator": "C19",
+   "x": 879.95,
+   "y": 228.38,
+   "rotation": 90,
+   "bbox": {
+    "MinX": 834.954,
+    "MinY": 228.37899983599897,
+    "MaxX": 879.954,
+    "MaxY": 298.27899983599895
+   },
+   "distance": 29.87
+  },
+  {
+   "text": "C2",
+   "primitiveId": "13391b9f9e0b150ce18",
+   "designator": "C2",
+   "x": 1669.96,
+   "y": 1241.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1669.9555000000003,
+    "MinY": 1241.276999835999,
+    "MaxX": 1723.1555,
+    "MaxY": 1286.276999835999
+   },
+   "distance": 5.08
+  },
+  {
+   "text": "C20",
+   "primitiveId": "f3d1383b62345a81e18",
+   "designator": "C20",
+   "x": 607.18,
+   "y": 340.04,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 607.176999835999,
+    "MinY": 340.04449999999997,
+    "MaxX": 689.276999835999,
+    "MaxY": 385.04449999999997
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C201",
+   "primitiveId": "1ef8cbfefa4702e5e22",
+   "designator": "C201",
+   "x": 2106.23,
+   "y": 1473.25,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2106.2299999999996,
+    "MinY": 1473.252,
+    "MaxX": 2206.2299999999996,
+    "MaxY": 1518.252
+   },
+   "distance": 21.17
+  },
+  {
+   "text": "C202",
+   "primitiveId": "e1f8d132b9c1b9fae20",
+   "designator": "C202",
+   "x": 2866.42,
+   "y": 1264.71,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2866.4249999999993,
+    "MinY": 1264.707,
+    "MaxX": 2977.4249999999997,
+    "MaxY": 1309.707
+   },
+   "distance": 7.31
+  },
+  {
+   "text": "C203",
+   "primitiveId": "5451319099251dfae20",
+   "designator": "C203",
+   "x": 2915.42,
+   "y": 1055.09,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2915.4249999999993,
+    "MinY": 1055.093,
+    "MaxX": 3026.4249999999997,
+    "MaxY": 1100.093
+   },
+   "distance": 7.24
+  },
+  {
+   "text": "C204",
+   "primitiveId": "7f2dfc1da9c8f320e18",
+   "designator": "C204",
+   "x": 3354.95,
+   "y": 1198.68,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3354.9539999999997,
+    "MinY": 1198.678999835999,
+    "MaxX": 3467.1540000000005,
+    "MaxY": 1243.678999835999
+   },
+   "distance": 6.55
+  },
+  {
+   "text": "C205",
+   "primitiveId": "a14cafabd00afc05e18",
+   "designator": "C205",
+   "x": 3183.27,
+   "y": 1097.44,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3183.274999958987,
+    "MinY": 1097.4430000000002,
+    "MaxX": 3294.274999958987,
+    "MaxY": 1142.4430000000002
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C207",
+   "primitiveId": "ad763d639911752ce18",
+   "designator": "C207",
+   "x": 2920.28,
+   "y": 1495.04,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2920.276999835999,
+    "MinY": 1495.0444999999997,
+    "MaxX": 3031.276999835999,
+    "MaxY": 1540.0444999999997
+   },
+   "distance": 7.52
+  },
+  {
+   "text": "C208",
+   "primitiveId": "9821d850260f41d3e18",
+   "designator": "C208",
+   "x": 2903.04,
+   "y": 1446.72,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2903.0444999999995,
+    "MinY": 1446.7230000410136,
+    "MaxX": 3014.0444999999995,
+    "MaxY": 1491.7230000410138
+   },
+   "distance": 6.21
+  },
+  {
+   "text": "C209",
+   "primitiveId": "0d39e6e82515ff4fe20",
+   "designator": "C209",
+   "x": 3030.89,
+   "y": 1091.83,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3030.8929999999996,
+    "MinY": 1091.825,
+    "MaxX": 3140.6929999999998,
+    "MaxY": 1136.825
+   },
+   "distance": 5.17
+  },
+  {
+   "text": "C21",
+   "primitiveId": "80dca0608b869949e20",
+   "designator": "C21",
+   "x": 1625.57,
+   "y": 595.69,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1625.5749999999998,
+    "MinY": 595.693,
+    "MaxX": 1696.6749999999997,
+    "MaxY": 640.693
+   },
+   "distance": 5.81
+  },
+  {
+   "text": "C210",
+   "primitiveId": "7b3d03d4c1d7067be18",
+   "designator": "C210",
+   "x": 2661.73,
+   "y": 1209.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2661.725000041013,
+    "MinY": 1209.046,
+    "MaxX": 2761.725000041013,
+    "MaxY": 1254.046
+   },
+   "distance": 7.63
+  },
+  {
+   "text": "C211",
+   "primitiveId": "897bd41e1e39bec6e18",
+   "designator": "C211",
+   "x": 2661.73,
+   "y": 1146.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2661.725000041013,
+    "MinY": 1146.046,
+    "MaxX": 2750.725000041013,
+    "MaxY": 1191.046
+   },
+   "distance": 7.31
+  },
+  {
+   "text": "C212",
+   "primitiveId": "41ddf4e9db95e3bce18",
+   "designator": "C212",
+   "x": 2661.73,
+   "y": 1098.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2661.725000041013,
+    "MinY": 1098.046,
+    "MaxX": 2761.725000041013,
+    "MaxY": 1143.046
+   },
+   "distance": 7.73
+  },
+  {
+   "text": "C214",
+   "primitiveId": "f7124604f3e2ef1ae18",
+   "designator": "C214",
+   "x": 2661.84,
+   "y": 301.73,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2661.8429999999994,
+    "MinY": 301.7250000410136,
+    "MaxX": 2763.0429999999997,
+    "MaxY": 346.7250000410136
+   },
+   "distance": 6.21
+  },
+  {
+   "text": "C215",
+   "primitiveId": "5fe4d6c115639732e18",
+   "designator": "C215",
+   "x": 2767.04,
+   "y": 301.73,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2767.0429999999997,
+    "MinY": 301.7250000410136,
+    "MaxX": 2867.0429999999997,
+    "MaxY": 346.7250000410136
+   },
+   "distance": 6.35
+  },
+  {
+   "text": "C22",
+   "primitiveId": "e2d08282295a8acde20",
+   "designator": "C22",
+   "x": 1362.59,
+   "y": 770.08,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1362.5929999999998,
+    "MinY": 770.075,
+    "MaxX": 1444.693,
+    "MaxY": 815.075
+   },
+   "distance": 5.15
+  },
+  {
+   "text": "C23",
+   "primitiveId": "ee884d4121d1837be20",
+   "designator": "C23",
+   "x": 1392.33,
+   "y": 598.69,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1392.325,
+    "MinY": 598.693,
+    "MaxX": 1474.4250000000002,
+    "MaxY": 643.693
+   },
+   "distance": 6.08
+  },
+  {
+   "text": "C24",
+   "primitiveId": "be94374dc2aae6a7e20",
+   "designator": "C24",
+   "x": 1897.8,
+   "y": 726.78,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1897.7994999999999,
+    "MinY": 726.7819999999999,
+    "MaxX": 1981.0995,
+    "MaxY": 771.7819999999999
+   },
+   "distance": 6.29
+  },
+  {
+   "text": "C26",
+   "primitiveId": "80fb2b11de0cd899e18",
+   "designator": "C26",
+   "x": 1898.38,
+   "y": 600.04,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1898.3769998359987,
+    "MinY": 600.0445000000001,
+    "MaxX": 1979.2769998359988,
+    "MaxY": 645.0445000000001
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C27",
+   "primitiveId": "3ce3173dc2d7518be18",
+   "designator": "C27",
+   "x": 582.18,
+   "y": 2025.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 582.178999835999,
+    "MinY": 2025.0459999999998,
+    "MaxX": 664.278999835999,
+    "MaxY": 2070.046
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C28",
+   "primitiveId": "cfbbc734f78da53ee18",
+   "designator": "C28",
+   "x": 957.18,
+   "y": 10.04,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 957.1769998359991,
+    "MinY": 10.044500000000006,
+    "MaxX": 1039.276999835999,
+    "MaxY": 55.044500000000006
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C29",
+   "primitiveId": "8624eed6ea88eebde18",
+   "designator": "C29",
+   "x": 798.38,
+   "y": 80.04,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 798.376999835999,
+    "MinY": 80.04450000000003,
+    "MaxX": 879.276999835999,
+    "MaxY": 125.04450000000001
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C3",
+   "primitiveId": "bcfee18fb24a4ed6e18",
+   "designator": "C3",
+   "x": 2014.08,
+   "y": 2385.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2014.0789998359992,
+    "MinY": 2385.046,
+    "MaxX": 2067.278999835999,
+    "MaxY": 2430.046
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C301",
+   "primitiveId": "2a40e2b96d2f2298e22",
+   "designator": "C301",
+   "x": 2106.23,
+   "y": 713.25,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2106.2299999999996,
+    "MinY": 713.2520000000001,
+    "MaxX": 2206.2299999999996,
+    "MaxY": 758.2520000000001
+   },
+   "distance": 21.17
+  },
+  {
+   "text": "C302",
+   "primitiveId": "6ef5b23b0eec6357e20",
+   "designator": "C302",
+   "x": 2866.42,
+   "y": 514.71,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2866.4249999999993,
+    "MinY": 514.707,
+    "MaxX": 2977.4249999999997,
+    "MaxY": 559.707
+   },
+   "distance": 7.31
+  },
+  {
+   "text": "C303",
+   "primitiveId": "dd143865aeba5c31e20",
+   "designator": "C303",
+   "x": 2909.42,
+   "y": 305.09,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2909.4249999999993,
+    "MinY": 305.0929999999999,
+    "MaxX": 3020.4249999999997,
+    "MaxY": 350.0929999999999
+   },
+   "distance": 7.26
+  },
+  {
+   "text": "C304",
+   "primitiveId": "cc3360acb0a08a87e18",
+   "designator": "C304",
+   "x": 3354.95,
+   "y": 448.68,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3354.9539999999997,
+    "MinY": 448.67899983599887,
+    "MaxX": 3467.1540000000005,
+    "MaxY": 493.67899983599887
+   },
+   "distance": 6.55
+  },
+  {
+   "text": "C305",
+   "primitiveId": "fa882e206dcedb10e18",
+   "designator": "C305",
+   "x": 3147.27,
+   "y": 341.44,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3147.274999958987,
+    "MinY": 341.4429999999999,
+    "MaxX": 3258.274999958987,
+    "MaxY": 386.4429999999999
+   },
+   "distance": 11.68
+  },
+  {
+   "text": "C307",
+   "primitiveId": "be93683e79a1a266e18",
+   "designator": "C307",
+   "x": 2920.28,
+   "y": 745.04,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2920.276999835999,
+    "MinY": 745.0445000000001,
+    "MaxX": 3031.276999835999,
+    "MaxY": 790.0445000000001
+   },
+   "distance": 7.52
+  },
+  {
+   "text": "C308",
+   "primitiveId": "df77cbd57b233b34e18",
+   "designator": "C308",
+   "x": 2903.04,
+   "y": 696.72,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2903.0444999999995,
+    "MinY": 696.7230000410137,
+    "MaxX": 3014.0444999999995,
+    "MaxY": 741.7230000410137
+   },
+   "distance": 6.21
+  },
+  {
+   "text": "C309",
+   "primitiveId": "c0cc56ac11de021ae20",
+   "designator": "C309",
+   "x": 3024.89,
+   "y": 341.82,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3024.8929999999996,
+    "MinY": 341.82499999999993,
+    "MaxX": 3134.6929999999998,
+    "MaxY": 386.82499999999993
+   },
+   "distance": 5.15
+  },
+  {
+   "text": "C310",
+   "primitiveId": "786a82095e8a3ba4e18",
+   "designator": "C310",
+   "x": 2661.73,
+   "y": 447.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2661.725000041013,
+    "MinY": 447.046,
+    "MaxX": 2761.725000041013,
+    "MaxY": 492.046
+   },
+   "distance": 7.61
+  },
+  {
+   "text": "C311",
+   "primitiveId": "126988ade3added2e18",
+   "designator": "C311",
+   "x": 2661.73,
+   "y": 381.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2661.725000041013,
+    "MinY": 381.046,
+    "MaxX": 2750.725000041013,
+    "MaxY": 426.046
+   },
+   "distance": 7.31
+  },
+  {
+   "text": "C312",
+   "primitiveId": "c7bb06169a862e37e18",
+   "designator": "C312",
+   "x": 2497.28,
+   "y": 250.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2497.278999835999,
+    "MinY": 250.04599999999996,
+    "MaxX": 2597.278999835999,
+    "MaxY": 295.046
+   },
+   "distance": 5.9
+  },
+  {
+   "text": "C313",
+   "primitiveId": "563b826f584707efe18",
+   "designator": "C313",
+   "x": 3100.04,
+   "y": 240.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3100.0429999999997,
+    "MinY": 240.27899983599895,
+    "MaxX": 3200.0429999999997,
+    "MaxY": 285.27899983599895
+   },
+   "distance": 6.4
+  },
+  {
+   "text": "C314",
+   "primitiveId": "2330e49383884a9ce18",
+   "designator": "C314",
+   "x": 3261.84,
+   "y": 301.73,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3261.8429999999994,
+    "MinY": 301.7250000410136,
+    "MaxX": 3363.0429999999997,
+    "MaxY": 346.7250000410136
+   },
+   "distance": 6.21
+  },
+  {
+   "text": "C315",
+   "primitiveId": "a185e6698d196686e18",
+   "designator": "C315",
+   "x": 3367.04,
+   "y": 301.73,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3367.0429999999997,
+    "MinY": 301.7250000410136,
+    "MaxX": 3467.0429999999997,
+    "MaxY": 346.7250000410136
+   },
+   "distance": 6.35
+  },
+  {
+   "text": "C4",
+   "primitiveId": "3323ad5621ad4a81e18",
+   "designator": "C4",
+   "x": 1949.96,
+   "y": 2218.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1949.9555000000003,
+    "MinY": 2218.276999835999,
+    "MaxX": 2004.3555000000003,
+    "MaxY": 2263.276999835999
+   },
+   "distance": 5.11
+  },
+  {
+   "text": "C5",
+   "primitiveId": "52d0c21ad0cc2854e18",
+   "designator": "C5",
+   "x": 1024.08,
+   "y": 2474.96,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1024.0769998359992,
+    "MinY": 2474.9555,
+    "MaxX": 1077.276999835999,
+    "MaxY": 2519.9555
+   },
+   "distance": 5.63
+  },
+  {
+   "text": "C6",
+   "primitiveId": "c5fabab545ec778ce18",
+   "designator": "C6",
+   "x": 1126.28,
+   "y": 1327.04,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1126.276999835999,
+    "MinY": 1327.0445,
+    "MaxX": 1178.276999835999,
+    "MaxY": 1372.0445
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C7",
+   "primitiveId": "e09cb33dbc2486a2e18",
+   "designator": "C7",
+   "x": 1344.08,
+   "y": 1327.04,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1344.0769998359988,
+    "MinY": 1327.0445,
+    "MaxX": 1397.2769998359988,
+    "MaxY": 1372.0445
+   },
+   "distance": 4.87
+  },
+  {
+   "text": "C8",
+   "primitiveId": "ce454aa69eef8fe6e18",
+   "designator": "C8",
+   "x": 1949.96,
+   "y": 1595.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1949.9555000000003,
+    "MinY": 1595.276999835999,
+    "MaxX": 2003.1555,
+    "MaxY": 1640.276999835999
+   },
+   "distance": 5.08
+  },
+  {
+   "text": "C9",
+   "primitiveId": "65af4a303c4fc04ce18",
+   "designator": "C9",
+   "x": 1949.96,
+   "y": 1851.28,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1949.9555000000003,
+    "MinY": 1851.2769998359988,
+    "MaxX": 2001.9555000000003,
+    "MaxY": 1896.2769998359988
+   },
+   "distance": 5.05
+  },
+  {
+   "text": "D1",
+   "primitiveId": "9060255ebe7bd46ee3",
+   "designator": "D1",
+   "x": 1867.58,
+   "y": 2380.4,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1867.5849999999998,
+    "MinY": 2380.4000000000005,
+    "MaxX": 1908.5849999999996,
+    "MaxY": 2425.4000000000005
+   },
+   "distance": 5.43
+  },
+  {
+   "text": "D101",
+   "primitiveId": "613dea7d40302ab6e3",
+   "designator": "D101",
+   "x": 3462.79,
+   "y": 2260.4,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3462.785,
+    "MinY": 2260.4000000000005,
+    "MaxX": 3550.585,
+    "MaxY": 2305.4000000000005
+   },
+   "distance": 4.86
+  },
+  {
+   "text": "D2",
+   "primitiveId": "143b9830a65efbd6e3",
+   "designator": "D2",
+   "x": 1847.58,
+   "y": 2584.6,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1847.5849999999996,
+    "MinY": 2584.6000000000004,
+    "MaxX": 1899.5849999999996,
+    "MaxY": 2629.6000000000004
+   },
+   "distance": 5.09
+  },
+  {
+   "text": "D201",
+   "primitiveId": "acf9c7d242c17b52e3",
+   "designator": "D201",
+   "x": 3457.79,
+   "y": 1510.4,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3457.785,
+    "MinY": 1510.4,
+    "MaxX": 3556.585,
+    "MaxY": 1555.4
+   },
+   "distance": 4.86
+  },
+  {
+   "text": "D3",
+   "primitiveId": "d6096293f4359dc8e31",
+   "designator": "D3",
+   "x": 514.45,
+   "y": 930.57,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 514.448,
+    "MinY": 930.5649999999999,
+    "MaxX": 566.448,
+    "MaxY": 975.5649999999999
+   },
+   "distance": 5.15
+  },
+  {
+   "text": "D301",
+   "primitiveId": "0b86a667911cfdd3e3",
+   "designator": "D301",
+   "x": 3457.79,
+   "y": 760.4,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3457.785,
+    "MinY": 760.4000000000001,
+    "MaxX": 3556.585,
+    "MaxY": 805.4000000000001
+   },
+   "distance": 4.86
+  },
+  {
+   "text": "D4",
+   "primitiveId": "56f35d8432c1926ae18",
+   "designator": "D4",
+   "x": 1137.56,
+   "y": 859.36,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1137.555,
+    "MinY": 859.36,
+    "MaxX": 1190.755,
+    "MaxY": 904.36
+   },
+   "distance": 7.09
+  },
+  {
+   "text": "D5",
+   "primitiveId": "6ffe4eb00337a025e27",
+   "designator": "D5",
+   "x": 1594.53,
+   "y": 123.35,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1594.5284999999997,
+    "MinY": 123.35249999999999,
+    "MaxX": 1646.5284999999994,
+    "MaxY": 168.35250000000002
+   },
+   "distance": 5.03
+  },
+  {
+   "text": "D6",
+   "primitiveId": "0c2d2804a39b967be3",
+   "designator": "D6",
+   "x": 1731.78,
+   "y": 1054.6,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1731.7849999999994,
+    "MinY": 1054.6000000000001,
+    "MaxX": 1782.5849999999996,
+    "MaxY": 1099.6000000000001
+   },
+   "distance": 4.86
+  },
+  {
+   "text": "D7",
+   "primitiveId": "a140a559f992a491e2",
+   "designator": "D7",
+   "x": 1109.91,
+   "y": 224.74,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1109.908,
+    "MinY": 224.735,
+    "MaxX": 1161.908,
+    "MaxY": 269.735
+   },
+   "distance": 6.14
+  },
+  {
+   "text": "D8",
+   "primitiveId": "6ffd2bb0250093a0e19",
+   "designator": "D8",
+   "x": 547.02,
+   "y": 2448.91,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 547.0225,
+    "MinY": 2448.911,
+    "MaxX": 599.0225,
+    "MaxY": 2493.911
+   },
+   "distance": 7.05
+  },
+  {
+   "text": "D9",
+   "primitiveId": "47c4d0fa9f4131abe26",
+   "designator": "D9",
+   "x": 1226.02,
+   "y": 2491.5,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1226.017,
+    "MinY": 2491.5045,
+    "MaxX": 1276.817,
+    "MaxY": 2536.5045
+   },
+   "distance": 6.88
+  },
+  {
+   "text": "F1",
+   "primitiveId": "35c3cc09528213dbe18",
+   "designator": "F1",
+   "x": 514.31,
+   "y": 1135,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 514.308,
+    "MinY": 1135,
+    "MaxX": 554.008,
+    "MaxY": 1180
+   },
+   "distance": 6.88
+  },
+  {
+   "text": "FB1",
+   "primitiveId": "54bdb842c8700983e20",
+   "designator": "FB1",
+   "x": 1762.33,
+   "y": 1219.38,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1762.3319999999997,
+    "MinY": 1219.383,
+    "MaxX": 1830.932,
+    "MaxY": 1264.383
+   },
+   "distance": 4.66
+  },
+  {
+   "text": "J1",
+   "primitiveId": "e1d0d10c631be7fbe13",
+   "designator": "J1",
+   "x": 2067.9,
+   "y": 2574,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2067.9,
+    "MinY": 2574,
+    "MaxX": 2104,
+    "MaxY": 2619
+   },
+   "distance": 6.55
+  },
+  {
+   "text": "J10",
+   "primitiveId": "041ff3bf987d610fe39",
+   "designator": "J10",
+   "x": 2831.74,
+   "y": 210.58,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2831.744,
+    "MinY": 210.58300000000003,
+    "MaxX": 2896.744,
+    "MaxY": 255.58300000000006
+   },
+   "distance": 14.67
+  },
+  {
+   "text": "J11",
+   "primitiveId": "c620776c802071bfe26",
+   "designator": "J11",
+   "x": 3624.08,
+   "y": 732.22,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3624.0804999999996,
+    "MinY": 732.2244999999998,
+    "MaxX": 3678.0804999999996,
+    "MaxY": 777.2244999999998
+   },
+   "distance": 11.71
+  },
+  {
+   "text": "J12",
+   "primitiveId": "d202f5c46161ffc0e39",
+   "designator": "J12",
+   "x": 3029.74,
+   "y": 210.58,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3029.7439999999997,
+    "MinY": 210.58300000000003,
+    "MaxX": 3094.7439999999997,
+    "MaxY": 255.58300000000006
+   },
+   "distance": 12.67
+  },
+  {
+   "text": "J2",
+   "primitiveId": "2aea49f3702bff0ee16",
+   "designator": "J2",
+   "x": 1591.9,
+   "y": 2573.79,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1591.9004999999997,
+    "MinY": 2573.7875000000004,
+    "MaxX": 1639.0004999999999,
+    "MaxY": 2618.7875000000004
+   },
+   "distance": 6.12
+  },
+  {
+   "text": "J3",
+   "primitiveId": "a650404d3a0893a9e2",
+   "designator": "J3",
+   "x": 275.95,
+   "y": 1748.81,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 275.95279999999997,
+    "MinY": 1748.8104999999996,
+    "MaxX": 323.0528,
+    "MaxY": 1793.8104999999996
+   },
+   "distance": 16.57
+  },
+  {
+   "text": "J4",
+   "primitiveId": "13fcc06f238a39f0e13",
+   "designator": "J4",
+   "x": 881,
+   "y": 2284,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 881,
+    "MinY": 2284,
+    "MaxX": 929.3,
+    "MaxY": 2329
+   },
+   "distance": 6.01
+  },
+  {
+   "text": "J5",
+   "primitiveId": "3c5e264c95392499e14",
+   "designator": "J5",
+   "x": 547.32,
+   "y": 2502.68,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 547.3190000000002,
+    "MinY": 2502.6839999999997,
+    "MaxX": 594.4190000000001,
+    "MaxY": 2547.6839999999997
+   },
+   "distance": 9.47
+  },
+  {
+   "text": "J6",
+   "primitiveId": "48d95167da2c0c8ee14",
+   "designator": "J6",
+   "x": 972.52,
+   "y": 2502.68,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 972.519,
+    "MinY": 2502.6839999999997,
+    "MaxX": 1018.4190000000001,
+    "MaxY": 2547.6839999999997
+   },
+   "distance": 11.78
+  },
+  {
+   "text": "J7",
+   "primitiveId": "3e3413f7aa4a50f9e26",
+   "designator": "J7",
+   "x": 3630.98,
+   "y": 2232.22,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3630.9804999999997,
+    "MinY": 2232.2245,
+    "MaxX": 3678.0804999999996,
+    "MaxY": 2277.2245
+   },
+   "distance": 11.58
+  },
+  {
+   "text": "J8",
+   "primitiveId": "f67a824968b42e95e39",
+   "designator": "J8",
+   "x": 1859.64,
+   "y": 210.58,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1859.6440000000002,
+    "MinY": 210.58300000000003,
+    "MaxX": 1906.7440000000001,
+    "MaxY": 255.58300000000006
+   },
+   "distance": 11.81
+  },
+  {
+   "text": "J9",
+   "primitiveId": "445da170b50279c4e26",
+   "designator": "J9",
+   "x": 3632.18,
+   "y": 1482.22,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3632.1804999999995,
+    "MinY": 1482.2244999999998,
+    "MaxX": 3678.0804999999996,
+    "MaxY": 1527.2244999999998
+   },
+   "distance": 11.56
+  },
+  {
+   "text": "L1",
+   "primitiveId": "a26ae25916dcad2de14",
+   "designator": "L1",
+   "x": 977.32,
+   "y": 388.89,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 977.3189999999997,
+    "MinY": 388.89000000000004,
+    "MaxX": 1015.819,
+    "MaxY": 433.89000000000004
+   },
+   "distance": 12.33
+  },
+  {
+   "text": "Q1",
+   "primitiveId": "fa9775a6c25e1c98e18",
+   "designator": "Q1",
+   "x": 1012.03,
+   "y": 911.44,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1012.0250000000001,
+    "MinY": 911.4408,
+    "MaxX": 1055.4250000000002,
+    "MaxY": 956.4408
+   },
+   "distance": 9.94
+  },
+  {
+   "text": "R1",
+   "primitiveId": "a2a6359db5354c58e16",
+   "designator": "R1",
+   "x": 2161.99,
+   "y": 2570.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2161.992,
+    "MinY": 2570.469,
+    "MaxX": 2202.992,
+    "MaxY": 2615.469
+   },
+   "distance": 6.25
+  },
+  {
+   "text": "R10",
+   "primitiveId": "efda590fe113cbc3e16",
+   "designator": "R10",
+   "x": 1902.57,
+   "y": 1091.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1902.569,
+    "MinY": 1091.008,
+    "MaxX": 1972.469,
+    "MaxY": 1136.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R102",
+   "primitiveId": "8e06423a1f046a6ae16",
+   "designator": "R102",
+   "x": 2898.67,
+   "y": 2466.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2898.669,
+    "MinY": 2466.008,
+    "MaxX": 2997.469,
+    "MaxY": 2511.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R103",
+   "primitiveId": "967fc069a80be4b3e16",
+   "designator": "R103",
+   "x": 3038.67,
+   "y": 2466.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3038.669,
+    "MinY": 2466.008,
+    "MaxX": 3137.469,
+    "MaxY": 2511.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R104",
+   "primitiveId": "642176aaa8927567e16",
+   "designator": "R104",
+   "x": 3177.47,
+   "y": 2466.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3177.469,
+    "MinY": 2466.008,
+    "MaxX": 3277.469,
+    "MaxY": 2511.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R105",
+   "primitiveId": "083c6be723658f6ae16",
+   "designator": "R105",
+   "x": 3318.67,
+   "y": 2466.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3318.669,
+    "MinY": 2466.008,
+    "MaxX": 3417.469,
+    "MaxY": 2511.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R106",
+   "primitiveId": "cb9bc919d01d534ce16",
+   "designator": "R106",
+   "x": 3456.87,
+   "y": 2466.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3456.8689999999997,
+    "MinY": 2466.008,
+    "MaxX": 3554.469,
+    "MaxY": 2511.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R107",
+   "primitiveId": "d4f221b015343b0de16",
+   "designator": "R107",
+   "x": 2281.67,
+   "y": 1988.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2281.669,
+    "MinY": 1988.992,
+    "MaxX": 2380.469,
+    "MaxY": 2033.992
+   },
+   "distance": 7.45
+  },
+  {
+   "text": "R108",
+   "primitiveId": "a2f9912d07fd3669e16",
+   "designator": "R108",
+   "x": 2281.67,
+   "y": 1908.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2281.669,
+    "MinY": 1908.992,
+    "MaxX": 2380.469,
+    "MaxY": 1953.992
+   },
+   "distance": 7.45
+  },
+  {
+   "text": "R109",
+   "primitiveId": "975667f3f0f6890ce16",
+   "designator": "R109",
+   "x": 2282.87,
+   "y": 1855.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2282.869,
+    "MinY": 1855.992,
+    "MaxX": 2380.469,
+    "MaxY": 1900.992
+   },
+   "distance": 7.54
+  },
+  {
+   "text": "R11",
+   "primitiveId": "5a952f0a6090bf19e16",
+   "designator": "R11",
+   "x": 1999.53,
+   "y": 933.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1999.531,
+    "MinY": 933.992,
+    "MaxX": 2058.4309999999996,
+    "MaxY": 978.992
+   },
+   "distance": 6.45
+  },
+  {
+   "text": "R110",
+   "primitiveId": "0ba15d67079b6150e16",
+   "designator": "R110",
+   "x": 3401.19,
+   "y": 2002.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3401.1920000000005,
+    "MinY": 2002.469,
+    "MaxX": 3488.992,
+    "MaxY": 2047.469
+   },
+   "distance": 5.75
+  },
+  {
+   "text": "R111",
+   "primitiveId": "013abf5f6e6f26e2e16",
+   "designator": "R111",
+   "x": 3565.19,
+   "y": 1925.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3565.192,
+    "MinY": 1925.469,
+    "MaxX": 3641.992,
+    "MaxY": 1970.469
+   },
+   "distance": 6.1
+  },
+  {
+   "text": "R112",
+   "primitiveId": "76f68aadfbf65171e16",
+   "designator": "R112",
+   "x": 3486.19,
+   "y": 2142.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3486.1920000000005,
+    "MinY": 2142.469,
+    "MaxX": 3573.992,
+    "MaxY": 2187.469
+   },
+   "distance": 5.75
+  },
+  {
+   "text": "R12",
+   "primitiveId": "9c4609f06a29033fe16",
+   "designator": "R12",
+   "x": 816.01,
+   "y": 2106.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 816.008,
+    "MinY": 2106.469,
+    "MaxX": 885.9079999999999,
+    "MaxY": 2151.469
+   },
+   "distance": 5.3
+  },
+  {
+   "text": "R13",
+   "primitiveId": "d4bbbc29de735086e16",
+   "designator": "R13",
+   "x": 944.57,
+   "y": 296.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 944.5690000000001,
+    "MinY": 296.008,
+    "MaxX": 1014.4689999999999,
+    "MaxY": 341.008
+   },
+   "distance": 4.94
+  },
+  {
+   "text": "R14",
+   "primitiveId": "f8d8e3070fc122dbe16",
+   "designator": "R14",
+   "x": 1015.37,
+   "y": 211.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1015.3689999999999,
+    "MinY": 211.008,
+    "MaxX": 1086.469,
+    "MaxY": 256.00800000000004
+   },
+   "distance": 5.69
+  },
+  {
+   "text": "R15",
+   "primitiveId": "041a82281b1d6631e16",
+   "designator": "R15",
+   "x": 1922.57,
+   "y": 1719.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1922.569,
+    "MinY": 1719.992,
+    "MaxX": 1992.469,
+    "MaxY": 1764.992
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R2",
+   "primitiveId": "7fb6e16d298a9794e16",
+   "designator": "R2",
+   "x": 2011.47,
+   "y": 2561.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2011.469,
+    "MinY": 2561.008,
+    "MaxX": 2063.469,
+    "MaxY": 2606.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R202",
+   "primitiveId": "a31c9ef11fa823ebe16",
+   "designator": "R202",
+   "x": 2890.67,
+   "y": 1716.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2890.669,
+    "MinY": 1716.008,
+    "MaxX": 3000.469,
+    "MaxY": 1761.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R203",
+   "primitiveId": "3f8a3c686ff762c7e16",
+   "designator": "R203",
+   "x": 3030.67,
+   "y": 1716.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3030.669,
+    "MinY": 1716.008,
+    "MaxX": 3140.469,
+    "MaxY": 1761.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R204",
+   "primitiveId": "c7425779505aa549e16",
+   "designator": "R204",
+   "x": 3172.47,
+   "y": 1716.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3172.4689999999996,
+    "MinY": 1716.008,
+    "MaxX": 3283.469,
+    "MaxY": 1761.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R205",
+   "primitiveId": "d40d0fd61bd1d000e16",
+   "designator": "R205",
+   "x": 3310.67,
+   "y": 1716.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3310.669,
+    "MinY": 1716.008,
+    "MaxX": 3420.469,
+    "MaxY": 1761.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R206",
+   "primitiveId": "c72142862d5c1daee16",
+   "designator": "R206",
+   "x": 3451.87,
+   "y": 1716.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3451.8689999999997,
+    "MinY": 1716.008,
+    "MaxX": 3560.469,
+    "MaxY": 1761.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R207",
+   "primitiveId": "0ccfb05f55fe6e2fe16",
+   "designator": "R207",
+   "x": 2270.67,
+   "y": 1203.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2270.669,
+    "MinY": 1203.992,
+    "MaxX": 2380.469,
+    "MaxY": 1248.992
+   },
+   "distance": 7.8
+  },
+  {
+   "text": "R208",
+   "primitiveId": "2d4ab369a5e5c694e16",
+   "designator": "R208",
+   "x": 2270.67,
+   "y": 1149.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2270.669,
+    "MinY": 1149.992,
+    "MaxX": 2380.469,
+    "MaxY": 1194.992
+   },
+   "distance": 7.72
+  },
+  {
+   "text": "R209",
+   "primitiveId": "b44b4fa024755587e16",
+   "designator": "R209",
+   "x": 2271.87,
+   "y": 1101.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2271.869,
+    "MinY": 1101.992,
+    "MaxX": 2380.469,
+    "MaxY": 1146.992
+   },
+   "distance": 7.88
+  },
+  {
+   "text": "R210",
+   "primitiveId": "1dcc366bf639c1f7e16",
+   "designator": "R210",
+   "x": 3390.19,
+   "y": 1255.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3390.192,
+    "MinY": 1255.469,
+    "MaxX": 3488.992,
+    "MaxY": 1300.469
+   },
+   "distance": 6.02
+  },
+  {
+   "text": "R211",
+   "primitiveId": "0a1caf9ac9d28ea2e16",
+   "designator": "R211",
+   "x": 3560.19,
+   "y": 1175.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3560.1920000000005,
+    "MinY": 1175.469,
+    "MaxX": 3647.992,
+    "MaxY": 1220.469
+   },
+   "distance": 6.1
+  },
+  {
+   "text": "R212",
+   "primitiveId": "ac2b8f0467ec9d33e16",
+   "designator": "R212",
+   "x": 3475.19,
+   "y": 1395.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3475.1920000000005,
+    "MinY": 1395.469,
+    "MaxX": 3573.992,
+    "MaxY": 1440.469
+   },
+   "distance": 6.02
+  },
+  {
+   "text": "R3",
+   "primitiveId": "ac7d6661460372b6e16",
+   "designator": "R3",
+   "x": 1588.47,
+   "y": 2475.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1588.4690000000003,
+    "MinY": 2475.992,
+    "MaxX": 1640.469,
+    "MaxY": 2520.992
+   },
+   "distance": 6.69
+  },
+  {
+   "text": "R302",
+   "primitiveId": "c92e30e625a268bee16",
+   "designator": "R302",
+   "x": 2890.67,
+   "y": 966.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2890.669,
+    "MinY": 966.008,
+    "MaxX": 3000.469,
+    "MaxY": 1011.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R303",
+   "primitiveId": "3d16873e1ddf60e3e16",
+   "designator": "R303",
+   "x": 3030.67,
+   "y": 966.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3030.669,
+    "MinY": 966.008,
+    "MaxX": 3140.469,
+    "MaxY": 1011.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R304",
+   "primitiveId": "b70c391fa1add8fde16",
+   "designator": "R304",
+   "x": 3172.47,
+   "y": 966.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3172.4689999999996,
+    "MinY": 966.008,
+    "MaxX": 3283.469,
+    "MaxY": 1011.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R305",
+   "primitiveId": "f2735cc6f38e8f3be16",
+   "designator": "R305",
+   "x": 3310.67,
+   "y": 966.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3310.669,
+    "MinY": 966.008,
+    "MaxX": 3420.469,
+    "MaxY": 1011.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R306",
+   "primitiveId": "ae021eb28a9eff84e16",
+   "designator": "R306",
+   "x": 3451.87,
+   "y": 966.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3451.8689999999997,
+    "MinY": 966.008,
+    "MaxX": 3560.469,
+    "MaxY": 1011.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R307",
+   "primitiveId": "3697f30c21c77ccde16",
+   "designator": "R307",
+   "x": 2270.67,
+   "y": 441.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2270.669,
+    "MinY": 441.992,
+    "MaxX": 2380.469,
+    "MaxY": 486.992
+   },
+   "distance": 7.77
+  },
+  {
+   "text": "R308",
+   "primitiveId": "3ce54ca8411c224ce16",
+   "designator": "R308",
+   "x": 2270.67,
+   "y": 378.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2270.669,
+    "MinY": 378.992,
+    "MaxX": 2380.469,
+    "MaxY": 423.992
+   },
+   "distance": 7.72
+  },
+  {
+   "text": "R309",
+   "primitiveId": "3af157519496cf80e16",
+   "designator": "R309",
+   "x": 2381.87,
+   "y": 253.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2381.869,
+    "MinY": 253.99200000000002,
+    "MaxX": 2490.469,
+    "MaxY": 298.992
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R310",
+   "primitiveId": "5175ab5adf32de4be16",
+   "designator": "R310",
+   "x": 3390.19,
+   "y": 505.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3390.192,
+    "MinY": 505.46899999999994,
+    "MaxX": 3488.992,
+    "MaxY": 550.4689999999999
+   },
+   "distance": 6.02
+  },
+  {
+   "text": "R311",
+   "primitiveId": "eaf41a888fe51cb6e16",
+   "designator": "R311",
+   "x": 3560.19,
+   "y": 425.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3560.1920000000005,
+    "MinY": 425.46899999999994,
+    "MaxX": 3647.992,
+    "MaxY": 470.46899999999994
+   },
+   "distance": 6.1
+  },
+  {
+   "text": "R312",
+   "primitiveId": "942df12142635189e16",
+   "designator": "R312",
+   "x": 3475.19,
+   "y": 645.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3475.1920000000005,
+    "MinY": 645.4689999999999,
+    "MaxX": 3573.992,
+    "MaxY": 690.4689999999999
+   },
+   "distance": 6.02
+  },
+  {
+   "text": "R4",
+   "primitiveId": "885c115be2d7bde2e16",
+   "designator": "R4",
+   "x": 1587.27,
+   "y": 2523.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1587.269,
+    "MinY": 2523.992,
+    "MaxX": 1640.469,
+    "MaxY": 2568.992
+   },
+   "distance": 6.31
+  },
+  {
+   "text": "R5",
+   "primitiveId": "9083afaf852c0ddde16",
+   "designator": "R5",
+   "x": 511.47,
+   "y": 713.99,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 511.46899999999994,
+    "MinY": 713.992,
+    "MaxX": 563.4689999999999,
+    "MaxY": 758.992
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "R6",
+   "primitiveId": "ec166f1a50cfb2afe16",
+   "designator": "R6",
+   "x": 1591.01,
+   "y": 455.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1591.008,
+    "MinY": 455.46899999999994,
+    "MaxX": 1641.808,
+    "MaxY": 500.46899999999994
+   },
+   "distance": 4.82
+  },
+  {
+   "text": "R7",
+   "primitiveId": "aea965d500518ffee16",
+   "designator": "R7",
+   "x": 1591.01,
+   "y": 295.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1591.008,
+    "MinY": 295.469,
+    "MaxX": 1643.0079999999998,
+    "MaxY": 340.469
+   },
+   "distance": 4.85
+  },
+  {
+   "text": "R8",
+   "primitiveId": "3973d8a83bb38c17e16",
+   "designator": "R8",
+   "x": 1451.01,
+   "y": 245.47,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1451.008,
+    "MinY": 245.46899999999997,
+    "MaxX": 1503.0079999999998,
+    "MaxY": 290.469
+   },
+   "distance": 4.85
+  },
+  {
+   "text": "R9",
+   "primitiveId": "c94711b576d06092e16",
+   "designator": "R9",
+   "x": 1572.67,
+   "y": 1051.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1572.669,
+    "MinY": 1051.008,
+    "MaxX": 1623.469,
+    "MaxY": 1096.008
+   },
+   "distance": 4.68
+  },
+  {
+   "text": "SW1",
+   "primitiveId": "98b7d765aa127753e15",
+   "designator": "SW1",
+   "x": 2498.23,
+   "y": 2650.32,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2498.2325,
+    "MinY": 2650.323,
+    "MaxX": 2575.4325000000003,
+    "MaxY": 2695.323
+   },
+   "distance": 15.84
+  },
+  {
+   "text": "U1",
+   "primitiveId": "f932fbffd2454e52e453",
+   "designator": "U1",
+   "x": 1434.43,
+   "y": 1404.49,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1434.4300000000003,
+    "MinY": 1404.4945,
+    "MaxX": 1475.43,
+    "MaxY": 1449.4945
+   },
+   "distance": 26.8
+  },
+  {
+   "text": "U2",
+   "primitiveId": "08afd0989b4e730ee38",
+   "designator": "U2",
+   "x": 684.95,
+   "y": 459.39,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 684.9504999999998,
+    "MinY": 459.394,
+    "MaxX": 736.9504999999999,
+    "MaxY": 504.394
+   },
+   "distance": 8.45
+  },
+  {
+   "text": "U3",
+   "primitiveId": "526c258f64a55ffee21",
+   "designator": "U3",
+   "x": 1701.06,
+   "y": 639.05,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1701.0623,
+    "MinY": 639.0469999999999,
+    "MaxX": 1753.0623,
+    "MaxY": 684.0469999999999
+   },
+   "distance": 11.04
+  },
+  {
+   "text": "U4",
+   "primitiveId": "6d9f84a39435d4d6e2",
+   "designator": "U4",
+   "x": 704.41,
+   "y": 2266.32,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 704.41,
+    "MinY": 2266.3244999999997,
+    "MaxX": 757.6099999999999,
+    "MaxY": 2311.3244999999997
+   },
+   "distance": 8.55
+  },
+  {
+   "text": "U5",
+   "primitiveId": "9b597dfe1926ce65e137",
+   "designator": "U5",
+   "x": 3228.23,
+   "y": 1964.19,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3228.231,
+    "MinY": 1964.1850000000002,
+    "MaxX": 3280.231,
+    "MaxY": 2009.1850000000002
+   },
+   "distance": 10.07
+  },
+  {
+   "text": "U6",
+   "primitiveId": "e6f164a342951822e137",
+   "designator": "U6",
+   "x": 3229.43,
+   "y": 1214.19,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3229.4310000000005,
+    "MinY": 1214.185,
+    "MaxX": 3280.231,
+    "MaxY": 1259.185
+   },
+   "distance": 10.08
+  },
+  {
+   "text": "U7",
+   "primitiveId": "97f1b8206c3d7cb6e137",
+   "designator": "U7",
+   "x": 3228.23,
+   "y": 464.19,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 3228.231,
+    "MinY": 464.18500000000006,
+    "MaxX": 3280.231,
+    "MaxY": 509.18500000000006
+   },
+   "distance": 10.07
+  },
+  {
+   "text": "Y1",
+   "primitiveId": "b4593ab80fbf962de19",
+   "designator": "Y1",
+   "x": 1472.23,
+   "y": 1340.59,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 1472.234,
+    "MinY": 1340.587,
+    "MaxX": 1515.634,
+    "MaxY": 1385.587
+   },
+   "distance": 6.9
+  }
+ ],
+ "units": "mil",
+ "unplaced": [
+  "C106",
+  "C206",
+  "C213",
+  "C25",
+  "C306",
+  "R101",
+  "R201",
+  "R301"
+ ]
+}

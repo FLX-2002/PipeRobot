@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "documentId": "78243a66f0e9acd1",
+  "frames": [
+    {
+      "id": "drv_pwr",
+      "title": "1. 电源去耦与Buck终端",
+      "rect": {
+        "minX": 20,
+        "minY": 20,
+        "maxX": 222,
+        "maxY": 804
+      },
+      "titleX": 28,
+      "titleY": 65,
+      "fontSize": 16,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "drv_core",
+      "title": "2. DRV8316C 驱动核心 (U5)",
+      "rect": {
+        "minX": 232,
+        "minY": 198,
+        "maxX": 654,
+        "maxY": 804
+      },
+      "titleX": 244,
+      "titleY": 792,
+      "fontSize": 20,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "drv_cfg",
+      "title": "3. 模式配置与故障指示",
+      "rect": {
+        "minX": 662,
+        "minY": 634,
+        "maxX": 1148,
+        "maxY": 804
+      },
+      "titleX": 674,
+      "titleY": 798,
+      "fontSize": 16,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "csa_filter",
+      "title": "4. 三相电流采样滤波",
+      "rect": {
+        "minX": 660,
+        "minY": 198,
+        "maxX": 854,
+        "maxY": 624
+      },
+      "titleX": 668,
+      "titleY": 235,
+      "fontSize": 15,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "mot_hall_if",
+      "title": "5. 电机 A 相线与霍尔接口",
+      "rect": {
+        "minX": 864,
+        "minY": 198,
+        "maxX": 1148,
+        "maxY": 624
+      },
+      "titleX": 874,
+      "titleY": 616,
+      "fontSize": 18,
+      "color": "#AA00AA",
+      "lineType": 1
+    }
+  ]
+}

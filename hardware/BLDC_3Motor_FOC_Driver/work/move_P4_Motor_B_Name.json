@@ -1,0 +1,27 @@
+{
+  "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+  "documentUuid": "fbff9f88312e33ca",
+  "ownerType": "sheet",
+  "primitiveId": "00d49efd0b02c113",
+  "x": 468,
+  "y": 32,
+  "expected": {
+    "AlignMode": null,
+    "Bold": null,
+    "Color": null,
+    "FillColor": null,
+    "FontName": null,
+    "FontSize": null,
+    "Italic": null,
+    "Key": "Name",
+    "KeyVisible": false,
+    "ParentPrimitiveId": "529a603474108fe4",
+    "Rotation": null,
+    "UnderLine": null,
+    "Value": "Motor B Driver (DRV8316C)",
+    "ValueVisible": true,
+    "X": 0,
+    "Y": -18,
+    "primitiveId": "00d49efd0b02c113"
+  }
+}

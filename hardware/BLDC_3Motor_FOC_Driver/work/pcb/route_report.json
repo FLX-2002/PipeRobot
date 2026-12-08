@@ -1,0 +1,596 @@
+{
+  "totalNets": 95,
+  "failedNets": [
+    "PWM_U_A",
+    "PWM_U_C",
+    "PWM_V_C",
+    "HALL1_B",
+    "HALL3_B",
+    "HALL2_B",
+    "NFAULT_B",
+    "AVDD_A",
+    "AVDD_B",
+    "+3V3"
+  ],
+  "tracksCreated": 1662,
+  "viasCreated": 322,
+  "chunkFiles": [
+    "d:\\Robot Cortorl\\hardware\\BLDC_3Motor_FOC_Driver\\work\\pcb\\route_chunk_1.json",
+    "d:\\Robot Cortorl\\hardware\\BLDC_3Motor_FOC_Driver\\work\\pcb\\route_chunk_2.json",
+    "d:\\Robot Cortorl\\hardware\\BLDC_3Motor_FOC_Driver\\work\\pcb\\route_chunk_3.json",
+    "d:\\Robot Cortorl\\hardware\\BLDC_3Motor_FOC_Driver\\work\\pcb\\route_chunk_4.json",
+    "d:\\Robot Cortorl\\hardware\\BLDC_3Motor_FOC_Driver\\work\\pcb\\route_chunk_5.json"
+  ],
+  "nets": {
+    "VCAP2": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 4,
+      "vias": 0
+    },
+    "VCAP1": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 4,
+      "vias": 0
+    },
+    "BUCK_COMP_RC": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 4,
+      "vias": 0
+    },
+    "BUCK_RT": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 5,
+      "vias": 0
+    },
+    "LED0_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 3,
+      "vias": 2
+    },
+    "LED1_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 3,
+      "vias": 2
+    },
+    "FLT_LED_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 4,
+      "vias": 0
+    },
+    "FLT_LED_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 4,
+      "vias": 0
+    },
+    "FLT_LED_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 4,
+      "vias": 0
+    },
+    "LED0_NET": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 4,
+      "vias": 0
+    },
+    "LED_5V_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 4,
+      "vias": 0
+    },
+    "CP_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 5,
+      "vias": 0
+    },
+    "CP_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 5,
+      "vias": 0
+    },
+    "CP_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 5,
+      "vias": 0
+    },
+    "LED_3V3_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 3,
+      "vias": 2
+    },
+    "LED1_NET": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 6,
+      "vias": 0
+    },
+    "CPH_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 7,
+      "vias": 2
+    },
+    "CPH_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 7,
+      "vias": 2
+    },
+    "CPH_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 7,
+      "vias": 2
+    },
+    "MODE_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 5,
+      "vias": 0
+    },
+    "MODE_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 5,
+      "vias": 2
+    },
+    "MODE_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 5,
+      "vias": 2
+    },
+    "CAN1_RX": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 6,
+      "vias": 2
+    },
+    "DRVOFF_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 7,
+      "vias": 2
+    },
+    "DRVOFF_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 4,
+      "vias": 0
+    },
+    "DRVOFF_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 15,
+      "vias": 0
+    },
+    "CPL_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 10,
+      "vias": 0
+    },
+    "CPL_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 10,
+      "vias": 0
+    },
+    "CPL_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 10,
+      "vias": 0
+    },
+    "SW_BK_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 15,
+      "vias": 2
+    },
+    "SW_BK_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 12,
+      "vias": 2
+    },
+    "SW_BK_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 12,
+      "vias": 2
+    },
+    "CAN1_TX": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 10,
+      "vias": 2
+    },
+    "SOA_DRV_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 5,
+      "vias": 2
+    },
+    "SOA_DRV_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 11,
+      "vias": 2
+    },
+    "SOA_DRV_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 5,
+      "vias": 2
+    },
+    "UART6_RX": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 19,
+      "vias": 0
+    },
+    "SWDIO": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 6,
+      "vias": 0
+    },
+    "SOB_DRV_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 6,
+      "vias": 2
+    },
+    "SOB_DRV_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 8,
+      "vias": 2
+    },
+    "SOB_DRV_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 6,
+      "vias": 2
+    },
+    "SOC_DRV_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 8,
+      "vias": 2
+    },
+    "SOC_DRV_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 16,
+      "vias": 3
+    },
+    "SOC_DRV_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 10,
+      "vias": 2
+    },
+    "UART6_TX": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 9,
+      "vias": 2
+    },
+    "SWCLK": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 8,
+      "vias": 2
+    },
+    "PWM_W_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 10,
+      "vias": 2
+    },
+    "PWM_V_A": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 13,
+      "vias": 3
+    },
+    "PWM_U_A": {
+      "ok": false,
+      "pins": 2,
+      "tracks": 2,
+      "vias": 0
+    },
+    "PWM_U_C": {
+      "ok": false,
+      "pins": 2,
+      "tracks": 2,
+      "vias": 0
+    },
+    "PWM_W_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 15,
+      "vias": 2
+    },
+    "PWM_V_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 32,
+      "vias": 5
+    },
+    "PWM_W_C": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 24,
+      "vias": 3
+    },
+    "PWM_U_B": {
+      "ok": true,
+      "pins": 2,
+      "tracks": 32,
+      "vias": 5
+    },
+    "PWM_V_C": {
+      "ok": false,
+      "pins": 2,
+      "tracks": 2,
+      "vias": 0
+    },
+    "Q1_GATE": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 7,
+      "vias": 0
+    },
+    "BUCK_COMP": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 10,
+      "vias": 3
+    },
+    "FB_BK_A": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 17,
+      "vias": 2
+    },
+    "FB_BK_B": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 15,
+      "vias": 2
+    },
+    "FB_BK_C": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 15,
+      "vias": 2
+    },
+    "BUCK_FB": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 7,
+      "vias": 2
+    },
+    "SOA_B": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 16,
+      "vias": 4
+    },
+    "SOC_A": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 11,
+      "vias": 3
+    },
+    "SOB_B": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 18,
+      "vias": 6
+    },
+    "SOB_A": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 26,
+      "vias": 6
+    },
+    "SOC_B": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 16,
+      "vias": 2
+    },
+    "SOA_A": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 36,
+      "vias": 5
+    },
+    "BOOT0_NET": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 13,
+      "vias": 0
+    },
+    "SOA_C": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 23,
+      "vias": 5
+    },
+    "SOB_C": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 13,
+      "vias": 5
+    },
+    "SOC_C": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 22,
+      "vias": 3
+    },
+    "NSLEEP_B": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 22,
+      "vias": 3
+    },
+    "NSLEEP_C": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 28,
+      "vias": 5
+    },
+    "NSLEEP_A": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 11,
+      "vias": 3
+    },
+    "HALL1_C": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 28,
+      "vias": 8
+    },
+    "HALL3_C": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 28,
+      "vias": 8
+    },
+    "HALL2_C": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 50,
+      "vias": 4
+    },
+    "HALL1_A": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 46,
+      "vias": 7
+    },
+    "HALL2_A": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 42,
+      "vias": 10
+    },
+    "HALL3_A": {
+      "ok": true,
+      "pins": 3,
+      "tracks": 35,
+      "vias": 13
+    },
+    "HALL1_B": {
+      "ok": false,
+      "pins": 3,
+      "tracks": 19,
+      "vias": 3
+    },
+    "HALL3_B": {
+      "ok": false,
+      "pins": 3,
+      "tracks": 22,
+      "vias": 3
+    },
+    "HALL2_B": {
+      "ok": false,
+      "pins": 3,
+      "tracks": 19,
+      "vias": 3
+    },
+    "VBUS_ADC": {
+      "ok": true,
+      "pins": 4,
+      "tracks": 18,
+      "vias": 4
+    },
+    "NRST": {
+      "ok": true,
+      "pins": 4,
+      "tracks": 20,
+      "vias": 3
+    },
+    "NFAULT_B": {
+      "ok": false,
+      "pins": 4,
+      "tracks": 5,
+      "vias": 0
+    },
+    "NFAULT_C": {
+      "ok": true,
+      "pins": 4,
+      "tracks": 30,
+      "vias": 5
+    },
+    "NFAULT_A": {
+      "ok": true,
+      "pins": 4,
+      "tracks": 15,
+      "vias": 4
+    },
+    "AVDD_A": {
+      "ok": false,
+      "pins": 6,
+      "tracks": 22,
+      "vias": 3
+    },
+    "AVDD_B": {
+      "ok": false,
+      "pins": 6,
+      "tracks": 17,
+      "vias": 3
+    },
+    "AVDD_C": {
+      "ok": true,
+      "pins": 6,
+      "tracks": 22,
+      "vias": 2
+    },
+    "+5V": {
+      "ok": true,
+      "pins": 7,
+      "tracks": 19,
+      "vias": 6
+    },
+    "+3V3_A": {
+      "ok": true,
+      "pins": 11,
+      "tracks": 45,
+      "vias": 12
+    },
+    "+3V3": {
+      "ok": false,
+      "pins": 52,
+      "tracks": 231,
+      "vias": 61
+    },
+    "VM_18V": {
+      "ok": true,
+      "pins": 32,
+      "tracks": 140,
+      "vias": 32
+    }
+  }
+}

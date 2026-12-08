@@ -1,0 +1,3732 @@
+{
+  "schemaVersion": 1,
+  "status": "pass",
+  "boardSemanticSha256": "20befd5a97cae972938cba98a3af43dcff3f9dea2ccb7e6cf9851db049d943b8",
+  "boardSha256": "d985e30b4bc77cabbc4ac20d49196bb9ac1eeffc2e1886eb7b44fb64a10e8afb",
+  "parameters": {
+    "stepMil": 2,
+    "radiusMil": 100,
+    "trackWidthMil": 5,
+    "clearanceMil": 5.98,
+    "viaDiameterMil": 24.02,
+    "viaDrillMil": 12.01
+  },
+  "summary": {
+    "checked": 151,
+    "passed": 151,
+    "trapped": 0,
+    "throughHole": 138,
+    "noNet": 77,
+    "unverified": 0
+  },
+  "trapped": [],
+  "pads": [
+    {
+      "pad": "C_5V_MCU.1",
+      "net": "+5V_MCU",
+      "layer": 1,
+      "x": 1815,
+      "y": 3505.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1769,
+        3505.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 42016
+    },
+    {
+      "pad": "C_5V_MCU.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 1815,
+      "y": 3584.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1815,
+        3630.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 28796
+    },
+    {
+      "pad": "C_BOOT.1",
+      "net": "BUCK_BOOT",
+      "layer": 1,
+      "x": 2524,
+      "y": 3560.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2524,
+        3514.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 30816
+    },
+    {
+      "pad": "C_BOOT.2",
+      "net": "BUCK_SW",
+      "layer": 1,
+      "x": 2524,
+      "y": 3639.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2524,
+        3685.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 47896
+    },
+    {
+      "pad": "C_BUCK_IN1.1",
+      "net": "VM_24V",
+      "layer": 1,
+      "x": 2892.3,
+      "y": 3810,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2844.3,
+        3810
+      ],
+      "nearestViaDistanceMil": 48,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 40000
+    },
+    {
+      "pad": "C_BUCK_IN1.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3017.7,
+      "y": 3810,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2969.7,
+        3810
+      ],
+      "nearestViaDistanceMil": 48,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X"
+      ],
+      "reachableAreaMil2": 29344
+    },
+    {
+      "pad": "C_BUCK_IN2.1",
+      "net": "VM_24V",
+      "layer": 1,
+      "x": 2892.3,
+      "y": 3680,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2844.3,
+        3680
+      ],
+      "nearestViaDistanceMil": 48,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 49244
+    },
+    {
+      "pad": "C_BUCK_IN2.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3017.7,
+      "y": 3680,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2969.7,
+        3680
+      ],
+      "nearestViaDistanceMil": 48,
+      "escapeDirections": [
+        "-X-Y",
+        "-Y"
+      ],
+      "reachableAreaMil2": 24144
+    },
+    {
+      "pad": "C_BUCK_IN3.1",
+      "net": "VM_24V",
+      "layer": 1,
+      "x": 2915.6,
+      "y": 3545,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2869.6,
+        3545
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 48100
+    },
+    {
+      "pad": "C_BUCK_IN3.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2994.4,
+      "y": 3545,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2994.4,
+        3499
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X-Y",
+        "-Y"
+      ],
+      "reachableAreaMil2": 32976
+    },
+    {
+      "pad": "C_BUCK_OUT1.1",
+      "net": "+5V",
+      "layer": 1,
+      "x": 1935,
+      "y": 3642.3,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1935,
+        3594.3
+      ],
+      "nearestViaDistanceMil": 48,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 41808
+    },
+    {
+      "pad": "C_BUCK_OUT1.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 1935,
+      "y": 3767.7,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1935,
+        3719.7
+      ],
+      "nearestViaDistanceMil": 48,
+      "escapeDirections": [
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 31904
+    },
+    {
+      "pad": "C_BUCK_OUT2.1",
+      "net": "+5V",
+      "layer": 1,
+      "x": 1935,
+      "y": 3417.3,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1935,
+        3369.3
+      ],
+      "nearestViaDistanceMil": 48,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 40924
+    },
+    {
+      "pad": "C_BUCK_OUT2.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 1935,
+      "y": 3542.7,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1935,
+        3494.7
+      ],
+      "nearestViaDistanceMil": 48,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 41592
+    },
+    {
+      "pad": "C_BUCK_OUT3.1",
+      "net": "+5V",
+      "layer": 1,
+      "x": 2035,
+      "y": 3440.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1989,
+        3440.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 46704
+    },
+    {
+      "pad": "C_BUCK_OUT3.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2035,
+      "y": 3519.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1989,
+        3519.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "-X+Y",
+        "-X",
+        "-X-Y"
+      ],
+      "reachableAreaMil2": 25004
+    },
+    {
+      "pad": "C_CAN.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 140.6,
+      "y": 540,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        94.6,
+        540
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 30112
+    },
+    {
+      "pad": "C_CAN.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 219.4,
+      "y": 540,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        219.4,
+        494
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+Y"
+      ],
+      "reachableAreaMil2": 12952
+    },
+    {
+      "pad": "C_COMP.1",
+      "net": "BUCK_COMP_RC",
+      "layer": 1,
+      "x": 2520.6,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2474.6,
+        3860
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "-X"
+      ],
+      "reachableAreaMil2": 9176
+    },
+    {
+      "pad": "C_COMP.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2599.4,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2645.4,
+        3860
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [],
+      "reachableAreaMil2": 5468
+    },
+    {
+      "pad": "C_CS1_A.1",
+      "net": "CS1_A",
+      "layer": 1,
+      "x": 3305,
+      "y": 2945.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3305,
+        2899.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 34636
+    },
+    {
+      "pad": "C_CS1_A.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3305,
+      "y": 3024.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        3024.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 41032
+    },
+    {
+      "pad": "C_CS1_B.1",
+      "net": "CS1_B",
+      "layer": 1,
+      "x": 3305,
+      "y": 1835.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3305,
+        1789.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 34636
+    },
+    {
+      "pad": "C_CS1_B.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3305,
+      "y": 1914.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        1914.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 41032
+    },
+    {
+      "pad": "C_CS1_C.1",
+      "net": "CS1_C",
+      "layer": 1,
+      "x": 3305,
+      "y": 725.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3305,
+        679.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 34636
+    },
+    {
+      "pad": "C_CS1_C.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3305,
+      "y": 804.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        804.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 41032
+    },
+    {
+      "pad": "C_CS1_D.1",
+      "net": "CS1_D",
+      "layer": 1,
+      "x": 2210,
+      "y": 725.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2210,
+        679.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 34636
+    },
+    {
+      "pad": "C_CS1_D.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2210,
+      "y": 804.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2164,
+        804.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 40032
+    },
+    {
+      "pad": "C_CS2_A.1",
+      "net": "CS2_A",
+      "layer": 1,
+      "x": 3305,
+      "y": 2760.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        2760.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 35152
+    },
+    {
+      "pad": "C_CS2_A.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3305,
+      "y": 2839.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3305,
+        2885.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 31260
+    },
+    {
+      "pad": "C_CS2_B.1",
+      "net": "CS2_B",
+      "layer": 1,
+      "x": 3305,
+      "y": 1650.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        1650.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 35152
+    },
+    {
+      "pad": "C_CS2_B.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3305,
+      "y": 1729.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3305,
+        1775.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 31260
+    },
+    {
+      "pad": "C_CS2_C.1",
+      "net": "CS2_C",
+      "layer": 1,
+      "x": 3305,
+      "y": 540.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        540.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 35152
+    },
+    {
+      "pad": "C_CS2_C.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3305,
+      "y": 619.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3305,
+        665.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 31260
+    },
+    {
+      "pad": "C_CS2_D.1",
+      "net": "CS2_D",
+      "layer": 1,
+      "x": 2210,
+      "y": 540.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2164,
+        540.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 35152
+    },
+    {
+      "pad": "C_CS2_D.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2210,
+      "y": 619.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2210,
+        665.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 31248
+    },
+    {
+      "pad": "C_CS3_A.1",
+      "net": "CS3_A",
+      "layer": 1,
+      "x": 3305,
+      "y": 2575.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        2575.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 46660
+    },
+    {
+      "pad": "C_CS3_A.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3305,
+      "y": 2654.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        2654.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 37992
+    },
+    {
+      "pad": "C_CS3_B.1",
+      "net": "CS3_B",
+      "layer": 1,
+      "x": 3305,
+      "y": 1465.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        1465.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 46660
+    },
+    {
+      "pad": "C_CS3_B.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3305,
+      "y": 1544.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        1544.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 37992
+    },
+    {
+      "pad": "C_CS3_C.1",
+      "net": "CS3_C",
+      "layer": 1,
+      "x": 3305,
+      "y": 355.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        355.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 46660
+    },
+    {
+      "pad": "C_CS3_C.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3305,
+      "y": 434.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3259,
+        434.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 37992
+    },
+    {
+      "pad": "C_CS3_D.1",
+      "net": "CS3_D",
+      "layer": 1,
+      "x": 2210,
+      "y": 355.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2164,
+        355.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 46660
+    },
+    {
+      "pad": "C_CS3_D.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2210,
+      "y": 434.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2164,
+        434.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 37992
+    },
+    {
+      "pad": "C_ENC.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 2620.6,
+      "y": 2925,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2574.6,
+        2925
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+Y",
+        "-X+Y",
+        "-X"
+      ],
+      "reachableAreaMil2": 23024
+    },
+    {
+      "pad": "C_ENC.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2699.4,
+      "y": 2925,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2699.4,
+        2971
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "-X+Y"
+      ],
+      "reachableAreaMil2": 12528
+    },
+    {
+      "pad": "C_HF.1",
+      "net": "BUCK_COMP",
+      "layer": 1,
+      "x": 2695.6,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2649.6,
+        3860
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 14140
+    },
+    {
+      "pad": "C_HF.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2774.4,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 28,
+      "nearestViaSite": [
+        2778.4,
+        3814
+      ],
+      "nearestViaDistanceMil": 46.17358552246079,
+      "escapeDirections": [],
+      "reachableAreaMil2": 5288
+    },
+    {
+      "pad": "C_VS.1",
+      "net": "VM_SENSE",
+      "layer": 1,
+      "x": 1550.6,
+      "y": 630,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1550.6,
+        676
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+Y",
+        "-X+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 39296
+    },
+    {
+      "pad": "C_VS.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 1629.4,
+      "y": 630,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1623.4,
+        676
+      ],
+      "nearestViaDistanceMil": 46.389654018972806,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y"
+      ],
+      "reachableAreaMil2": 31580
+    },
+    {
+      "pad": "D_OR.1",
+      "net": "+5V_MCU",
+      "layer": 1,
+      "x": 1815,
+      "y": 3693.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1757,
+        3693.4
+      ],
+      "nearestViaDistanceMil": 58,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 51116,
+      "unverifiedTransitions": [
+        {
+          "kind": "pad",
+          "id": "e1502ad1cc25a5b4e58",
+          "ref": "H_B1.1",
+          "net": "+5V_MCU",
+          "layer": 12,
+          "reason": "drill not captured as [kind, width, height]"
+        }
+      ]
+    },
+    {
+      "pad": "D_OR.2",
+      "net": "+5V",
+      "layer": 1,
+      "x": 1815,
+      "y": 3866.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1757,
+        3866.6
+      ],
+      "nearestViaDistanceMil": 58,
+      "escapeDirections": [
+        "+X",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 42560
+    },
+    {
+      "pad": "D_TVS.1",
+      "net": "VM_24V",
+      "layer": 1,
+      "x": 3113,
+      "y": 3495,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3053,
+        3495
+      ],
+      "nearestViaDistanceMil": 60,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 68628,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "754bfb46cde7a712",
+          "net": "VM_24V"
+        },
+        {
+          "kind": "via",
+          "id": "37dcf808447b8aef",
+          "net": "VM_24V"
+        },
+        {
+          "kind": "via",
+          "id": "11d1f5d7c8aad466",
+          "net": "VM_24V"
+        }
+      ]
+    },
+    {
+      "pad": "D_TVS.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 3317,
+      "y": 3495,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3257,
+        3495
+      ],
+      "nearestViaDistanceMil": 60,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 72516,
+      "unverifiedTransitions": [
+        {
+          "kind": "pad",
+          "id": "8aecd0f2ad7cf7b0e39",
+          "ref": "J_PWR_IN.4",
+          "net": "GND",
+          "layer": 12,
+          "reason": "drill not captured as [kind, width, height]"
+        }
+      ]
+    },
+    {
+      "pad": "L_BUCK.1",
+      "net": "BUCK_SW",
+      "layer": 1,
+      "x": 2409.9,
+      "y": 3625,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2331.9,
+        3625
+      ],
+      "nearestViaDistanceMil": 78,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 119176
+    },
+    {
+      "pad": "L_BUCK.2",
+      "net": "+5V",
+      "layer": 1,
+      "x": 2150.1,
+      "y": 3625,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2072.1,
+        3625
+      ],
+      "nearestViaDistanceMil": 78,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 127040
+    },
+    {
+      "pad": "R_CAN_TERM.1",
+      "net": "CAN_TERM_SW",
+      "layer": 1,
+      "x": 825.6,
+      "y": 780,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        783.6,
+        780
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 28628
+    },
+    {
+      "pad": "R_CAN_TERM.2",
+      "net": "CANL",
+      "layer": 1,
+      "x": 904.4,
+      "y": 780,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        946.4,
+        780
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 45144
+    },
+    {
+      "pad": "R_COMP.1",
+      "net": "BUCK_COMP",
+      "layer": 1,
+      "x": 2350.6,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2350.6,
+        3906
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X"
+      ],
+      "reachableAreaMil2": 12044
+    },
+    {
+      "pad": "R_COMP.2",
+      "net": "BUCK_COMP_RC",
+      "layer": 1,
+      "x": 2429.4,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2471.4,
+        3860
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X"
+      ],
+      "reachableAreaMil2": 9144
+    },
+    {
+      "pad": "R_CS1_A.1",
+      "net": "CS1_A_RAW",
+      "layer": 1,
+      "x": 3210,
+      "y": 2945.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        2903.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "-X-Y",
+        "-Y"
+      ],
+      "reachableAreaMil2": 8584
+    },
+    {
+      "pad": "R_CS1_A.2",
+      "net": "CS1_A",
+      "layer": 1,
+      "x": 3210,
+      "y": 3024.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        3066.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 37396
+    },
+    {
+      "pad": "R_CS1_B.1",
+      "net": "CS1_B_RAW",
+      "layer": 1,
+      "x": 3210,
+      "y": 1835.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        1793.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "-X-Y",
+        "-Y"
+      ],
+      "reachableAreaMil2": 8584
+    },
+    {
+      "pad": "R_CS1_B.2",
+      "net": "CS1_B",
+      "layer": 1,
+      "x": 3210,
+      "y": 1914.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        1956.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 37396
+    },
+    {
+      "pad": "R_CS1_C.1",
+      "net": "CS1_C_RAW",
+      "layer": 1,
+      "x": 3210,
+      "y": 725.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        683.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "-X-Y",
+        "-Y"
+      ],
+      "reachableAreaMil2": 8584
+    },
+    {
+      "pad": "R_CS1_C.2",
+      "net": "CS1_C",
+      "layer": 1,
+      "x": 3210,
+      "y": 804.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        846.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 37396
+    },
+    {
+      "pad": "R_CS1_D.1",
+      "net": "CS1_D_RAW",
+      "layer": 1,
+      "x": 2115,
+      "y": 725.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2115,
+        683.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "-X-Y",
+        "-Y"
+      ],
+      "reachableAreaMil2": 8584
+    },
+    {
+      "pad": "R_CS1_D.2",
+      "net": "CS1_D",
+      "layer": 1,
+      "x": 2115,
+      "y": 804.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2069,
+        804.4
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 37396
+    },
+    {
+      "pad": "R_CS2_A.1",
+      "net": "CS2_A_RAW",
+      "layer": 1,
+      "x": 3210,
+      "y": 2760.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        2718.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 24164
+    },
+    {
+      "pad": "R_CS2_A.2",
+      "net": "CS2_A",
+      "layer": 1,
+      "x": 3210,
+      "y": 2839.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        2881.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [],
+      "reachableAreaMil2": 6232
+    },
+    {
+      "pad": "R_CS2_B.1",
+      "net": "CS2_B_RAW",
+      "layer": 1,
+      "x": 3210,
+      "y": 1650.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        1608.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 24164
+    },
+    {
+      "pad": "R_CS2_B.2",
+      "net": "CS2_B",
+      "layer": 1,
+      "x": 3210,
+      "y": 1729.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        1771.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [],
+      "reachableAreaMil2": 6232
+    },
+    {
+      "pad": "R_CS2_C.1",
+      "net": "CS2_C_RAW",
+      "layer": 1,
+      "x": 3210,
+      "y": 540.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        498.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 24164
+    },
+    {
+      "pad": "R_CS2_C.2",
+      "net": "CS2_C",
+      "layer": 1,
+      "x": 3210,
+      "y": 619.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        661.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [],
+      "reachableAreaMil2": 6232
+    },
+    {
+      "pad": "R_CS2_D.1",
+      "net": "CS2_D_RAW",
+      "layer": 1,
+      "x": 2115,
+      "y": 540.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2115,
+        498.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 24164
+    },
+    {
+      "pad": "R_CS2_D.2",
+      "net": "CS2_D",
+      "layer": 1,
+      "x": 2115,
+      "y": 619.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2115,
+        661.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [],
+      "reachableAreaMil2": 6232
+    },
+    {
+      "pad": "R_CS3_A.1",
+      "net": "CS3_A_RAW",
+      "layer": 1,
+      "x": 3210,
+      "y": 2575.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        2533.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 39716
+    },
+    {
+      "pad": "R_CS3_A.2",
+      "net": "CS3_A",
+      "layer": 1,
+      "x": 3210,
+      "y": 2654.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        2696.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 32892
+    },
+    {
+      "pad": "R_CS3_B.1",
+      "net": "CS3_B_RAW",
+      "layer": 1,
+      "x": 3210,
+      "y": 1465.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        1423.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 39716
+    },
+    {
+      "pad": "R_CS3_B.2",
+      "net": "CS3_B",
+      "layer": 1,
+      "x": 3210,
+      "y": 1544.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        1586.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 32892
+    },
+    {
+      "pad": "R_CS3_C.1",
+      "net": "CS3_C_RAW",
+      "layer": 1,
+      "x": 3210,
+      "y": 355.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        313.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 39716
+    },
+    {
+      "pad": "R_CS3_C.2",
+      "net": "CS3_C",
+      "layer": 1,
+      "x": 3210,
+      "y": 434.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        3210,
+        476.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 32892
+    },
+    {
+      "pad": "R_CS3_D.1",
+      "net": "CS3_D_RAW",
+      "layer": 1,
+      "x": 2115,
+      "y": 355.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2115,
+        313.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 39716
+    },
+    {
+      "pad": "R_CS3_D.2",
+      "net": "CS3_D",
+      "layer": 1,
+      "x": 2115,
+      "y": 434.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2115,
+        476.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 32892
+    },
+    {
+      "pad": "R_EN.1",
+      "net": "VM_24V",
+      "layer": 1,
+      "x": 2735.6,
+      "y": 3440,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2693.6,
+        3440
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 34516
+    },
+    {
+      "pad": "R_EN.2",
+      "net": "BUCK_EN",
+      "layer": 1,
+      "x": 2814.4,
+      "y": 3440,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2814.4,
+        3486
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X+Y",
+        "+Y",
+        "-X+Y"
+      ],
+      "reachableAreaMil2": 18444
+    },
+    {
+      "pad": "R_ENC_A.1",
+      "net": "ENC_A_P",
+      "layer": 1,
+      "x": 2100.6,
+      "y": 2925,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2058.6,
+        2919
+      ],
+      "nearestViaDistanceMil": 42.42640687119285,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X"
+      ],
+      "reachableAreaMil2": 24164,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "386456b4b8906988",
+          "net": "ENC_A_P"
+        }
+      ]
+    },
+    {
+      "pad": "R_ENC_A.2",
+      "net": "ENC_A_N",
+      "layer": 1,
+      "x": 2179.4,
+      "y": 2925,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2221.4,
+        2925
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [],
+      "reachableAreaMil2": 10884,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "ef2353a4b736a757",
+          "net": "ENC_A_N"
+        }
+      ]
+    },
+    {
+      "pad": "R_ENC_B.1",
+      "net": "ENC_B_P",
+      "layer": 1,
+      "x": 2270.6,
+      "y": 2925,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2270.6,
+        2971
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+Y",
+        "-X+Y",
+        "-X"
+      ],
+      "reachableAreaMil2": 16608
+    },
+    {
+      "pad": "R_ENC_B.2",
+      "net": "ENC_B_N",
+      "layer": 1,
+      "x": 2349.4,
+      "y": 2925,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2391.4,
+        2931
+      ],
+      "nearestViaDistanceMil": 42.42640687119285,
+      "escapeDirections": [
+        "+X",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 25260
+    },
+    {
+      "pad": "R_ENC_I.1",
+      "net": "ENC_I_P",
+      "layer": 1,
+      "x": 2440.6,
+      "y": 2925,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2398.6,
+        2933
+      ],
+      "nearestViaDistanceMil": 42.755116652863904,
+      "escapeDirections": [],
+      "reachableAreaMil2": 5472,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "05e1c415c16dfc2c",
+          "net": "ENC_I_P"
+        }
+      ]
+    },
+    {
+      "pad": "R_ENC_I.2",
+      "net": "ENC_I_N",
+      "layer": 1,
+      "x": 2519.4,
+      "y": 2925,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2561.4,
+        2915
+      ],
+      "nearestViaDistanceMil": 43.174066289845804,
+      "escapeDirections": [],
+      "reachableAreaMil2": 5704,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "0587d3ff5b21d969",
+          "net": "ENC_I_N"
+        }
+      ]
+    },
+    {
+      "pad": "R_FB1.1",
+      "net": "+5V",
+      "layer": 1,
+      "x": 2030.6,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1988.6,
+        3860
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 32800
+    },
+    {
+      "pad": "R_FB1.2",
+      "net": "BUCK_FB",
+      "layer": 1,
+      "x": 2109.4,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2109.4,
+        3814
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 28560
+    },
+    {
+      "pad": "R_FB2.1",
+      "net": "BUCK_FB",
+      "layer": 1,
+      "x": 2190.6,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2190.6,
+        3814
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 32896
+    },
+    {
+      "pad": "R_FB2.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2269.4,
+      "y": 3860,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2269.4,
+        3906
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X+Y",
+        "-X+Y",
+        "-X"
+      ],
+      "reachableAreaMil2": 10948
+    },
+    {
+      "pad": "R_PU1_A.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 125,
+      "y": 375.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        171,
+        375.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 19760
+    },
+    {
+      "pad": "R_PU1_A.2",
+      "net": "HALL1_A",
+      "layer": 1,
+      "x": 125,
+      "y": 454.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        107,
+        496.4
+      ],
+      "nearestViaDistanceMil": 45.69463863518345,
+      "escapeDirections": [
+        "+Y",
+        "-X+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 28848
+    },
+    {
+      "pad": "R_PU1_B.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 705,
+      "y": 375.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        705,
+        333.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 38320
+    },
+    {
+      "pad": "R_PU1_B.2",
+      "net": "HALL1_B",
+      "layer": 1,
+      "x": 705,
+      "y": 454.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        705,
+        496.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "-X+Y",
+        "-X",
+        "-X-Y"
+      ],
+      "reachableAreaMil2": 35056,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "f3105a5457f9ebd3",
+          "net": "HALL1_B"
+        }
+      ]
+    },
+    {
+      "pad": "R_PU1_C.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 1285,
+      "y": 375.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1285,
+        333.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 36164
+    },
+    {
+      "pad": "R_PU1_C.2",
+      "net": "HALL1_C",
+      "layer": 1,
+      "x": 1285,
+      "y": 454.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1285,
+        496.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y"
+      ],
+      "reachableAreaMil2": 41180
+    },
+    {
+      "pad": "R_PU2_A.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 275,
+      "y": 375.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        257,
+        333.6
+      ],
+      "nearestViaDistanceMil": 45.69463863518345,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 37376
+    },
+    {
+      "pad": "R_PU2_A.2",
+      "net": "HALL2_A",
+      "layer": 1,
+      "x": 275,
+      "y": 454.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        275,
+        496.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X+Y",
+        "+Y",
+        "-X+Y"
+      ],
+      "reachableAreaMil2": 26220,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "5298f57032e6d57c",
+          "net": "HALL2_A"
+        }
+      ]
+    },
+    {
+      "pad": "R_PU2_B.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 855,
+      "y": 375.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        855,
+        333.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 36336
+    },
+    {
+      "pad": "R_PU2_B.2",
+      "net": "HALL2_B",
+      "layer": 1,
+      "x": 855,
+      "y": 454.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        855,
+        496.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X"
+      ],
+      "reachableAreaMil2": 36628,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "bec2a48200228317",
+          "net": "HALL2_B"
+        }
+      ]
+    },
+    {
+      "pad": "R_PU2_C.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 1435,
+      "y": 375.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1435,
+        333.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 29732
+    },
+    {
+      "pad": "R_PU2_C.2",
+      "net": "HALL2_C",
+      "layer": 1,
+      "x": 1435,
+      "y": 454.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1435,
+        496.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X"
+      ],
+      "reachableAreaMil2": 34604,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "5d481a5574ba6b43",
+          "net": "HALL2_C"
+        }
+      ]
+    },
+    {
+      "pad": "R_PU3_A.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 425,
+      "y": 375.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        379,
+        375.6
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "+X",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 32852
+    },
+    {
+      "pad": "R_PU3_A.2",
+      "net": "HALL3_A",
+      "layer": 1,
+      "x": 425,
+      "y": 454.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        425,
+        496.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y"
+      ],
+      "reachableAreaMil2": 18460,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "41914ce04019943c",
+          "net": "HALL3_A"
+        }
+      ]
+    },
+    {
+      "pad": "R_PU3_B.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 1005,
+      "y": 375.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1005,
+        333.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 39440
+    },
+    {
+      "pad": "R_PU3_B.2",
+      "net": "HALL3_B",
+      "layer": 1,
+      "x": 1005,
+      "y": 454.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1005,
+        496.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 38872
+    },
+    {
+      "pad": "R_PU3_C.1",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 1585,
+      "y": 375.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1585,
+        333.6
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 39960
+    },
+    {
+      "pad": "R_PU3_C.2",
+      "net": "HALL3_C",
+      "layer": 1,
+      "x": 1585,
+      "y": 454.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1585,
+        496.4
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X+Y",
+        "-X+Y",
+        "-X"
+      ],
+      "reachableAreaMil2": 28416
+    },
+    {
+      "pad": "R_RT.1",
+      "net": "BUCK_RT",
+      "layer": 1,
+      "x": 2555.6,
+      "y": 3440,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2513.6,
+        3440
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 38056
+    },
+    {
+      "pad": "R_RT.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 2634.4,
+      "y": 3440,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2634.4,
+        3394
+      ],
+      "nearestViaDistanceMil": 46,
+      "escapeDirections": [
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 23864
+    },
+    {
+      "pad": "R_VS1.1",
+      "net": "VM_24V",
+      "layer": 1,
+      "x": 1550.6,
+      "y": 840,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1574.6,
+        794
+      ],
+      "nearestViaDistanceMil": 51.88448708429139,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 15608
+    },
+    {
+      "pad": "R_VS1.2",
+      "net": "VM_SENSE",
+      "layer": 1,
+      "x": 1629.4,
+      "y": 840,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1671.4,
+        840
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 30652
+    },
+    {
+      "pad": "R_VS2.1",
+      "net": "VM_SENSE",
+      "layer": 1,
+      "x": 1550.6,
+      "y": 735,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1508.6,
+        735
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X-Y",
+        "-Y"
+      ],
+      "reachableAreaMil2": 39132
+    },
+    {
+      "pad": "R_VS2.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 1629.4,
+      "y": 735,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1671.4,
+        735
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 27268
+    },
+    {
+      "pad": "U_BUCK.1",
+      "net": "BUCK_BOOT",
+      "layer": 1,
+      "x": 2635,
+      "y": 3525.5,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2605,
+        3525.5
+      ],
+      "nearestViaDistanceMil": 30,
+      "escapeDirections": [
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y"
+      ],
+      "reachableAreaMil2": 17508
+    },
+    {
+      "pad": "U_BUCK.2",
+      "net": "VM_24V",
+      "layer": 1,
+      "x": 2685,
+      "y": 3525.5,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2685,
+        3483.5
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 10932
+    },
+    {
+      "pad": "U_BUCK.3",
+      "net": "BUCK_EN",
+      "layer": 1,
+      "x": 2735,
+      "y": 3525.5,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2715,
+        3485.5
+      ],
+      "nearestViaDistanceMil": 44.721359549995796,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 17852
+    },
+    {
+      "pad": "U_BUCK.4",
+      "net": "BUCK_RT",
+      "layer": 1,
+      "x": 2785,
+      "y": 3525.5,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2815,
+        3525.5
+      ],
+      "nearestViaDistanceMil": 30,
+      "escapeDirections": [
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 21276
+    },
+    {
+      "pad": "U_BUCK.5",
+      "net": "BUCK_FB",
+      "layer": 1,
+      "x": 2785,
+      "y": 3754.5,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2785,
+        3796.5
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 20184
+    },
+    {
+      "pad": "U_BUCK.6",
+      "net": "BUCK_COMP",
+      "layer": 1,
+      "x": 2735,
+      "y": 3754.5,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2735,
+        3712.5
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 20432
+    },
+    {
+      "pad": "U_BUCK.7",
+      "net": "GND",
+      "layer": 1,
+      "x": 2685,
+      "y": 3754.5,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2685,
+        3712.5
+      ],
+      "nearestViaDistanceMil": 42,
+      "escapeDirections": [
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 23316,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "e6ee218998447d01",
+          "net": "GND"
+        },
+        {
+          "kind": "via",
+          "id": "174f5da563cbf544",
+          "net": "GND"
+        },
+        {
+          "kind": "via",
+          "id": "1e0182fbd8561f56",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "pad": "U_BUCK.8",
+      "net": "BUCK_SW",
+      "layer": 1,
+      "x": 2635,
+      "y": 3754.5,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2605,
+        3754.5
+      ],
+      "nearestViaDistanceMil": 30,
+      "escapeDirections": [
+        "+X",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 25152
+    },
+    {
+      "pad": "U_BUCK.9",
+      "net": "GND",
+      "layer": 1,
+      "x": 2710,
+      "y": 3640,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2710,
+        3706
+      ],
+      "nearestViaDistanceMil": 66,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 56252,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "6942a7b69de1a099",
+          "net": "GND"
+        },
+        {
+          "kind": "via",
+          "id": "e6ee218998447d01",
+          "net": "GND"
+        },
+        {
+          "kind": "via",
+          "id": "fef623fc716cb01a",
+          "net": "GND"
+        },
+        {
+          "kind": "via",
+          "id": "174f5da563cbf544",
+          "net": "GND"
+        },
+        {
+          "kind": "via",
+          "id": "47cb14873668e06e",
+          "net": "GND"
+        },
+        {
+          "kind": "via",
+          "id": "1e0182fbd8561f56",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "pad": "U_CAN.1",
+      "net": "CAN1_TX",
+      "layer": 1,
+      "x": 105,
+      "y": 642.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        75,
+        642.6
+      ],
+      "nearestViaDistanceMil": 30,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-Y"
+      ],
+      "reachableAreaMil2": 28776
+    },
+    {
+      "pad": "U_CAN.2",
+      "net": "GND",
+      "layer": 1,
+      "x": 155,
+      "y": 642.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        131,
+        600.6
+      ],
+      "nearestViaDistanceMil": 48.373546489791295,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 30872
+    },
+    {
+      "pad": "U_CAN.3",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 205,
+      "y": 642.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        181,
+        600.6
+      ],
+      "nearestViaDistanceMil": 48.373546489791295,
+      "escapeDirections": [
+        "+X",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 24832
+    },
+    {
+      "pad": "U_CAN.4",
+      "net": "CAN1_RX",
+      "layer": 1,
+      "x": 255,
+      "y": 642.6,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        299,
+        638.6
+      ],
+      "nearestViaDistanceMil": 44.181444068749045,
+      "escapeDirections": [
+        "+X",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 20360
+    },
+    {
+      "pad": "U_CAN.6",
+      "net": "CANL",
+      "layer": 1,
+      "x": 205,
+      "y": 847.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        181,
+        889.4
+      ],
+      "nearestViaDistanceMil": 48.373546489791295,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 34784
+    },
+    {
+      "pad": "U_CAN.7",
+      "net": "CANH",
+      "layer": 1,
+      "x": 155,
+      "y": 847.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        179,
+        805.4
+      ],
+      "nearestViaDistanceMil": 48.373546489791295,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 26820
+    },
+    {
+      "pad": "U_CAN.8",
+      "net": "GND",
+      "layer": 1,
+      "x": 105,
+      "y": 847.4,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        99,
+        789.4
+      ],
+      "nearestViaDistanceMil": 58.309518948453,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 17544
+    },
+    {
+      "pad": "U_ENC.1",
+      "net": "ENC_A_N",
+      "layer": 1,
+      "x": 1997.7,
+      "y": 2970,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2007.7,
+        2940
+      ],
+      "nearestViaDistanceMil": 31.622776601683796,
+      "escapeDirections": [],
+      "reachableAreaMil2": 9392,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "cecbb607e3fddb9f",
+          "net": "ENC_A_N"
+        }
+      ]
+    },
+    {
+      "pad": "U_ENC.10",
+      "net": "ENC_I_P",
+      "layer": 1,
+      "x": 1782.3,
+      "y": 3270,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1856.3,
+        3242
+      ],
+      "nearestViaDistanceMil": 79.12016177940993,
+      "escapeDirections": [
+        "+X",
+        "-X-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 20092
+    },
+    {
+      "pad": "U_ENC.11",
+      "net": "ENC_I",
+      "layer": 1,
+      "x": 1782.3,
+      "y": 3220,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1726.3,
+        3180
+      ],
+      "nearestViaDistanceMil": 68.81860213634101,
+      "escapeDirections": [
+        "+X",
+        "-X-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 21472,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "c87c2acd6a264d26",
+          "net": "ENC_I"
+        }
+      ]
+    },
+    {
+      "pad": "U_ENC.12",
+      "net": "GND",
+      "layer": 1,
+      "x": 1782.3,
+      "y": 3170,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1730.3,
+        3152
+      ],
+      "nearestViaDistanceMil": 55.02726596879042,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 24540
+    },
+    {
+      "pad": "U_ENC.14",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 1782.3,
+      "y": 3070,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1730.3,
+        3052
+      ],
+      "nearestViaDistanceMil": 55.02726596879042,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 36000
+    },
+    {
+      "pad": "U_ENC.15",
+      "net": "GND",
+      "layer": 1,
+      "x": 1782.3,
+      "y": 3020,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1838.3,
+        3012
+      ],
+      "nearestViaDistanceMil": 56.568542494923804,
+      "escapeDirections": [
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 15064
+    },
+    {
+      "pad": "U_ENC.16",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 1782.3,
+      "y": 2970,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1782.3,
+        2940
+      ],
+      "nearestViaDistanceMil": 30,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 41860
+    },
+    {
+      "pad": "U_ENC.2",
+      "net": "ENC_A_P",
+      "layer": 1,
+      "x": 1997.7,
+      "y": 3020,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2043.7,
+        3044
+      ],
+      "nearestViaDistanceMil": 51.88448708429139,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 19168
+    },
+    {
+      "pad": "U_ENC.3",
+      "net": "ENC_A",
+      "layer": 1,
+      "x": 1997.7,
+      "y": 3070,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2043.7,
+        3046
+      ],
+      "nearestViaDistanceMil": 51.88448708429139,
+      "escapeDirections": [
+        "+X",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 12392,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "40cf0530a7f11f65",
+          "net": "ENC_A"
+        }
+      ]
+    },
+    {
+      "pad": "U_ENC.4",
+      "net": "+3V3",
+      "layer": 1,
+      "x": 1997.7,
+      "y": 3120,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2047.7,
+        3140
+      ],
+      "nearestViaDistanceMil": 53.851648071345046,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 23924
+    },
+    {
+      "pad": "U_ENC.5",
+      "net": "ENC_B",
+      "layer": 1,
+      "x": 1997.7,
+      "y": 3170,
+      "status": "pass",
+      "viaSites": 0,
+      "escapeDirections": [],
+      "reachableAreaMil2": 6572,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "2a054971f958f3a9",
+          "net": "ENC_B"
+        }
+      ]
+    },
+    {
+      "pad": "U_ENC.6",
+      "net": "ENC_B_P",
+      "layer": 1,
+      "x": 1997.7,
+      "y": 3220,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2043.7,
+        3244
+      ],
+      "nearestViaDistanceMil": 51.88448708429139,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 20500,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "ed9f15f04545e729",
+          "net": "ENC_B_P"
+        }
+      ]
+    },
+    {
+      "pad": "U_ENC.7",
+      "net": "ENC_B_N",
+      "layer": 1,
+      "x": 1997.7,
+      "y": 3270,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        2043.7,
+        3246
+      ],
+      "nearestViaDistanceMil": 51.88448708429139,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "+Y",
+        "-X+Y",
+        "-X",
+        "-X-Y",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 31444,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "7bb12a53a2bfa3eb",
+          "net": "ENC_B_N"
+        }
+      ]
+    },
+    {
+      "pad": "U_ENC.8",
+      "net": "GND",
+      "layer": 1,
+      "x": 1997.7,
+      "y": 3320,
+      "status": "pass",
+      "viaSites": 32,
+      "viaSitesCapped": true,
+      "nearestViaSite": [
+        1997.7,
+        3350
+      ],
+      "nearestViaDistanceMil": 30,
+      "escapeDirections": [
+        "+X",
+        "+X+Y",
+        "-X+Y",
+        "-X",
+        "+X-Y"
+      ],
+      "reachableAreaMil2": 26952
+    },
+    {
+      "pad": "U_ENC.9",
+      "net": "ENC_I_N",
+      "layer": 1,
+      "x": 1782.3,
+      "y": 3320,
+      "status": "pass",
+      "viaSites": 1,
+      "nearestViaSite": [
+        1906.3,
+        3298
+      ],
+      "nearestViaDistanceMil": 125.93649193144931,
+      "escapeDirections": [
+        "+X"
+      ],
+      "reachableAreaMil2": 8396,
+      "existingTransitions": [
+        {
+          "kind": "via",
+          "id": "b91ff093f790db4c",
+          "net": "ENC_I_N"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Local necessary condition per pad: neighbouring pads may share one channel; a pass does not reserve capacity or prove whole-net routing.",
+    "Via sites are counted up to 32 in flood order (nearest track path first); viaSitesCapped marks more.",
+    "Track flood uses the minimum track width on the pad's own copper layer at a fixed grid; via sites are sampled on the same grid, so a fail means no witness at this resolution.",
+    "Via sites are checked against every pad, every via and the copper/keepouts on every copper layer that carries any; negative plane-layer copper (automatic anti-pads) is not modelled.",
+    "Escape radius is measured from the source pad's copper edge.",
+    "A reachable same-net via proves a layer change only on a measured two-layer board (via readback has no type or layer span); a reachable same-net through-hole pad needs a captured drill and metallization=true. Otherwise it is reported as unverified and, if it is the pad's only way out, the check is incomplete.",
+    "Board slots (MULTI-layer cutouts) keep max(8 mil, clearance, copper-to-edge) from copper and vias; stroked pour/fill outlines add half their stroke width.",
+    "Through-hole pads already reach every layer and are not flooded."
+  ]
+}

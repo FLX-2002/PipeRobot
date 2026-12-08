@@ -1,0 +1,4111 @@
+{
+  "id": "req_319",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:54:05.6686446Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 1170,
+          "maxY": 825,
+          "minX": 0,
+          "minY": 0
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4",
+          "uuid": "728256f84c79747d"
+        },
+        "componentType": "sheet",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "",
+          "uuid": "728256f84c79747d"
+        },
+        "mirror": false,
+        "name": "",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "@Assembly Variant": "Basic",
+          "@Board Name": "Board1",
+          "@Create Date": "2026-12-01",
+          "@Create Time": "12:35:12",
+          "@Page Count": "1",
+          "@Page Name": "P1",
+          "@Page No": "1",
+          "@Project Name": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "@Schematic Name": "Schematic1",
+          "@Update Date": "2026-12-01",
+          "@Update Time": "12:53:52",
+          "Blade Width": "10",
+          "Border": "1",
+          "Color": "",
+          "Company": "嘉立创EDA",
+          "Description": "",
+          "Drawed": "",
+          "Height": "825",
+          "Page Size": "A4",
+          "Part Number": "",
+          "Region Start": "1",
+          "Reviewed": "",
+          "Size": "A4",
+          "Title Block": "1",
+          "Title Block Position": "3",
+          "Version": "V1.0",
+          "Width": "1170",
+          "X Region Count": "6",
+          "Y Region Count": "4"
+        },
+        "pins": [],
+        "pinsAvailable": true,
+        "primitiveId": "15ba776c7717692f",
+        "rotation": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Drawing-Symbol_A4",
+          "uuid": "c00e41d2816d0ec2"
+        },
+        "x": 0,
+        "y": 0
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 385.5,
+          "maxY": 810.5,
+          "minX": 294.5,
+          "minY": 79.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "STM32F407ZGT6",
+          "uuid": "c987a9a66eeede8b"
+        },
+        "componentType": "part",
+        "designator": "U1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "c987a9a66eeede8b"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "LQFP-144_L20.0-W20.0-P0.50-LS22.0-BL",
+          "uuid": "e3a4cb9d09373109"
+        },
+        "manufacturer": "ST(意法半导体)",
+        "manufacturerId": "STM32F407ZGT6",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "ADC (Bit)": "12bit",
+          "CPU Core": "ARM Cortex-M4",
+          "CPU Maximum Speed": "168MHz",
+          "Core Size": "32 Bit",
+          "DAC (Bit)": "12bit",
+          "Datasheet": "https://item.szlcsc.com/datasheet/STM32F407ZGT6/19860.html",
+          "Description": "CPU内核:ARM Cortex-M4;CPU最大主频:168MHz;CPU位数:32 Bit;",
+          "EEPROM": "-",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "带DSP和FPU的高性能基础系列ARM Cortex-M4 MCU，具有1 MB Flash、168 MHz CPU、ART加速器、以太网和FSMC",
+          "Number of I/O": "114",
+          "Operating Temperature": "-40℃~+85℃",
+          "Oscillator Type": "内置",
+          "PCB Layer": "",
+          "Program Memory Type": "FLASH",
+          "Program Storage Size": "1MB",
+          "RAM Size": "192KB",
+          "Supplier Footprint": "LQFP-144(20x20)",
+          "Voltage - Supply": "1.8V~3.6V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE2",
+            "pinNumber": "1",
+            "primitiveId": "75e685cf46c7b9d5-e5",
+            "rotation": 180,
+            "x": 285,
+            "y": 800
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE3",
+            "pinNumber": "2",
+            "primitiveId": "75e685cf46c7b9d5-e9",
+            "rotation": 180,
+            "x": 285,
+            "y": 790
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE4",
+            "pinNumber": "3",
+            "primitiveId": "75e685cf46c7b9d5-e13",
+            "rotation": 180,
+            "x": 285,
+            "y": 780
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE5",
+            "pinNumber": "4",
+            "primitiveId": "75e685cf46c7b9d5-e17",
+            "rotation": 180,
+            "x": 285,
+            "y": 770
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE6",
+            "pinNumber": "5",
+            "primitiveId": "75e685cf46c7b9d5-e21",
+            "rotation": 180,
+            "x": 285,
+            "y": 760
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VBAT",
+            "pinNumber": "6",
+            "primitiveId": "75e685cf46c7b9d5-e25",
+            "rotation": 180,
+            "x": 285,
+            "y": 750
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC13",
+            "pinNumber": "7",
+            "primitiveId": "75e685cf46c7b9d5-e29",
+            "rotation": 180,
+            "x": 285,
+            "y": 740
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC14",
+            "pinNumber": "8",
+            "primitiveId": "75e685cf46c7b9d5-e33",
+            "rotation": 180,
+            "x": 285,
+            "y": 730
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC15",
+            "pinNumber": "9",
+            "primitiveId": "75e685cf46c7b9d5-e37",
+            "rotation": 180,
+            "x": 285,
+            "y": 720
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF0",
+            "pinNumber": "10",
+            "primitiveId": "75e685cf46c7b9d5-e41",
+            "rotation": 180,
+            "x": 285,
+            "y": 710
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF1",
+            "pinNumber": "11",
+            "primitiveId": "75e685cf46c7b9d5-e45",
+            "rotation": 180,
+            "x": 285,
+            "y": 700
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF2",
+            "pinNumber": "12",
+            "primitiveId": "75e685cf46c7b9d5-e49",
+            "rotation": 180,
+            "x": 285,
+            "y": 690
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF3",
+            "pinNumber": "13",
+            "primitiveId": "75e685cf46c7b9d5-e53",
+            "rotation": 180,
+            "x": 285,
+            "y": 680
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF4",
+            "pinNumber": "14",
+            "primitiveId": "75e685cf46c7b9d5-e57",
+            "rotation": 180,
+            "x": 285,
+            "y": 670
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF5",
+            "pinNumber": "15",
+            "primitiveId": "75e685cf46c7b9d5-e61",
+            "rotation": 180,
+            "x": 285,
+            "y": 660
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "16",
+            "primitiveId": "75e685cf46c7b9d5-e65",
+            "rotation": 180,
+            "x": 285,
+            "y": 650
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "17",
+            "primitiveId": "75e685cf46c7b9d5-e69",
+            "rotation": 180,
+            "x": 285,
+            "y": 640
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF6",
+            "pinNumber": "18",
+            "primitiveId": "75e685cf46c7b9d5-e73",
+            "rotation": 180,
+            "x": 285,
+            "y": 630
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF7",
+            "pinNumber": "19",
+            "primitiveId": "75e685cf46c7b9d5-e77",
+            "rotation": 180,
+            "x": 285,
+            "y": 620
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF8",
+            "pinNumber": "20",
+            "primitiveId": "75e685cf46c7b9d5-e81",
+            "rotation": 180,
+            "x": 285,
+            "y": 610
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF9",
+            "pinNumber": "21",
+            "primitiveId": "75e685cf46c7b9d5-e85",
+            "rotation": 180,
+            "x": 285,
+            "y": 600
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF10",
+            "pinNumber": "22",
+            "primitiveId": "75e685cf46c7b9d5-e89",
+            "rotation": 180,
+            "x": 285,
+            "y": 590
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PH0",
+            "pinNumber": "23",
+            "primitiveId": "75e685cf46c7b9d5-e93",
+            "rotation": 180,
+            "x": 285,
+            "y": 580
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PH1",
+            "pinNumber": "24",
+            "primitiveId": "75e685cf46c7b9d5-e97",
+            "rotation": 180,
+            "x": 285,
+            "y": 570
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "NRST",
+            "pinNumber": "25",
+            "primitiveId": "75e685cf46c7b9d5-e101",
+            "rotation": 180,
+            "x": 285,
+            "y": 560
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC0",
+            "pinNumber": "26",
+            "primitiveId": "75e685cf46c7b9d5-e105",
+            "rotation": 180,
+            "x": 285,
+            "y": 550
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC1",
+            "pinNumber": "27",
+            "primitiveId": "75e685cf46c7b9d5-e109",
+            "rotation": 180,
+            "x": 285,
+            "y": 540
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC2",
+            "pinNumber": "28",
+            "primitiveId": "75e685cf46c7b9d5-e113",
+            "rotation": 180,
+            "x": 285,
+            "y": 530
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC3",
+            "pinNumber": "29",
+            "primitiveId": "75e685cf46c7b9d5-e117",
+            "rotation": 180,
+            "x": 285,
+            "y": 520
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "30",
+            "primitiveId": "75e685cf46c7b9d5-e121",
+            "rotation": 180,
+            "x": 285,
+            "y": 510
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSSA",
+            "pinNumber": "31",
+            "primitiveId": "75e685cf46c7b9d5-e125",
+            "rotation": 180,
+            "x": 285,
+            "y": 500
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VREF+",
+            "pinNumber": "32",
+            "primitiveId": "75e685cf46c7b9d5-e129",
+            "rotation": 180,
+            "x": 285,
+            "y": 490
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDDA",
+            "pinNumber": "33",
+            "primitiveId": "75e685cf46c7b9d5-e133",
+            "rotation": 180,
+            "x": 285,
+            "y": 480
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA0",
+            "pinNumber": "34",
+            "primitiveId": "75e685cf46c7b9d5-e137",
+            "rotation": 180,
+            "x": 285,
+            "y": 470
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA1",
+            "pinNumber": "35",
+            "primitiveId": "75e685cf46c7b9d5-e141",
+            "rotation": 180,
+            "x": 285,
+            "y": 460
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA2",
+            "pinNumber": "36",
+            "primitiveId": "75e685cf46c7b9d5-e145",
+            "rotation": 180,
+            "x": 285,
+            "y": 450
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA3",
+            "pinNumber": "37",
+            "primitiveId": "75e685cf46c7b9d5-e149",
+            "rotation": 180,
+            "x": 285,
+            "y": 440
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "38",
+            "primitiveId": "75e685cf46c7b9d5-e153",
+            "rotation": 180,
+            "x": 285,
+            "y": 430
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "39",
+            "primitiveId": "75e685cf46c7b9d5-e157",
+            "rotation": 180,
+            "x": 285,
+            "y": 420
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA4",
+            "pinNumber": "40",
+            "primitiveId": "75e685cf46c7b9d5-e161",
+            "rotation": 180,
+            "x": 285,
+            "y": 410
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA5",
+            "pinNumber": "41",
+            "primitiveId": "75e685cf46c7b9d5-e165",
+            "rotation": 180,
+            "x": 285,
+            "y": 400
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA6",
+            "pinNumber": "42",
+            "primitiveId": "75e685cf46c7b9d5-e169",
+            "rotation": 180,
+            "x": 285,
+            "y": 390
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA7",
+            "pinNumber": "43",
+            "primitiveId": "75e685cf46c7b9d5-e173",
+            "rotation": 180,
+            "x": 285,
+            "y": 380
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC4",
+            "pinNumber": "44",
+            "primitiveId": "75e685cf46c7b9d5-e177",
+            "rotation": 180,
+            "x": 285,
+            "y": 370
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC5",
+            "pinNumber": "45",
+            "primitiveId": "75e685cf46c7b9d5-e181",
+            "rotation": 180,
+            "x": 285,
+            "y": 360
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB0",
+            "pinNumber": "46",
+            "primitiveId": "75e685cf46c7b9d5-e185",
+            "rotation": 180,
+            "x": 285,
+            "y": 350
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB1",
+            "pinNumber": "47",
+            "primitiveId": "75e685cf46c7b9d5-e189",
+            "rotation": 180,
+            "x": 285,
+            "y": 340
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB2",
+            "pinNumber": "48",
+            "primitiveId": "75e685cf46c7b9d5-e193",
+            "rotation": 180,
+            "x": 285,
+            "y": 330
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF11",
+            "pinNumber": "49",
+            "primitiveId": "75e685cf46c7b9d5-e197",
+            "rotation": 180,
+            "x": 285,
+            "y": 320
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF12",
+            "pinNumber": "50",
+            "primitiveId": "75e685cf46c7b9d5-e201",
+            "rotation": 180,
+            "x": 285,
+            "y": 310
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "51",
+            "primitiveId": "75e685cf46c7b9d5-e205",
+            "rotation": 180,
+            "x": 285,
+            "y": 300
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "52",
+            "primitiveId": "75e685cf46c7b9d5-e209",
+            "rotation": 180,
+            "x": 285,
+            "y": 290
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF13",
+            "pinNumber": "53",
+            "primitiveId": "75e685cf46c7b9d5-e213",
+            "rotation": 180,
+            "x": 285,
+            "y": 280
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF14",
+            "pinNumber": "54",
+            "primitiveId": "75e685cf46c7b9d5-e217",
+            "rotation": 180,
+            "x": 285,
+            "y": 270
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF15",
+            "pinNumber": "55",
+            "primitiveId": "75e685cf46c7b9d5-e221",
+            "rotation": 180,
+            "x": 285,
+            "y": 260
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG0",
+            "pinNumber": "56",
+            "primitiveId": "75e685cf46c7b9d5-e225",
+            "rotation": 180,
+            "x": 285,
+            "y": 250
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG1",
+            "pinNumber": "57",
+            "primitiveId": "75e685cf46c7b9d5-e229",
+            "rotation": 180,
+            "x": 285,
+            "y": 240
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE7",
+            "pinNumber": "58",
+            "primitiveId": "75e685cf46c7b9d5-e233",
+            "rotation": 180,
+            "x": 285,
+            "y": 230
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE8",
+            "pinNumber": "59",
+            "primitiveId": "75e685cf46c7b9d5-e237",
+            "rotation": 180,
+            "x": 285,
+            "y": 220
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE9",
+            "pinNumber": "60",
+            "primitiveId": "75e685cf46c7b9d5-e241",
+            "rotation": 180,
+            "x": 285,
+            "y": 210
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "61",
+            "primitiveId": "75e685cf46c7b9d5-e245",
+            "rotation": 180,
+            "x": 285,
+            "y": 200
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "62",
+            "primitiveId": "75e685cf46c7b9d5-e249",
+            "rotation": 180,
+            "x": 285,
+            "y": 190
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE10",
+            "pinNumber": "63",
+            "primitiveId": "75e685cf46c7b9d5-e253",
+            "rotation": 180,
+            "x": 285,
+            "y": 180
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE11",
+            "pinNumber": "64",
+            "primitiveId": "75e685cf46c7b9d5-e257",
+            "rotation": 180,
+            "x": 285,
+            "y": 170
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE12",
+            "pinNumber": "65",
+            "primitiveId": "75e685cf46c7b9d5-e261",
+            "rotation": 180,
+            "x": 285,
+            "y": 160
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE13",
+            "pinNumber": "66",
+            "primitiveId": "75e685cf46c7b9d5-e265",
+            "rotation": 180,
+            "x": 285,
+            "y": 150
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE14",
+            "pinNumber": "67",
+            "primitiveId": "75e685cf46c7b9d5-e269",
+            "rotation": 180,
+            "x": 285,
+            "y": 140
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE15",
+            "pinNumber": "68",
+            "primitiveId": "75e685cf46c7b9d5-e273",
+            "rotation": 180,
+            "x": 285,
+            "y": 130
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB10",
+            "pinNumber": "69",
+            "primitiveId": "75e685cf46c7b9d5-e277",
+            "rotation": 180,
+            "x": 285,
+            "y": 120
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB11",
+            "pinNumber": "70",
+            "primitiveId": "75e685cf46c7b9d5-e281",
+            "rotation": 180,
+            "x": 285,
+            "y": 110
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VCAP_1",
+            "pinNumber": "71",
+            "primitiveId": "75e685cf46c7b9d5-e285",
+            "rotation": 180,
+            "x": 285,
+            "y": 100
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "72",
+            "primitiveId": "75e685cf46c7b9d5-e289",
+            "rotation": 180,
+            "x": 285,
+            "y": 90
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB12",
+            "pinNumber": "73",
+            "primitiveId": "75e685cf46c7b9d5-e293",
+            "rotation": 0,
+            "x": 395,
+            "y": 90
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB13",
+            "pinNumber": "74",
+            "primitiveId": "75e685cf46c7b9d5-e297",
+            "rotation": 0,
+            "x": 395,
+            "y": 100
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB14",
+            "pinNumber": "75",
+            "primitiveId": "75e685cf46c7b9d5-e301",
+            "rotation": 0,
+            "x": 395,
+            "y": 110
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB15",
+            "pinNumber": "76",
+            "primitiveId": "75e685cf46c7b9d5-e305",
+            "rotation": 0,
+            "x": 395,
+            "y": 120
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD8",
+            "pinNumber": "77",
+            "primitiveId": "75e685cf46c7b9d5-e309",
+            "rotation": 0,
+            "x": 395,
+            "y": 130
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD9",
+            "pinNumber": "78",
+            "primitiveId": "75e685cf46c7b9d5-e313",
+            "rotation": 0,
+            "x": 395,
+            "y": 140
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD10",
+            "pinNumber": "79",
+            "primitiveId": "75e685cf46c7b9d5-e317",
+            "rotation": 0,
+            "x": 395,
+            "y": 150
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD11",
+            "pinNumber": "80",
+            "primitiveId": "75e685cf46c7b9d5-e321",
+            "rotation": 0,
+            "x": 395,
+            "y": 160
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD12",
+            "pinNumber": "81",
+            "primitiveId": "75e685cf46c7b9d5-e325",
+            "rotation": 0,
+            "x": 395,
+            "y": 170
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD13",
+            "pinNumber": "82",
+            "primitiveId": "75e685cf46c7b9d5-e329",
+            "rotation": 0,
+            "x": 395,
+            "y": 180
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "83",
+            "primitiveId": "75e685cf46c7b9d5-e333",
+            "rotation": 0,
+            "x": 395,
+            "y": 190
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "84",
+            "primitiveId": "75e685cf46c7b9d5-e337",
+            "rotation": 0,
+            "x": 395,
+            "y": 200
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD14",
+            "pinNumber": "85",
+            "primitiveId": "75e685cf46c7b9d5-e341",
+            "rotation": 0,
+            "x": 395,
+            "y": 210
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD15",
+            "pinNumber": "86",
+            "primitiveId": "75e685cf46c7b9d5-e345",
+            "rotation": 0,
+            "x": 395,
+            "y": 220
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG2",
+            "pinNumber": "87",
+            "primitiveId": "75e685cf46c7b9d5-e349",
+            "rotation": 0,
+            "x": 395,
+            "y": 230
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG3",
+            "pinNumber": "88",
+            "primitiveId": "75e685cf46c7b9d5-e353",
+            "rotation": 0,
+            "x": 395,
+            "y": 240
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG4",
+            "pinNumber": "89",
+            "primitiveId": "75e685cf46c7b9d5-e357",
+            "rotation": 0,
+            "x": 395,
+            "y": 250
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG5",
+            "pinNumber": "90",
+            "primitiveId": "75e685cf46c7b9d5-e361",
+            "rotation": 0,
+            "x": 395,
+            "y": 260
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG6",
+            "pinNumber": "91",
+            "primitiveId": "75e685cf46c7b9d5-e365",
+            "rotation": 0,
+            "x": 395,
+            "y": 270
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG7",
+            "pinNumber": "92",
+            "primitiveId": "75e685cf46c7b9d5-e369",
+            "rotation": 0,
+            "x": 395,
+            "y": 280
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG8",
+            "pinNumber": "93",
+            "primitiveId": "75e685cf46c7b9d5-e373",
+            "rotation": 0,
+            "x": 395,
+            "y": 290
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "94",
+            "primitiveId": "75e685cf46c7b9d5-e377",
+            "rotation": 0,
+            "x": 395,
+            "y": 300
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "95",
+            "primitiveId": "75e685cf46c7b9d5-e381",
+            "rotation": 0,
+            "x": 395,
+            "y": 310
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC6",
+            "pinNumber": "96",
+            "primitiveId": "75e685cf46c7b9d5-e385",
+            "rotation": 0,
+            "x": 395,
+            "y": 320
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC7",
+            "pinNumber": "97",
+            "primitiveId": "75e685cf46c7b9d5-e389",
+            "rotation": 0,
+            "x": 395,
+            "y": 330
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC8",
+            "pinNumber": "98",
+            "primitiveId": "75e685cf46c7b9d5-e393",
+            "rotation": 0,
+            "x": 395,
+            "y": 340
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC9",
+            "pinNumber": "99",
+            "primitiveId": "75e685cf46c7b9d5-e397",
+            "rotation": 0,
+            "x": 395,
+            "y": 350
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA8",
+            "pinNumber": "100",
+            "primitiveId": "75e685cf46c7b9d5-e401",
+            "rotation": 0,
+            "x": 395,
+            "y": 360
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA9",
+            "pinNumber": "101",
+            "primitiveId": "75e685cf46c7b9d5-e405",
+            "rotation": 0,
+            "x": 395,
+            "y": 370
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA10",
+            "pinNumber": "102",
+            "primitiveId": "75e685cf46c7b9d5-e409",
+            "rotation": 0,
+            "x": 395,
+            "y": 380
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA11",
+            "pinNumber": "103",
+            "primitiveId": "75e685cf46c7b9d5-e413",
+            "rotation": 0,
+            "x": 395,
+            "y": 390
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA12",
+            "pinNumber": "104",
+            "primitiveId": "75e685cf46c7b9d5-e417",
+            "rotation": 0,
+            "x": 395,
+            "y": 400
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA13",
+            "pinNumber": "105",
+            "primitiveId": "75e685cf46c7b9d5-e421",
+            "rotation": 0,
+            "x": 395,
+            "y": 410
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VCAP_2",
+            "pinNumber": "106",
+            "primitiveId": "75e685cf46c7b9d5-e425",
+            "rotation": 0,
+            "x": 395,
+            "y": 420
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "107",
+            "primitiveId": "75e685cf46c7b9d5-e429",
+            "rotation": 0,
+            "x": 395,
+            "y": 430
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "108",
+            "primitiveId": "75e685cf46c7b9d5-e433",
+            "rotation": 0,
+            "x": 395,
+            "y": 440
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA14",
+            "pinNumber": "109",
+            "primitiveId": "75e685cf46c7b9d5-e437",
+            "rotation": 0,
+            "x": 395,
+            "y": 450
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA15",
+            "pinNumber": "110",
+            "primitiveId": "75e685cf46c7b9d5-e441",
+            "rotation": 0,
+            "x": 395,
+            "y": 460
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC10",
+            "pinNumber": "111",
+            "primitiveId": "75e685cf46c7b9d5-e445",
+            "rotation": 0,
+            "x": 395,
+            "y": 470
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC11",
+            "pinNumber": "112",
+            "primitiveId": "75e685cf46c7b9d5-e449",
+            "rotation": 0,
+            "x": 395,
+            "y": 480
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC12",
+            "pinNumber": "113",
+            "primitiveId": "75e685cf46c7b9d5-e453",
+            "rotation": 0,
+            "x": 395,
+            "y": 490
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD0",
+            "pinNumber": "114",
+            "primitiveId": "75e685cf46c7b9d5-e457",
+            "rotation": 0,
+            "x": 395,
+            "y": 500
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD1",
+            "pinNumber": "115",
+            "primitiveId": "75e685cf46c7b9d5-e461",
+            "rotation": 0,
+            "x": 395,
+            "y": 510
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD2",
+            "pinNumber": "116",
+            "primitiveId": "75e685cf46c7b9d5-e465",
+            "rotation": 0,
+            "x": 395,
+            "y": 520
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD3",
+            "pinNumber": "117",
+            "primitiveId": "75e685cf46c7b9d5-e469",
+            "rotation": 0,
+            "x": 395,
+            "y": 530
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD4",
+            "pinNumber": "118",
+            "primitiveId": "75e685cf46c7b9d5-e473",
+            "rotation": 0,
+            "x": 395,
+            "y": 540
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD5",
+            "pinNumber": "119",
+            "primitiveId": "75e685cf46c7b9d5-e477",
+            "rotation": 0,
+            "x": 395,
+            "y": 550
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "120",
+            "primitiveId": "75e685cf46c7b9d5-e481",
+            "rotation": 0,
+            "x": 395,
+            "y": 560
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "121",
+            "primitiveId": "75e685cf46c7b9d5-e485",
+            "rotation": 0,
+            "x": 395,
+            "y": 570
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD6",
+            "pinNumber": "122",
+            "primitiveId": "75e685cf46c7b9d5-e489",
+            "rotation": 0,
+            "x": 395,
+            "y": 580
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD7",
+            "pinNumber": "123",
+            "primitiveId": "75e685cf46c7b9d5-e493",
+            "rotation": 0,
+            "x": 395,
+            "y": 590
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG9",
+            "pinNumber": "124",
+            "primitiveId": "75e685cf46c7b9d5-e497",
+            "rotation": 0,
+            "x": 395,
+            "y": 600
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG10",
+            "pinNumber": "125",
+            "primitiveId": "75e685cf46c7b9d5-e501",
+            "rotation": 0,
+            "x": 395,
+            "y": 610
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG11",
+            "pinNumber": "126",
+            "primitiveId": "75e685cf46c7b9d5-e505",
+            "rotation": 0,
+            "x": 395,
+            "y": 620
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG12",
+            "pinNumber": "127",
+            "primitiveId": "75e685cf46c7b9d5-e509",
+            "rotation": 0,
+            "x": 395,
+            "y": 630
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG13",
+            "pinNumber": "128",
+            "primitiveId": "75e685cf46c7b9d5-e513",
+            "rotation": 0,
+            "x": 395,
+            "y": 640
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG14",
+            "pinNumber": "129",
+            "primitiveId": "75e685cf46c7b9d5-e517",
+            "rotation": 0,
+            "x": 395,
+            "y": 650
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "130",
+            "primitiveId": "75e685cf46c7b9d5-e521",
+            "rotation": 0,
+            "x": 395,
+            "y": 660
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "131",
+            "primitiveId": "75e685cf46c7b9d5-e525",
+            "rotation": 0,
+            "x": 395,
+            "y": 670
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG15",
+            "pinNumber": "132",
+            "primitiveId": "75e685cf46c7b9d5-e529",
+            "rotation": 0,
+            "x": 395,
+            "y": 680
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB3",
+            "pinNumber": "133",
+            "primitiveId": "75e685cf46c7b9d5-e533",
+            "rotation": 0,
+            "x": 395,
+            "y": 690
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB4",
+            "pinNumber": "134",
+            "primitiveId": "75e685cf46c7b9d5-e537",
+            "rotation": 0,
+            "x": 395,
+            "y": 700
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB5",
+            "pinNumber": "135",
+            "primitiveId": "75e685cf46c7b9d5-e541",
+            "rotation": 0,
+            "x": 395,
+            "y": 710
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB6",
+            "pinNumber": "136",
+            "primitiveId": "75e685cf46c7b9d5-e545",
+            "rotation": 0,
+            "x": 395,
+            "y": 720
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB7",
+            "pinNumber": "137",
+            "primitiveId": "75e685cf46c7b9d5-e549",
+            "rotation": 0,
+            "x": 395,
+            "y": 730
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BOOT0",
+            "pinNumber": "138",
+            "primitiveId": "75e685cf46c7b9d5-e553",
+            "rotation": 0,
+            "x": 395,
+            "y": 740
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB8",
+            "pinNumber": "139",
+            "primitiveId": "75e685cf46c7b9d5-e557",
+            "rotation": 0,
+            "x": 395,
+            "y": 750
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB9",
+            "pinNumber": "140",
+            "primitiveId": "75e685cf46c7b9d5-e561",
+            "rotation": 0,
+            "x": 395,
+            "y": 760
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE0",
+            "pinNumber": "141",
+            "primitiveId": "75e685cf46c7b9d5-e565",
+            "rotation": 0,
+            "x": 395,
+            "y": 770
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE1",
+            "pinNumber": "142",
+            "primitiveId": "75e685cf46c7b9d5-e569",
+            "rotation": 0,
+            "x": 395,
+            "y": 780
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PDR_ON",
+            "pinNumber": "143",
+            "primitiveId": "75e685cf46c7b9d5-e573",
+            "rotation": 0,
+            "x": 395,
+            "y": 790
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "144",
+            "primitiveId": "75e685cf46c7b9d5-e577",
+            "rotation": 0,
+            "x": 395,
+            "y": 800
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "75e685cf46c7b9d5",
+        "rotation": 0,
+        "subPartName": "STM32F407ZGT6.1",
+        "supplier": "LCSC",
+        "supplierId": "C19156",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "STM32F407ZGT6",
+          "uuid": "8c865a2863e5875e"
+        },
+        "uniqueId": "gge1",
+        "x": 340,
+        "y": 445
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 140.5,
+          "maxY": 760.5,
+          "minX": 99.5,
+          "minY": 719.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "X32258MSB4SI",
+          "uuid": "ace5329b2264fade"
+        },
+        "componentType": "part",
+        "designator": "Y1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "ace5329b2264fade"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+          "uuid": "7d87390208f0d1fc"
+        },
+        "manufacturer": "YXC(扬兴晶振)",
+        "manufacturerId": "X32258MSB4SI",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/X32258MSB4SI/2777871.html",
+          "Description": "晶振类型:贴片晶振;频率:8MHz;常温频差:±10ppm;负载电容:20pF;频率稳定度:±20ppm;",
+          "Equivalent Series Resistance(ESR)": "180Ω",
+          "Frequency Stability": "±20ppm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "YSX321SL 8MHZ 4P 3225 20PF ±10PPM -40~85℃ (±20PPM)",
+          "Load Capacitance": "20pF",
+          "Normal temperature Frequency Tolerance": "±10ppm",
+          "Operating Temperature": "-40℃~+85℃",
+          "PCB Layer": "",
+          "Supplier Footprint": "SMD3225-4P",
+          "Type": "贴片晶振",
+          "Value": "8MHz"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "b7abcff1c04a7e52-e3",
+            "rotation": 180,
+            "x": 90,
+            "y": 730
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "b7abcff1c04a7e52-e7",
+            "rotation": 0,
+            "x": 150,
+            "y": 750
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "GND",
+            "pinNumber": "4",
+            "primitiveId": "b7abcff1c04a7e52-e11",
+            "rotation": 180,
+            "x": 90,
+            "y": 750
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "GND",
+            "pinNumber": "2",
+            "primitiveId": "b7abcff1c04a7e52-e15",
+            "rotation": 0,
+            "x": 150,
+            "y": 730
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "b7abcff1c04a7e52",
+        "rotation": 0,
+        "subPartName": "X32258MSB4SI.1",
+        "supplier": "LCSC",
+        "supplierId": "C2682774",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "X32258MSB4SI",
+          "uuid": "6fcd10dc85f682dc"
+        },
+        "uniqueId": "",
+        "x": 120,
+        "y": 740
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 88.5,
+          "maxY": 655.5,
+          "minX": 71.5,
+          "minY": 644.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10C300JB8NNNC",
+          "uuid": "0cb9356481db7288"
+        },
+        "componentType": "part",
+        "designator": "C1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "0cb9356481db7288"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10C300JB8NNNC",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL10C300JB8NNNC/23122.html",
+          "Description": "容值:30pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "停产 30pF ±5% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "C0G",
+          "Tolerance": "±5%",
+          "Value": "30pF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "4628611954a66fcf-e5",
+            "rotation": 90,
+            "x": 80,
+            "y": 665
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "4628611954a66fcf-e9",
+            "rotation": 270,
+            "x": 80,
+            "y": 635
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4628611954a66fcf",
+        "rotation": 270,
+        "subPartName": "CL10C300JB8NNNC.1",
+        "supplier": "LCSC",
+        "supplierId": "C22397",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10C300JB8NNNC",
+          "uuid": "55b3f44d065913e0"
+        },
+        "uniqueId": "",
+        "x": 80,
+        "y": 650
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 168.5,
+          "maxY": 655.5,
+          "minX": 151.5,
+          "minY": 644.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10C300JB8NNNC",
+          "uuid": "0cb9356481db7288"
+        },
+        "componentType": "part",
+        "designator": "C2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "0cb9356481db7288"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10C300JB8NNNC",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL10C300JB8NNNC/23122.html",
+          "Description": "容值:30pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "停产 30pF ±5% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "C0G",
+          "Tolerance": "±5%",
+          "Value": "30pF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "fb771169d55825eb-e5",
+            "rotation": 90,
+            "x": 160,
+            "y": 665
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "fb771169d55825eb-e9",
+            "rotation": 270,
+            "x": 160,
+            "y": 635
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "fb771169d55825eb",
+        "rotation": 270,
+        "subPartName": "CL10C300JB8NNNC.1",
+        "supplier": "LCSC",
+        "supplierId": "C22397",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10C300JB8NNNC",
+          "uuid": "55b3f44d065913e0"
+        },
+        "uniqueId": "",
+        "x": 160,
+        "y": 650
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 140.5,
+          "maxY": 557.5,
+          "minX": 99.5,
+          "minY": 547.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TS-1088-AR02016",
+          "uuid": "98cc379c3f0890d0"
+        },
+        "componentType": "part",
+        "designator": "SW1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "98cc379c3f0890d0"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SW-SMD_L3.9-W3.0-P4.45",
+          "uuid": "6a47a93535aea8f7"
+        },
+        "manufacturer": "XUNPU(讯普)",
+        "manufacturerId": "TS-1088-AR02016",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Actuator Style": "圆形按钮",
+          "Actuator/Cap Color": "黑色",
+          "Circuit": "单刀单掷",
+          "Contact Current": "50mA",
+          "Datasheet": "https://item.szlcsc.com/datasheet/TS-1088-AR02016/763484.html",
+          "Description": "电路结构:单刀单掷;按钮形状:圆形按钮;作用力:1.6N;安装方式:立贴;开关长度:3.9mm;开关宽度:3mm;开关高度:2mm;带支架:不带支架;触点电流:50mA;额定电压:12V;带灯:-;工作寿命:10万次;",
+          "IP Rating": "-",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "3.9*3*2mm 立贴 轻触开关",
+          "Length": "3.9mm",
+          "Life": "10万次",
+          "Mounting Type": "立贴",
+          "Operating Force": "1.6N",
+          "Operating Temperature": "-30℃~+80℃",
+          "PCB Layer": "",
+          "Supplier Footprint": "SMD,4x3mm",
+          "Switch Height": "2mm",
+          "Termination Style": "SMD接片",
+          "Voltage Rating": "12V",
+          "Width": "3mm",
+          "With Lamp": "-",
+          "with Bracket": "不带支架"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "028f3bb75916f4cb-e3",
+            "rotation": 0,
+            "x": 150,
+            "y": 550
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "028f3bb75916f4cb-e7",
+            "rotation": 180,
+            "x": 90,
+            "y": 550
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "028f3bb75916f4cb",
+        "rotation": 0,
+        "subPartName": "TS-1088-AR02016.1",
+        "supplier": "LCSC",
+        "supplierId": "C720477",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "TS-1088-AR02016",
+          "uuid": "efe726c4e0db69e0"
+        },
+        "uniqueId": "",
+        "x": 120,
+        "y": 550
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 64.5,
+          "maxY": 560.5,
+          "minX": 55.5,
+          "minY": 539.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1002T5E",
+          "uuid": "10e2e9e3db1923ff"
+        },
+        "componentType": "part",
+        "designator": "R1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "10e2e9e3db1923ff"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0603",
+          "uuid": "24f4f7a22f82c952"
+        },
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1002T5E",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+          "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+          "Operating Temperature": "-55℃~+155℃",
+          "PCB Layer": "",
+          "Power(Watts)": "100mW",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Tolerance": "±1%",
+          "Type": "厚膜电阻",
+          "Value": "10kΩ",
+          "Voltage-Supply(Max)": "75V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "02a8d7603dc953bb-e3",
+            "rotation": 270,
+            "x": 59.99999999999999,
+            "y": 530
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "02a8d7603dc953bb-e7",
+            "rotation": 90,
+            "x": 60.00000000000001,
+            "y": 570
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "02a8d7603dc953bb",
+        "rotation": 270,
+        "subPartName": "0603WAF1002T5E.1",
+        "supplier": "LCSC",
+        "supplierId": "C25804",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1002T5E",
+          "uuid": "7ac62afddb1071cf"
+        },
+        "uniqueId": "",
+        "x": 60,
+        "y": 550
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 188.5,
+          "maxY": 560.5,
+          "minX": 171.5,
+          "minY": 539.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "4db32cd1def6c677-e1",
+            "rotation": 90,
+            "x": 180,
+            "y": 570
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "4db32cd1def6c677-e7",
+            "rotation": 270,
+            "x": 180,
+            "y": 530
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4db32cd1def6c677",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 180,
+        "y": 550
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 97.16408,
+          "maxY": 424.8329,
+          "minX": 62.61789,
+          "minY": 419.55468
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "BLM18PG121SN1D",
+          "uuid": "1f9b5ee471ed35f7"
+        },
+        "componentType": "part",
+        "designator": "FB1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "1f9b5ee471ed35f7"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "L0603",
+          "uuid": "4367874f09fe350d"
+        },
+        "manufacturer": "muRata(村田)",
+        "manufacturerId": "BLM18PG121SN1D",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Current Rating": "2A",
+          "DC Resistance(DCR)": "50mΩ",
+          "Datasheet": "https://item.szlcsc.com/datasheet/BLM18PG121SN1D/15379.html",
+          "Description": "阻抗@频率:120Ω@100MHz;误差:±25%;直流电阻(DCR):50mΩ;",
+          "Impedance @ Frequency": "120Ω@100MHz",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "单路 0603磁珠 阻抗120Ω@100MHz",
+          "Number of Circuits": "1",
+          "Operating Temperature": "-55℃~+125℃",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Tolerance": "±25%"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "8fb61d928daf4335-e3",
+            "rotation": 0,
+            "x": 100,
+            "y": 420
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "8fb61d928daf4335-e7",
+            "rotation": 180,
+            "x": 60,
+            "y": 420
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "8fb61d928daf4335",
+        "rotation": 0,
+        "subPartName": "BLM18PG121SN1D_C14709.1",
+        "supplier": "LCSC",
+        "supplierId": "C14709",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "BLM18PG121SN1D_C14709",
+          "uuid": "4f6a3fc3794cab15"
+        },
+        "uniqueId": "",
+        "x": 80,
+        "y": 420
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 148.5,
+          "maxY": 430.5,
+          "minX": 131.5,
+          "minY": 409.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C15",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "21807dea4585f73b-e1",
+            "rotation": 90,
+            "x": 140,
+            "y": 440
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "21807dea4585f73b-e7",
+            "rotation": 270,
+            "x": 140,
+            "y": 400
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "21807dea4585f73b",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 140,
+        "y": 420
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 208.5,
+          "maxY": 430.5,
+          "minX": 191.5,
+          "minY": 409.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10A105KB8NNNC",
+          "uuid": "c59bc5a5dc7a23ab"
+        },
+        "componentType": "part",
+        "designator": "C16",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "c59bc5a5dc7a23ab"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10A105KB8NNNC",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL10A105KB8NNNC/16531.html",
+          "Description": "容值:1uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "1uF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "1uF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "9fc9cdbd7c4cd917-e4",
+            "rotation": 270,
+            "x": 200,
+            "y": 400
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "9fc9cdbd7c4cd917-e10",
+            "rotation": 90,
+            "x": 200,
+            "y": 440
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9fc9cdbd7c4cd917",
+        "rotation": 270,
+        "subPartName": "CL10A105KB8NNNC.1",
+        "supplier": "LCSC",
+        "supplierId": "C15849",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10A105KB8NNNC",
+          "uuid": "0c6427f41ab8d8ca"
+        },
+        "uniqueId": "",
+        "x": 200,
+        "y": 420
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 98.5,
+          "maxY": 285.5,
+          "minX": 81.5,
+          "minY": 274.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10A225KO8NNNC",
+          "uuid": "5ac6deb5fa1eca55"
+        },
+        "componentType": "part",
+        "designator": "C4",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "5ac6deb5fa1eca55"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10A225KO8NNNC",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL10A225KO8NNNC/24366.html",
+          "Description": "容值:2.2uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "2.2uF ±10% 16V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "2.2uF",
+          "Voltage Rating": "16V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "ffcf3acc7bb32ecb-e5",
+            "rotation": 90,
+            "x": 90,
+            "y": 295
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "ffcf3acc7bb32ecb-e9",
+            "rotation": 270,
+            "x": 90,
+            "y": 265
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ffcf3acc7bb32ecb",
+        "rotation": 270,
+        "subPartName": "CL10A225KO8NNNC.1",
+        "supplier": "LCSC",
+        "supplierId": "C23630",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10A225KO8NNNC",
+          "uuid": "bee4ba995eb39fab"
+        },
+        "uniqueId": "",
+        "x": 90,
+        "y": 280
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 168.5,
+          "maxY": 285.5,
+          "minX": 151.5,
+          "minY": 274.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10A225KO8NNNC",
+          "uuid": "5ac6deb5fa1eca55"
+        },
+        "componentType": "part",
+        "designator": "C5",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "5ac6deb5fa1eca55"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10A225KO8NNNC",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CL10A225KO8NNNC/24366.html",
+          "Description": "容值:2.2uF;精度:±10%;额定电压:16V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "2.2uF ±10% 16V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "2.2uF",
+          "Voltage Rating": "16V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "27537bb19d4fc25c-e5",
+            "rotation": 90,
+            "x": 160,
+            "y": 295
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "27537bb19d4fc25c-e9",
+            "rotation": 270,
+            "x": 160,
+            "y": 265
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "27537bb19d4fc25c",
+        "rotation": 270,
+        "subPartName": "CL10A225KO8NNNC.1",
+        "supplier": "LCSC",
+        "supplierId": "C23630",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CL10A225KO8NNNC",
+          "uuid": "bee4ba995eb39fab"
+        },
+        "uniqueId": "",
+        "x": 160,
+        "y": 280
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 630.5,
+          "maxY": 745.5,
+          "minX": 609.5,
+          "minY": 694.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-04P-RD",
+          "uuid": "66efc518e03ba28d"
+        },
+        "componentType": "part",
+        "designator": "J2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "66efc518e03ba28d"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_4P-P2.54_PZ254V-11-04P-YL",
+          "uuid": "9a6e0089e8ab18e4"
+        },
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerId": "PZ254V-11-04P-RD",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Circluar Pins/Square Pins": "方针",
+          "Color": "红色",
+          "Contact Material": "黄铜",
+          "Current Rating": "3A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/PZ254V-11-04P-RD/43268211.html",
+          "Description": "插针结构:1x4P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:4P;额定电流:3A;配合针长度:6.1mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;工作温度:-40℃~+105℃;颜色:红色;",
+          "Insulation Height": "2.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1x4P 间距:2.54mm 方针 直插",
+          "Length of End Connection Pin": "3mm",
+          "Length of Mating Pin": "6.1mm",
+          "Mounting Type": "直插",
+          "Number of Pins": "4P",
+          "Number of Rows": "单排",
+          "Operating Temperature": "-40℃~+105℃",
+          "PCB Layer": "",
+          "Pin Structure": "1x4P",
+          "Pitch": "2.54mm",
+          "Supplier Footprint": "插件,P=2.54mm"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "c963a614920d50c2-e5",
+            "rotation": 180,
+            "x": 600,
+            "y": 735
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "c963a614920d50c2-e9",
+            "rotation": 180,
+            "x": 600,
+            "y": 725
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "c963a614920d50c2-e13",
+            "rotation": 180,
+            "x": 600,
+            "y": 715
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "4",
+            "pinNumber": "4",
+            "primitiveId": "c963a614920d50c2-e17",
+            "rotation": 180,
+            "x": 600,
+            "y": 705
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c963a614920d50c2",
+        "rotation": 0,
+        "subPartName": "PZ254V-11-04P-RD.1",
+        "supplier": "LCSC",
+        "supplierId": "C41425294",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-04P-RD",
+          "uuid": "0d416219075b967b"
+        },
+        "uniqueId": "",
+        "x": 620,
+        "y": 720
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 750.5,
+          "maxY": 735.5,
+          "minX": 729.5,
+          "minY": 704.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-02P",
+          "uuid": "39828dbb5849d0ad"
+        },
+        "componentType": "part",
+        "designator": "J1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "39828dbb5849d0ad"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_2P-P2.54-V-M",
+          "uuid": "03607ad4f0b13376"
+        },
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerId": "PZ254V-11-02P",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Circluar Pins/Square Pins": "方针",
+          "Color": "黑色",
+          "Contact Material": "黄铜",
+          "Contact Plating": "金",
+          "Current Rating": "3A",
+          "Datasheet": "https://item.szlcsc.com/datasheet/PZ254V-11-02P/502957.html",
+          "Description": "插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6.1mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;",
+          "Insulation Height": "2.5mm",
+          "JLCPCB Part Class": "Extended Part",
+          "LCSC Part Name": "1x2P 间距:2.54mm 方针 直插",
+          "Length of End Connection Pin": "3mm",
+          "Length of Mating Pin": "6.1mm",
+          "Mounting Type": "直插",
+          "Number of Pins": "2P",
+          "Number of Rows": "单排",
+          "Operating Temperature": "-40℃~+105℃",
+          "PCB Layer": "",
+          "Pin Structure": "1x2P",
+          "Pitch": "2.54mm",
+          "Row Spacing": "-",
+          "Supplier Footprint": "插件,P=2.54mm",
+          "Voltage Rating (Max)": "250V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "57b7f1b81efadc09-e5",
+            "rotation": 180,
+            "x": 720,
+            "y": 725
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "57b7f1b81efadc09-e9",
+            "rotation": 180,
+            "x": 720,
+            "y": 715
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "57b7f1b81efadc09",
+        "rotation": 0,
+        "subPartName": "PZ254V-11-02P.1",
+        "supplier": "LCSC",
+        "supplierId": "C492401",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "PZ254V-11-02P",
+          "uuid": "3c4c616ddf8683ed"
+        },
+        "uniqueId": "",
+        "x": 740,
+        "y": 720
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 814.5,
+          "maxY": 730.4999999999999,
+          "minX": 805.5,
+          "minY": 709.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1002T5E",
+          "uuid": "10e2e9e3db1923ff"
+        },
+        "componentType": "part",
+        "designator": "R2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "10e2e9e3db1923ff"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0603",
+          "uuid": "24f4f7a22f82c952"
+        },
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1002T5E",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+          "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+          "Operating Temperature": "-55℃~+155℃",
+          "PCB Layer": "",
+          "Power(Watts)": "100mW",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Tolerance": "±1%",
+          "Type": "厚膜电阻",
+          "Value": "10kΩ",
+          "Voltage-Supply(Max)": "75V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "f8528415b5713b2e-e3",
+            "rotation": 270,
+            "x": 810,
+            "y": 699.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "f8528415b5713b2e-e7",
+            "rotation": 90,
+            "x": 810,
+            "y": 739.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "f8528415b5713b2e",
+        "rotation": 270,
+        "subPartName": "0603WAF1002T5E.1",
+        "supplier": "LCSC",
+        "supplierId": "C25804",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1002T5E",
+          "uuid": "7ac62afddb1071cf"
+        },
+        "uniqueId": "",
+        "x": 810,
+        "y": 720
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 930.5,
+          "maxY": 744.5,
+          "minX": 909.5,
+          "minY": 735.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1001T5E",
+          "uuid": "73a9fa874dc48f73"
+        },
+        "componentType": "part",
+        "designator": "R3",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "73a9fa874dc48f73"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0603",
+          "uuid": "24f4f7a22f82c952"
+        },
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1001T5E",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+          "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+          "Operating Temperature": "-55℃~+155℃",
+          "PCB Layer": "",
+          "Power(Watts)": "100mW",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Tolerance": "±1%",
+          "Type": "厚膜电阻",
+          "Value": "1kΩ",
+          "Voltage-Supply(Max)": "75V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "99e30c53ae2e3635-e3",
+            "rotation": 0,
+            "x": 940,
+            "y": 740
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "99e30c53ae2e3635-e7",
+            "rotation": 180,
+            "x": 900,
+            "y": 740
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "99e30c53ae2e3635",
+        "rotation": 0,
+        "subPartName": "0603WAF1001T5E.1",
+        "supplier": "LCSC",
+        "supplierId": "C21190",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1001T5E",
+          "uuid": "0d99cec0da94b6c6"
+        },
+        "uniqueId": "",
+        "x": 920,
+        "y": 740
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 1015.5,
+          "maxY": 757.5,
+          "minX": 994.5,
+          "minY": 731.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "KT-0603R",
+          "uuid": "95a943e21bc8659c"
+        },
+        "componentType": "part",
+        "designator": "D1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "95a943e21bc8659c"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "LED-SMD_L1.6-W0.8-R-RD",
+          "uuid": "d35f5f7937c752c7"
+        },
+        "manufacturer": "KENTO",
+        "manufacturerId": "KT-0603R",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Color Temperature": "-",
+          "Datasheet": "https://item.szlcsc.com/datasheet/KT-0603R/2659.html",
+          "Description": "灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;",
+          "Diode Configuration": "独立二极管",
+          "Forward Current": "20mA",
+          "Illumination Color": "红色",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "0603 红灯 高亮",
+          "Lamp Holder Type": "1.6mmx0.8mm方形灯头",
+          "Lens Color": "无色透明透镜",
+          "Luminous Intensity": "300mcd",
+          "Mounting Style": "-",
+          "Operating Temperature": "-40℃~+85℃",
+          "PCB Layer": "",
+          "Peak Wavelength": "645nm",
+          "Power(Watts)": "40mW",
+          "Supplier Footprint": "0603",
+          "Viewing Angle": "120°",
+          "Voltage - Forward(Vf)": "1.8V~2.4V",
+          "Wavelength - Dominant": "615nm~630nm"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "K",
+            "pinNumber": "2",
+            "primitiveId": "ea23b874f819c1f4-e5",
+            "rotation": 180,
+            "x": 990,
+            "y": 740
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "A",
+            "pinNumber": "1",
+            "primitiveId": "ea23b874f819c1f4-e11",
+            "rotation": 0,
+            "x": 1030,
+            "y": 740
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ea23b874f819c1f4",
+        "rotation": 0,
+        "subPartName": "KT-0603R.1",
+        "supplier": "LCSC",
+        "supplierId": "C2286",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "KT-0603R",
+          "uuid": "7ce70d07efa65acc"
+        },
+        "uniqueId": "",
+        "x": 1010,
+        "y": 740
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 930.5,
+          "maxY": 664.5,
+          "minX": 909.5,
+          "minY": 655.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1001T5E",
+          "uuid": "73a9fa874dc48f73"
+        },
+        "componentType": "part",
+        "designator": "R4",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "73a9fa874dc48f73"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0603",
+          "uuid": "24f4f7a22f82c952"
+        },
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1001T5E",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+          "Description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+          "Operating Temperature": "-55℃~+155℃",
+          "PCB Layer": "",
+          "Power(Watts)": "100mW",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "±100ppm/℃",
+          "Tolerance": "±1%",
+          "Type": "厚膜电阻",
+          "Value": "1kΩ",
+          "Voltage-Supply(Max)": "75V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "9d4338457c7e8550-e3",
+            "rotation": 0,
+            "x": 940,
+            "y": 660
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "9d4338457c7e8550-e7",
+            "rotation": 180,
+            "x": 900,
+            "y": 660
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9d4338457c7e8550",
+        "rotation": 0,
+        "subPartName": "0603WAF1001T5E.1",
+        "supplier": "LCSC",
+        "supplierId": "C21190",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "0603WAF1001T5E",
+          "uuid": "0d99cec0da94b6c6"
+        },
+        "uniqueId": "",
+        "x": 920,
+        "y": 660
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 1015.5,
+          "maxY": 677.5,
+          "minX": 994.5,
+          "minY": 651.5
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "KT-0603R",
+          "uuid": "95a943e21bc8659c"
+        },
+        "componentType": "part",
+        "designator": "D2",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Manufacturer Part}",
+          "uuid": "95a943e21bc8659c"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "LED-SMD_L1.6-W0.8-R-RD",
+          "uuid": "d35f5f7937c752c7"
+        },
+        "manufacturer": "KENTO",
+        "manufacturerId": "KT-0603R",
+        "mirror": false,
+        "name": "={Manufacturer Part}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Color Temperature": "-",
+          "Datasheet": "https://item.szlcsc.com/datasheet/KT-0603R/2659.html",
+          "Description": "灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;",
+          "Diode Configuration": "独立二极管",
+          "Forward Current": "20mA",
+          "Illumination Color": "红色",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "0603 红灯 高亮",
+          "Lamp Holder Type": "1.6mmx0.8mm方形灯头",
+          "Lens Color": "无色透明透镜",
+          "Luminous Intensity": "300mcd",
+          "Mounting Style": "-",
+          "Operating Temperature": "-40℃~+85℃",
+          "PCB Layer": "",
+          "Peak Wavelength": "645nm",
+          "Power(Watts)": "40mW",
+          "Supplier Footprint": "0603",
+          "Viewing Angle": "120°",
+          "Voltage - Forward(Vf)": "1.8V~2.4V",
+          "Wavelength - Dominant": "615nm~630nm"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "K",
+            "pinNumber": "2",
+            "primitiveId": "5fcb70a095ecb724-e5",
+            "rotation": 180,
+            "x": 990,
+            "y": 660
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "A",
+            "pinNumber": "1",
+            "primitiveId": "5fcb70a095ecb724-e11",
+            "rotation": 0,
+            "x": 1030,
+            "y": 660
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "5fcb70a095ecb724",
+        "rotation": 0,
+        "subPartName": "KT-0603R.1",
+        "supplier": "LCSC",
+        "supplierId": "C2286",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "KT-0603R",
+          "uuid": "7ce70d07efa65acc"
+        },
+        "uniqueId": "",
+        "x": 1010,
+        "y": 660
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 628.5,
+          "maxY": 550.4999999999999,
+          "minX": 611.5,
+          "minY": 529.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C6",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "114c6c74a70689d9-e1",
+            "rotation": 90,
+            "x": 620,
+            "y": 559.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "114c6c74a70689d9-e7",
+            "rotation": 270,
+            "x": 620,
+            "y": 519.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "114c6c74a70689d9",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 620,
+        "y": 540
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 708.5,
+          "maxY": 550.4999999999999,
+          "minX": 691.5,
+          "minY": 529.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C7",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "c840b37b9c7dbdbe-e1",
+            "rotation": 90,
+            "x": 700,
+            "y": 559.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "c840b37b9c7dbdbe-e7",
+            "rotation": 270,
+            "x": 700,
+            "y": 519.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c840b37b9c7dbdbe",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 700,
+        "y": 540
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 788.5,
+          "maxY": 550.4999999999999,
+          "minX": 771.5,
+          "minY": 529.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C8",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "ae2b187bc634e71d-e1",
+            "rotation": 90,
+            "x": 780,
+            "y": 559.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "ae2b187bc634e71d-e7",
+            "rotation": 270,
+            "x": 780,
+            "y": 519.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ae2b187bc634e71d",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 780,
+        "y": 540
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 868.5,
+          "maxY": 550.4999999999999,
+          "minX": 851.5,
+          "minY": 529.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C9",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "20af81e5c8c6c704-e1",
+            "rotation": 90,
+            "x": 860,
+            "y": 559.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "20af81e5c8c6c704-e7",
+            "rotation": 270,
+            "x": 860,
+            "y": 519.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "20af81e5c8c6c704",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 860,
+        "y": 540
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 948.5,
+          "maxY": 550.4999999999999,
+          "minX": 931.5,
+          "minY": 529.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C10",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "3ccf87a68e299a39-e1",
+            "rotation": 90,
+            "x": 940,
+            "y": 559.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "3ccf87a68e299a39-e7",
+            "rotation": 270,
+            "x": 940,
+            "y": 519.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "3ccf87a68e299a39",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 940,
+        "y": 540
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 628.5,
+          "maxY": 430.4999999999999,
+          "minX": 611.5,
+          "minY": 409.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C11",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "fddf8b4b5f487c10-e1",
+            "rotation": 90,
+            "x": 620,
+            "y": 439.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "fddf8b4b5f487c10-e7",
+            "rotation": 270,
+            "x": 620,
+            "y": 399.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "fddf8b4b5f487c10",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 620,
+        "y": 420
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 708.5,
+          "maxY": 430.4999999999999,
+          "minX": 691.5,
+          "minY": 409.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C12",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "14e6a13be7b4cac1-e1",
+            "rotation": 90,
+            "x": 700,
+            "y": 439.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "14e6a13be7b4cac1-e7",
+            "rotation": 270,
+            "x": 700,
+            "y": 399.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "14e6a13be7b4cac1",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 700,
+        "y": 420
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 788.5,
+          "maxY": 430.4999999999999,
+          "minX": 771.5,
+          "minY": 409.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "013d56ceb5384b58"
+        },
+        "componentType": "part",
+        "designator": "C13",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "013d56ceb5384b58"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0603",
+          "uuid": "2b7b909a13ac6a80"
+        },
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+          "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "100nF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0603",
+          "Temperature Coefficient": "X7R",
+          "Tolerance": "±10%",
+          "Value": "100nF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "8ce93e3135180ae4-e1",
+            "rotation": 90,
+            "x": 780,
+            "y": 439.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "8ce93e3135180ae4-e7",
+            "rotation": 270,
+            "x": 780,
+            "y": 399.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "8ce93e3135180ae4",
+        "rotation": 270,
+        "subPartName": "CC0603KRX7R9BB104.1",
+        "supplier": "LCSC",
+        "supplierId": "C14663",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CC0603KRX7R9BB104",
+          "uuid": "c107da45d15a9f39"
+        },
+        "uniqueId": "",
+        "x": 780,
+        "y": 420
+      },
+      {
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "bbox": {
+          "maxX": 868.5,
+          "maxY": 430.4999999999999,
+          "minX": 851.5,
+          "minY": 409.4999999999999
+        },
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GRM21BR61H106KE43L",
+          "uuid": "3a90cbeaebbd24bd"
+        },
+        "componentType": "part",
+        "designator": "C14",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "={Value}",
+          "uuid": "3a90cbeaebbd24bd"
+        },
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "6407543dbee993ab"
+        },
+        "manufacturer": "muRata(村田)",
+        "manufacturerId": "GRM21BR61H106KE43L",
+        "mirror": false,
+        "name": "={Value}",
+        "net": "",
+        "netlistAvailable": true,
+        "otherProperty": {
+          "Datasheet": "https://item.szlcsc.com/datasheet/GRM21BR61H106KE43L/439567.html",
+          "Description": "容值:10uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+          "JLCPCB Part Class": "Basic Part",
+          "LCSC Part Name": "10uF ±10% 50V",
+          "PCB Layer": "",
+          "Supplier Footprint": "0805",
+          "Temperature Coefficient": "X5R",
+          "Tolerance": "±10%",
+          "Value": "10uF",
+          "Voltage Rating": "50V"
+        },
+        "pins": [
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "105e42a18d8aade4-e4",
+            "rotation": 90,
+            "x": 860,
+            "y": 439.9999999999999
+          },
+          {
+            "net": "",
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "105e42a18d8aade4-e10",
+            "rotation": 270,
+            "x": 860,
+            "y": 399.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "105e42a18d8aade4",
+        "rotation": 270,
+        "subPartName": "GRM21BR61H106KE43L.1",
+        "supplier": "LCSC",
+        "supplierId": "C440198",
+        "symbol": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "GRM21BR61H106KE43L",
+          "uuid": "cf7e11279cb77a75"
+        },
+        "uniqueId": "",
+        "x": 860,
+        "y": 420
+      }
+    ],
+    "count": 29,
+    "pinNetsAvailable": true,
+    "wires": []
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 281,
+  "seqAbandoned": 0
+}

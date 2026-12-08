@@ -1,0 +1,495 @@
+{
+  "connections": [
+    {
+      "pin": "U7:8",
+      "kind": "net_label",
+      "net": "CP_C"
+    },
+    {
+      "pin": "U7:7",
+      "kind": "net_label",
+      "net": "CPH_C"
+    },
+    {
+      "pin": "U7:6",
+      "kind": "net_label",
+      "net": "CPL_C"
+    },
+    {
+      "pin": "U7:5",
+      "kind": "net_label",
+      "net": "SW_BK_C"
+    },
+    {
+      "pin": "U7:3",
+      "kind": "net_label",
+      "net": "FB_BK_C"
+    },
+    {
+      "pin": "U7:33",
+      "kind": "net_label",
+      "net": "MODE_C"
+    },
+    {
+      "pin": "U7:21",
+      "kind": "net_label",
+      "net": "DRVOFF_C"
+    },
+    {
+      "pin": "U7:22",
+      "kind": "net_label",
+      "net": "NFAULT_C"
+    },
+    {
+      "pin": "U7:23",
+      "kind": "net_label",
+      "net": "NSLEEP_C"
+    },
+    {
+      "pin": "U7:27",
+      "kind": "net_label",
+      "net": "PWM_U_C"
+    },
+    {
+      "pin": "U7:29",
+      "kind": "net_label",
+      "net": "PWM_V_C"
+    },
+    {
+      "pin": "U7:31",
+      "kind": "net_label",
+      "net": "PWM_W_C"
+    },
+    {
+      "pin": "U7:40",
+      "kind": "net_label",
+      "net": "SOA_DRV_C"
+    },
+    {
+      "pin": "U7:39",
+      "kind": "net_label",
+      "net": "SOB_DRV_C"
+    },
+    {
+      "pin": "U7:38",
+      "kind": "net_label",
+      "net": "SOC_DRV_C"
+    },
+    {
+      "pin": "U7:13",
+      "kind": "net_label",
+      "net": "MOT_U_C"
+    },
+    {
+      "pin": "U7:14",
+      "kind": "net_label",
+      "net": "MOT_U_C"
+    },
+    {
+      "pin": "U7:16",
+      "kind": "net_label",
+      "net": "MOT_V_C"
+    },
+    {
+      "pin": "U7:17",
+      "kind": "net_label",
+      "net": "MOT_V_C"
+    },
+    {
+      "pin": "U7:19",
+      "kind": "net_label",
+      "net": "MOT_W_C"
+    },
+    {
+      "pin": "U7:20",
+      "kind": "net_label",
+      "net": "MOT_W_C"
+    },
+    {
+      "pin": "C305:2",
+      "kind": "net_label",
+      "net": "CP_C"
+    },
+    {
+      "pin": "C306:2",
+      "kind": "net_label",
+      "net": "CPH_C"
+    },
+    {
+      "pin": "C306:1",
+      "kind": "net_label",
+      "net": "CPL_C"
+    },
+    {
+      "pin": "R301:2",
+      "kind": "net_label",
+      "net": "SW_BK_C"
+    },
+    {
+      "pin": "R301:1",
+      "kind": "net_label",
+      "net": "FB_BK_C"
+    },
+    {
+      "pin": "C309:2",
+      "kind": "net_label",
+      "net": "FB_BK_C"
+    },
+    {
+      "pin": "R302:1",
+      "kind": "net_label",
+      "net": "MODE_C"
+    },
+    {
+      "pin": "R303:2",
+      "kind": "net_label",
+      "net": "DRVOFF_C"
+    },
+    {
+      "pin": "R304:2",
+      "kind": "net_label",
+      "net": "NSLEEP_C"
+    },
+    {
+      "pin": "R305:1",
+      "kind": "net_label",
+      "net": "NFAULT_C"
+    },
+    {
+      "pin": "R306:1",
+      "kind": "net_label",
+      "net": "FLT_LED_C"
+    },
+    {
+      "pin": "D301:1",
+      "kind": "net_label",
+      "net": "FLT_LED_C"
+    },
+    {
+      "pin": "D301:2",
+      "kind": "net_label",
+      "net": "NFAULT_C"
+    },
+    {
+      "pin": "R307:1",
+      "kind": "net_label",
+      "net": "SOA_DRV_C"
+    },
+    {
+      "pin": "R307:2",
+      "kind": "net_label",
+      "net": "SOA_C"
+    },
+    {
+      "pin": "C310:2",
+      "kind": "net_label",
+      "net": "SOA_C"
+    },
+    {
+      "pin": "R308:1",
+      "kind": "net_label",
+      "net": "SOB_DRV_C"
+    },
+    {
+      "pin": "R308:2",
+      "kind": "net_label",
+      "net": "SOB_C"
+    },
+    {
+      "pin": "C311:2",
+      "kind": "net_label",
+      "net": "SOB_C"
+    },
+    {
+      "pin": "R309:1",
+      "kind": "net_label",
+      "net": "SOC_DRV_C"
+    },
+    {
+      "pin": "R309:2",
+      "kind": "net_label",
+      "net": "SOC_C"
+    },
+    {
+      "pin": "C312:2",
+      "kind": "net_label",
+      "net": "SOC_C"
+    },
+    {
+      "pin": "J11:1",
+      "kind": "net_label",
+      "net": "MOT_U_C"
+    },
+    {
+      "pin": "J11:2",
+      "kind": "net_label",
+      "net": "MOT_V_C"
+    },
+    {
+      "pin": "J11:3",
+      "kind": "net_label",
+      "net": "MOT_W_C"
+    },
+    {
+      "pin": "J12:3",
+      "kind": "net_label",
+      "net": "HALL1_C"
+    },
+    {
+      "pin": "J12:4",
+      "kind": "net_label",
+      "net": "HALL2_C"
+    },
+    {
+      "pin": "J12:5",
+      "kind": "net_label",
+      "net": "HALL3_C"
+    },
+    {
+      "pin": "R310:1",
+      "kind": "net_label",
+      "net": "HALL1_C"
+    },
+    {
+      "pin": "R311:1",
+      "kind": "net_label",
+      "net": "HALL2_C"
+    },
+    {
+      "pin": "R312:1",
+      "kind": "net_label",
+      "net": "HALL3_C"
+    },
+    {
+      "pin": "U7:9",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "U7:10",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "U7:11",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "U7:25",
+      "kind": "power",
+      "net": "AVDD_C"
+    },
+    {
+      "pin": "U7:37",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U7:28",
+      "kind": "power",
+      "net": "AVDD_C"
+    },
+    {
+      "pin": "U7:30",
+      "kind": "power",
+      "net": "AVDD_C"
+    },
+    {
+      "pin": "U7:32",
+      "kind": "power",
+      "net": "AVDD_C"
+    },
+    {
+      "pin": "C301:1",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "C302:2",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "C303:2",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "C304:2",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "C305:1",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "C307:2",
+      "kind": "power",
+      "net": "AVDD_C"
+    },
+    {
+      "pin": "C308:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "R302:2",
+      "kind": "power",
+      "net": "AVDD_C"
+    },
+    {
+      "pin": "R305:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "R306:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "J12:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "R310:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "R311:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "R312:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U7:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U7:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U7:12",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U7:15",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U7:18",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U7:26",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U7:41",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U7:35",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U7:24",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C301:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C302:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C303:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C304:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C307:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C308:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C309:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R303:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R304:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C310:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C311:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C312:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J12:2",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      80
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

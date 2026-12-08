@@ -1,0 +1,34 @@
+{
+  "connections": [
+    {
+      "pin": "R_EN_B:1",
+      "kind": "net_label",
+      "net": "EN_B"
+    },
+    {
+      "pin": "R_EN_B:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_EN_C:1",
+      "kind": "net_label",
+      "net": "EN_C"
+    },
+    {
+      "pin": "R_EN_C:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_EN_D:1",
+      "kind": "net_label",
+      "net": "EN_D"
+    },
+    {
+      "pin": "R_EN_D:2",
+      "kind": "ground",
+      "net": "GND"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "documentId": "8601d4107250d68b",
+  "frames": [
+    {
+      "id": "mcu_core",
+      "title": "1. MCU 核心 (STM32F407ZGT6)",
+      "rect": {
+        "minX": 20,
+        "minY": 20,
+        "maxX": 456,
+        "maxY": 814
+      },
+      "titleX": 28,
+      "titleY": 52,
+      "fontSize": 18,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "hse_reset",
+      "title": "2. 8MHz 晶振与系统复位",
+      "rect": {
+        "minX": 466,
+        "minY": 444,
+        "maxX": 730,
+        "maxY": 804
+      },
+      "titleX": 474,
+      "titleY": 798,
+      "fontSize": 18,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "vcap_vdda",
+      "title": "3. VCAP 与模拟电源滤波",
+      "rect": {
+        "minX": 466,
+        "minY": 198,
+        "maxX": 754,
+        "maxY": 436
+      },
+      "titleX": 474,
+      "titleY": 228,
+      "fontSize": 15,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "debug_led",
+      "title": "4. SWD / BOOT0 / 状态指示灯",
+      "rect": {
+        "minX": 738,
+        "minY": 512,
+        "maxX": 1148,
+        "maxY": 804
+      },
+      "titleX": 748,
+      "titleY": 798,
+      "fontSize": 18,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "vdd_decoup",
+      "title": "5. VDD 电源去耦阵列",
+      "rect": {
+        "minX": 764,
+        "minY": 198,
+        "maxX": 1148,
+        "maxY": 502
+      },
+      "titleX": 774,
+      "titleY": 228,
+      "fontSize": 18,
+      "color": "#AA00AA",
+      "lineType": 1
+    }
+  ]
+}

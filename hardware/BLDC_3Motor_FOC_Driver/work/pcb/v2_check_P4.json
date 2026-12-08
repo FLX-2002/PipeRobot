@@ -1,0 +1,318 @@
+﻿{
+  "id": "req_6221",
+  "ok": true,
+  "result": {
+    "passed": false,
+    "summary": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireContacts": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 0,
+      "outOfSheet": 0,
+      "markerOverlaps": 0,
+      "missingPartitions": 0,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 15
+    },
+    "findings": [
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C34",
+        "primitiveId": "1dbf1266d3d95929",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "1dbf1266d3d95929",
+          "3692251d1cba35d0"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 440,
+          "maxX": 927.84130859375,
+          "maxY": 448
+        },
+        "overlapX": 0.84130859375,
+        "overlapY": 2
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C34",
+        "primitiveId": "1dbf1266d3d95929",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "1dbf1266d3d95929",
+          "d81b56106b256359"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 440,
+          "maxX": 927.84130859375,
+          "maxY": 448
+        },
+        "overlapX": 12.84130859375,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C34",
+        "primitiveId": "1dbf1266d3d95929",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "1dbf1266d3d95929",
+          "f18ae11172fe4057"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 440,
+          "maxX": 927.84130859375,
+          "maxY": 448
+        },
+        "overlapX": 12.84130859375,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C213",
+        "primitiveId": "4800b0963ca6887c",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "4800b0963ca6887c",
+          "bd782308ee91dc8b"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 490,
+          "maxX": 931.734375,
+          "maxY": 498
+        },
+        "overlapX": 4.734375,
+        "overlapY": 2
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C213",
+        "primitiveId": "4800b0963ca6887c",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "4800b0963ca6887c",
+          "e27038d49a170739"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 490,
+          "maxX": 931.734375,
+          "maxY": 498
+        },
+        "overlapX": 12.84130859375,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C35",
+        "primitiveId": "cfe2137593f7dc56",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "cfe2137593f7dc56",
+          "af5f996dbb397eb0"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 390,
+          "maxX": 927.84130859375,
+          "maxY": 398
+        },
+        "overlapX": 0.84130859375,
+        "overlapY": 2
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C35",
+        "primitiveId": "cfe2137593f7dc56",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "cfe2137593f7dc56",
+          "d8c18cbfe7a3d27f"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 390,
+          "maxX": 927.84130859375,
+          "maxY": 398
+        },
+        "overlapX": 12.84130859375,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C35",
+        "primitiveId": "cfe2137593f7dc56",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "cfe2137593f7dc56",
+          "dd3da40fe57c2664"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 390,
+          "maxX": 927.84130859375,
+          "maxY": 398
+        },
+        "overlapX": 12.84130859375,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C214",
+        "primitiveId": "d81b56106b256359",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "d81b56106b256359",
+          "3692251d1cba35d0"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 440,
+          "maxX": 931.734375,
+          "maxY": 448
+        },
+        "overlapX": 4.734375,
+        "overlapY": 2
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C214",
+        "primitiveId": "d81b56106b256359",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "d81b56106b256359",
+          "f18ae11172fe4057"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 440,
+          "maxX": 931.734375,
+          "maxY": 448
+        },
+        "overlapX": 12.84130859375,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C31",
+        "primitiveId": "d8c18cbfe7a3d27f",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "d8c18cbfe7a3d27f",
+          "af5f996dbb397eb0"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 390,
+          "maxX": 927.84130859375,
+          "maxY": 398
+        },
+        "overlapX": 0.84130859375,
+        "overlapY": 2
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C31",
+        "primitiveId": "d8c18cbfe7a3d27f",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "d8c18cbfe7a3d27f",
+          "dd3da40fe57c2664"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 390,
+          "maxX": 927.84130859375,
+          "maxY": 398
+        },
+        "overlapX": 12.84130859375,
+        "overlapY": 8
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C215",
+        "primitiveId": "dd3da40fe57c2664",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "dd3da40fe57c2664",
+          "af5f996dbb397eb0"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 390,
+          "maxX": 931.734375,
+          "maxY": 398
+        },
+        "overlapX": 4.734375,
+        "overlapY": 2
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C33",
+        "primitiveId": "e27038d49a170739",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "e27038d49a170739",
+          "bd782308ee91dc8b"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 490,
+          "maxX": 927.84130859375,
+          "maxY": 498
+        },
+        "overlapX": 0.84130859375,
+        "overlapY": 2
+      },
+      {
+        "type": "designator-overlap",
+        "level": "warn",
+        "designator": "C30",
+        "primitiveId": "f18ae11172fe4057",
+        "message": "Designator overlaps body/marker/title/another designator; non-designator properties excluded",
+        "primitiveIds": [
+          "f18ae11172fe4057",
+          "3692251d1cba35d0"
+        ],
+        "bbox": {
+          "minX": 915,
+          "minY": 440,
+          "maxX": 927.84130859375,
+          "maxY": 448
+        },
+        "overlapX": 0.84130859375,
+        "overlapY": 2
+      }
+    ]
+  },
+  "type": "response",
+  "version": "v1"
+}

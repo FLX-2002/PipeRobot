@@ -1,0 +1,27 @@
+{
+  "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+  "documentUuid": "689fe382153e54f6",
+  "ownerType": "sheet",
+  "primitiveId": "479941214731e3ad",
+  "x": 468,
+  "y": 32,
+  "expected": {
+    "AlignMode": null,
+    "Bold": null,
+    "Color": null,
+    "FillColor": null,
+    "FontName": null,
+    "FontSize": null,
+    "Italic": null,
+    "Key": "Name",
+    "KeyVisible": false,
+    "ParentPrimitiveId": "cc6ce6ac592a62a2",
+    "Rotation": null,
+    "UnderLine": null,
+    "Value": "Power & Comms (TPS54360B/CAN)",
+    "ValueVisible": true,
+    "X": 0,
+    "Y": -18,
+    "primitiveId": "479941214731e3ad"
+  }
+}

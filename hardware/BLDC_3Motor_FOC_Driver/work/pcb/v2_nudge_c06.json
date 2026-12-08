@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "nudge_c06",
+    "doc": "bd72e44179f90a0c"
+  },
+  "steps": [
+    {
+      "id": "mv1",
+      "action": "pcb.components.move",
+      "payload": {
+        "primitiveIds": [
+          "0b233639c87dd1c3",
+          "23a10b29f3ea931f",
+          "6518de4dfd8093f2"
+        ],
+        "dx": -8.0,
+        "dy": -14.0
+      }
+    }
+  ]
+}

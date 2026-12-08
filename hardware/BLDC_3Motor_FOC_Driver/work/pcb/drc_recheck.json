@@ -1,0 +1,11 @@
+﻿{
+  "passed": true,
+  "total": 0,
+  "counts": {},
+  "netCounts": {},
+  "violations": [],
+  "nativeResult": {
+    "passed": true,
+    "violations": []
+  }
+}

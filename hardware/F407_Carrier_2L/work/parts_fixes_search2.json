@@ -1,0 +1,278 @@
+{
+  "c1n_fh": [
+    {
+      "description": "容值:1nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+      "footprintName": "C0805",
+      "lcsc": "C46553",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "FH(风华)",
+      "manufacturerId": "0805B102K500NT",
+      "name": "0805B102K500NT",
+      "score": 3,
+      "symbolName": "0805B102K500NT",
+      "uuid": "fe45ff6424cc4191af8260a4d916d3d4",
+      "value": "1nF"
+    },
+    {
+      "description": "容值:1nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+      "footprintName": "C0805",
+      "lcsc": "C17702764",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "TORCH(火炬)",
+      "manufacturerId": "C0805B102K500NT",
+      "name": "C0805B102K500NT",
+      "score": 3,
+      "symbolName": "C0805B102K500NT",
+      "uuid": "6c54672e44da4b318eaf00c11ef3c13c",
+      "value": "1nF"
+    }
+  ],
+  "c1n_sam": [
+    {
+      "description": "容值:1nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+      "footprintName": "C0805",
+      "lcsc": "C51210",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "SAMSUNG(三星)",
+      "manufacturerId": "CL21B102KBANNNC",
+      "name": "CL21B102KBANNNC",
+      "score": 3,
+      "symbolName": "CL21B102KBANNNC",
+      "uuid": "e3c7028319514035965461f02a5ee54d",
+      "value": "1nF"
+    }
+  ],
+  "c1n_yag": [
+    {
+      "description": "容值:1nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+      "footprintName": "C0805",
+      "lcsc": "C94121",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "YAGEO(国巨)",
+      "manufacturerId": "CC0805KRX7R9BB102",
+      "name": "CC0805KRX7R9BB102",
+      "score": 3,
+      "symbolName": "CC0805KRX7R9BB102",
+      "uuid": "b0648a2633c045449e86787113be52e9",
+      "value": "1nF"
+    }
+  ],
+  "c1n_lcsc": [],
+  "c22n_sam": [
+    {
+      "description": "容值:22nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+      "footprintName": "C0805",
+      "lcsc": "C1729",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "SAMSUNG(三星)",
+      "manufacturerId": "CL21B223KBANNNC",
+      "name": "CL21B223KBANNNC",
+      "score": 3,
+      "symbolName": "CL21B223KBANNNC",
+      "uuid": "1d4216bbd3ef42a0a638139b1376a828",
+      "value": "22nF"
+    }
+  ],
+  "c22n_fh": [
+    {
+      "description": "容值:22nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+      "footprintName": "C0805",
+      "lcsc": "C51574",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "FH(风华)",
+      "manufacturerId": "0805B223K500NT",
+      "name": "0805B223K500NT",
+      "score": 3,
+      "symbolName": "0805B223K500NT",
+      "uuid": "21337351a0a44e30b1c88c29550f3cc6",
+      "value": "22nF"
+    }
+  ],
+  "c22n_lcsc": [
+    {
+      "description": "容值:22nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+      "footprintName": "C0805",
+      "lcsc": "C1729",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "SAMSUNG(三星)",
+      "manufacturerId": "CL21B223KBANNNC",
+      "name": "CL21B223KBANNNC",
+      "symbolName": "CL21B223KBANNNC",
+      "uuid": "1d4216bbd3ef42a0a638139b1376a828",
+      "value": "22nF"
+    }
+  ],
+  "c470_1": [
+    {
+      "description": "容值:470uF;额定电压:50V;纹波电流:3.15A@100kHz;等效串联电阻(ESR):32mΩ@100kHz;类型:聚合物;",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD-H16.0-1",
+      "lcsc": "C48970409",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "HONOR(荣誉)",
+      "manufacturerId": "RYHG50V470UF10*16",
+      "name": "RYHG50V470UF10*16",
+      "score": 3,
+      "symbolName": "RYHG50V470UF10*16",
+      "uuid": "5f842cd25db641d0ba3794ea2883c435",
+      "value": "470uF"
+    },
+    {
+      "description": "容值:470uF;精度:±20%;精度:±20%;额定电压:50V;",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "lcsc": "C2960279",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "HRK(鸿瑞凯电子)",
+      "manufacturerId": "50V470uF CD288",
+      "name": "50V470uF CD288",
+      "score": 3,
+      "symbolName": "50V470UF CD288",
+      "uuid": "8d27cb7686e74e82886ba7fbeb9695fb",
+      "value": "470uF"
+    },
+    {
+      "description": "容值:470uF;精度:±20%;精度:±20%;额定电压:50V;纹波电流:690mA@120Hz;等效串联电阻(ESR):-;",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "lcsc": "C2693597",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "SAMYOUNG(韩国三莹)",
+      "manufacturerId": "KMG50V470UF10*20-5.0TP",
+      "name": "KMG50V470UF10*20-5.0TP",
+      "score": 3,
+      "symbolName": "KMG50V470UF10*20-5.0TP",
+      "uuid": "3309bb2b168346858b37dce626151159",
+      "value": "470uF"
+    },
+    {
+      "description": "",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "lcsc": "C9900173415",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "",
+      "manufacturerId": "JCD20-CHICUN10x17-50V-470uF-M",
+      "name": "JCD20-CHICUN10x17-50V-470uF-M",
+      "score": 0,
+      "symbolName": "JCD20-CHICUN10X17-50V-470UF-M",
+      "uuid": "32d69306a70f44e7823c0898a582702a"
+    }
+  ],
+  "c470_2": [
+    {
+      "description": "容值:470uF;额定电压:50V;纹波电流:3.15A@100kHz;等效串联电阻(ESR):32mΩ@100kHz;类型:聚合物;",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD-H16.0-1",
+      "lcsc": "C48970409",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "HONOR(荣誉)",
+      "manufacturerId": "RYHG50V470UF10*16",
+      "name": "RYHG50V470UF10*16",
+      "score": 3,
+      "symbolName": "RYHG50V470UF10*16",
+      "uuid": "5f842cd25db641d0ba3794ea2883c435",
+      "value": "470uF"
+    },
+    {
+      "description": "容值:470uF;精度:±20%;精度:±20%;额定电压:50V;",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "lcsc": "C2960279",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "HRK(鸿瑞凯电子)",
+      "manufacturerId": "50V470uF CD288",
+      "name": "50V470uF CD288",
+      "score": 3,
+      "symbolName": "50V470UF CD288",
+      "uuid": "8d27cb7686e74e82886ba7fbeb9695fb",
+      "value": "470uF"
+    },
+    {
+      "description": "容值:470uF;精度:±20%;精度:±20%;额定电压:50V;纹波电流:690mA@120Hz;等效串联电阻(ESR):-;",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "lcsc": "C2693597",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "SAMYOUNG(韩国三莹)",
+      "manufacturerId": "KMG50V470UF10*20-5.0TP",
+      "name": "KMG50V470UF10*20-5.0TP",
+      "score": 3,
+      "symbolName": "KMG50V470UF10*20-5.0TP",
+      "uuid": "3309bb2b168346858b37dce626151159",
+      "value": "470uF"
+    },
+    {
+      "description": "",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "lcsc": "C9900173415",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "",
+      "manufacturerId": "JCD20-CHICUN10x17-50V-470uF-M",
+      "name": "JCD20-CHICUN10x17-50V-470uF-M",
+      "score": 0,
+      "symbolName": "JCD20-CHICUN10X17-50V-470UF-M",
+      "uuid": "32d69306a70f44e7823c0898a582702a"
+    }
+  ],
+  "c470_3": [
+    {
+      "description": "",
+      "footprintName": "CAP-TH_BD10.0-F5.00-D0.6-FD",
+      "lcsc": "C9900104661",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "",
+      "manufacturerId": "470uF/50V",
+      "name": "470uF/50V",
+      "score": 3,
+      "symbolName": "470UF/50V_C9900104661",
+      "uuid": "d70958b6a4384852a8d170d314ef8f83"
+    },
+    {
+      "description": "",
+      "footprintName": "CAP-TH_BD10.1-P5.30-D0.6-FD",
+      "lcsc": "C9900020729",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "",
+      "manufacturerId": "470uF/50V-CE1B",
+      "name": "470uF/50V-CE1B",
+      "score": 3,
+      "symbolName": "470UF/50V-CE1B",
+      "uuid": "78ab55f3be844d93a9c06b56959dc18d"
+    },
+    {
+      "description": "",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "lcsc": "C9900019322",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "",
+      "manufacturerId": "CD394D197_470uF/50V",
+      "name": "CD394D197_470uF/50V",
+      "score": 3,
+      "symbolName": "CD394D197_470UF/50V",
+      "uuid": "6a28ab1f73824edc8e4069bfe21d1c12"
+    },
+    {
+      "description": "",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D0.6-FD",
+      "lcsc": "C9900005233",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "",
+      "manufacturerId": "470uF/50V-10x20",
+      "name": "470uF/50V-10x20",
+      "score": 3,
+      "symbolName": "470UF/50V-10X20",
+      "uuid": "b31c575170394d14b4f086775148f285"
+    }
+  ],
+  "c470_4": [
+    {
+      "description": "容值:470uF;精度:±20%;额定电压:50V;纹波电流:530mA@120Hz;等效串联电阻(ESR):-;",
+      "footprintName": "CAP-TH_BD10.0-P5.00-D1.0-FD",
+      "lcsc": "C112515",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "manufacturer": "AISHI(艾华集团)",
+      "manufacturerId": "EWH1HM471G20OT",
+      "name": "EWH1HM471G20OT",
+      "score": 3,
+      "symbolName": "EWH1HM471G20OT",
+      "uuid": "0dbea9efa2ee4950b827099536de5655",
+      "value": "470uF"
+    }
+  ],
+  "c470_5": [],
+  "c470_6": []
+}

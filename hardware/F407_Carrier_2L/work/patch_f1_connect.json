@@ -1,0 +1,14 @@
+{
+  "connections": [
+    {
+      "pin": "F1:1",
+      "kind": "net_label",
+      "net": "VM_RAW"
+    },
+    {
+      "pin": "F1:2",
+      "kind": "net_label",
+      "net": "VM_24V"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "connections": [
+    {
+      "pin": "D_TVS:1",
+      "kind": "power",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "D_TVS:2",
+      "kind": "ground",
+      "net": "GND"
+    }
+  ]
+}

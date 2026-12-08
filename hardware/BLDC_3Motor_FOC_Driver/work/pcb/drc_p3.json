@@ -1,0 +1,489 @@
+﻿{
+  "passed": false,
+  "total": 6,
+  "counts": {
+    "Clearance Error": 5,
+    "Netlist Error": 1
+  },
+  "netCounts": {
+    "Clearance Error": 2
+  },
+  "violations": [
+    {
+      "rule": "Clearance Error",
+      "objType": "Track to Via",
+      "ruleName": "copperThickness1oz",
+      "net": "AVDD_B",
+      "x": 3199.51,
+      "y": 1539.51,
+      "layer": "Top Layer",
+      "objs": [
+        "593cc8d0fbabaaeb",
+        "0e76fc0acb55dd16"
+      ],
+      "message": "(AVDD_B): e8064 to (NFAULT_B): e1008 distance is 0.7mil, should be \u003e= 6mil",
+      "globalIndex": "err0"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Hole to Track",
+      "ruleName": "copperThickness1oz",
+      "net": "AVDD_B",
+      "x": 3201.63,
+      "y": 1541.63,
+      "layer": "Top Layer",
+      "objs": [
+        "593cc8d0fbabaaeb",
+        "0e76fc0acb55dd16"
+      ],
+      "message": "(AVDD_B): e8064 to (NFAULT_B): e1008 distance is 6.7mil, should be \u003e= 6.9mil",
+      "globalIndex": "err1"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Track to Via",
+      "ruleName": "copperThickness1oz",
+      "net": "AVDD_B",
+      "x": 3194.18,
+      "y": 1546.04,
+      "layer": "Top Layer",
+      "objs": [
+        "a2e0250d629c4e51",
+        "0e76fc0acb55dd16"
+      ],
+      "message": "(AVDD_B): e8065 to (NFAULT_B): e1008 distance is 3.6mil, should be \u003e= 6mil",
+      "globalIndex": "err2"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Track to Via",
+      "ruleName": "copperThickness1oz",
+      "net": "MODE_C",
+      "x": 3016.5,
+      "y": 745,
+      "layer": "Top Layer",
+      "objs": [
+        "9a16756ed03938ac",
+        "8505dd5e792fe00e"
+      ],
+      "message": "(MODE_C): e8023 to (GND): e1216 distance is 0mil, should be \u003e= 6mil",
+      "globalIndex": "err3"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Hole to Track",
+      "ruleName": "copperThickness1oz",
+      "net": "MODE_C",
+      "x": 3019.5,
+      "y": 745,
+      "layer": "Top Layer",
+      "objs": [
+        "9a16756ed03938ac",
+        "8505dd5e792fe00e"
+      ],
+      "message": "(MODE_C): e8023 to (GND): e1216 distance is 5.3mil, should be \u003e= 6.9mil",
+      "globalIndex": "err4"
+    },
+    {
+      "rule": "Netlist Error",
+      "objType": "Netlist Error",
+      "ruleName": "Import Changes",
+      "objs": [
+        "err5"
+      ],
+      "message": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+      "globalIndex": "err5"
+    }
+  ],
+  "binding": {
+    "boardName": "Board1",
+    "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic \u003cuuid\u003e --pcb \u003cuuid\u003e`.",
+    "pcbName": "PCB1",
+    "pcbUuid": "bd72e44179f90a0c",
+    "schematicName": "Schematic1",
+    "schematicUuid": "fa23acca3743b56b"
+  },
+  "nativeResult": {
+    "binding": {
+      "boardName": "Board1",
+      "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic \u003cuuid\u003e --pcb \u003cuuid\u003e`.",
+      "pcbName": "PCB1",
+      "pcbUuid": "bd72e44179f90a0c",
+      "schematicName": "Schematic1",
+      "schematicUuid": "fa23acca3743b56b"
+    },
+    "passed": false,
+    "violations": [
+      {
+        "count": 5,
+        "list": [
+          {
+            "count": 3,
+            "list": [
+              {
+                "errorObjType": "Track to Via",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 0.59843,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err0",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "minDistance": 0.06776695296637114,
+                    "name": "copperThickness1oz",
+                    "obj1": "593cc8d0fbabaaeb",
+                    "obj1Suffix": "(AVDD_B): e8064",
+                    "obj1Type": "Track",
+                    "obj2": "0e76fc0acb55dd16",
+                    "obj2Suffix": "(NFAULT_B): e1008",
+                    "obj2Type": "Via",
+                    "position": {
+                      "x": 319.9507359312881,
+                      "y": 153.95073593128808
+                    }
+                  },
+                  "param": {
+                    "minDistance": "0.7mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 6mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err0",
+                "layer": "Top Layer",
+                "obj1": {
+                  "suffix": "(AVDD_B): e8064",
+                  "typeName": "Track"
+                },
+                "obj2": {
+                  "suffix": "(NFAULT_B): e1008",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "593cc8d0fbabaaeb",
+                  "0e76fc0acb55dd16"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Track to Via",
+                "pos": {
+                  "x": 319.9507359312881,
+                  "y": 153.95073593128808
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              },
+              {
+                "errorObjType": "Track to Via",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 0.59843,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err2",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "minDistance": 0.36155281280882245,
+                    "name": "copperThickness1oz",
+                    "obj1": "a2e0250d629c4e51",
+                    "obj1Suffix": "(AVDD_B): e8065",
+                    "obj1Type": "Track",
+                    "obj2": "0e76fc0acb55dd16",
+                    "obj2Suffix": "(NFAULT_B): e1008",
+                    "obj2Type": "Via",
+                    "position": {
+                      "x": 319.4179144999128,
+                      "y": 154.60447862497819
+                    }
+                  },
+                  "param": {
+                    "minDistance": "3.6mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 6mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err2",
+                "layer": "Top Layer",
+                "obj1": {
+                  "suffix": "(AVDD_B): e8065",
+                  "typeName": "Track"
+                },
+                "obj2": {
+                  "suffix": "(NFAULT_B): e1008",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "a2e0250d629c4e51",
+                  "0e76fc0acb55dd16"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Track to Via",
+                "pos": {
+                  "x": 319.4179144999128,
+                  "y": 154.60447862497819
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              },
+              {
+                "errorObjType": "Track to Via",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 0.59843,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err3",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "minDistance": 0,
+                    "name": "copperThickness1oz",
+                    "obj1": "9a16756ed03938ac",
+                    "obj1Suffix": "(MODE_C): e8023",
+                    "obj1Type": "Track",
+                    "obj2": "8505dd5e792fe00e",
+                    "obj2Suffix": "(GND): e1216",
+                    "obj2Type": "Via",
+                    "position": {
+                      "x": 301.65,
+                      "y": 74.5
+                    }
+                  },
+                  "param": {
+                    "minDistance": "0mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 6mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err3",
+                "layer": "Top Layer",
+                "obj1": {
+                  "suffix": "(MODE_C): e8023",
+                  "typeName": "Track"
+                },
+                "obj2": {
+                  "suffix": "(GND): e1216",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "9a16756ed03938ac",
+                  "8505dd5e792fe00e"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Track to Via",
+                "pos": {
+                  "x": 301.65,
+                  "y": 74.5
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Track to Via",
+            "title": [
+              "Track",
+              "to",
+              "Via",
+              "(3)"
+            ],
+            "visible": true
+          },
+          {
+            "count": 2,
+            "list": [
+              {
+                "errorObjType": "Hole to Track",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 0.6929000000000001,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err1",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      1,
+                      12
+                    ],
+                    "minDistance": 0.6677669529663801,
+                    "name": "copperThickness1oz",
+                    "obj1": "593cc8d0fbabaaeb",
+                    "obj1Suffix": "(AVDD_B): e8064",
+                    "obj1Type": "Track",
+                    "obj2": "0e76fc0acb55dd16",
+                    "obj2Suffix": "(NFAULT_B): e1008",
+                    "obj2Type": "Hole",
+                    "position": {
+                      "x": 320.16286796564407,
+                      "y": 154.16286796564404
+                    }
+                  },
+                  "param": {
+                    "minDistance": "6.7mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 6.9mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err1",
+                "layer": "Top Layer",
+                "obj1": {
+                  "suffix": "(AVDD_B): e8064",
+                  "typeName": "Track"
+                },
+                "obj2": {
+                  "suffix": "(NFAULT_B): e1008",
+                  "typeName": "Hole"
+                },
+                "objs": [
+                  "593cc8d0fbabaaeb",
+                  "0e76fc0acb55dd16"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Track",
+                "pos": {
+                  "x": 320.16286796564407,
+                  "y": 154.16286796564404
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              },
+              {
+                "errorObjType": "Hole to Track",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 0.6929000000000001,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err4",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      1,
+                      12
+                    ],
+                    "minDistance": 0.5249999999999773,
+                    "name": "copperThickness1oz",
+                    "obj1": "9a16756ed03938ac",
+                    "obj1Suffix": "(MODE_C): e8023",
+                    "obj1Type": "Track",
+                    "obj2": "8505dd5e792fe00e",
+                    "obj2Suffix": "(GND): e1216",
+                    "obj2Type": "Hole",
+                    "position": {
+                      "x": 301.95,
+                      "y": 74.5
+                    }
+                  },
+                  "param": {
+                    "minDistance": "5.3mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 6.9mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err4",
+                "layer": "Top Layer",
+                "obj1": {
+                  "suffix": "(MODE_C): e8023",
+                  "typeName": "Track"
+                },
+                "obj2": {
+                  "suffix": "(GND): e1216",
+                  "typeName": "Hole"
+                },
+                "objs": [
+                  "9a16756ed03938ac",
+                  "8505dd5e792fe00e"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Track",
+                "pos": {
+                  "x": 301.95,
+                  "y": 74.5
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Hole to Track",
+            "title": [
+              "Hole",
+              "to",
+              "Track",
+              "(2)"
+            ],
+            "visible": true
+          }
+        ],
+        "name": "Clearance Error",
+        "title": [
+          "Clearance Error",
+          "(5)"
+        ],
+        "visible": true
+      },
+      {
+        "count": 1,
+        "list": [
+          {
+            "count": 1,
+            "list": [
+              {
+                "errorObjType": "Netlist Error",
+                "errorType": "Netlist Error",
+                "explanation": {
+                  "param": {},
+                  "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference."
+                },
+                "globalIndex": "err5",
+                "obj1": {
+                  "suffix": "",
+                  "typeName": "Schematic Netlist"
+                },
+                "obj2": {
+                  "suffix": "",
+                  "typeName": "PCB Netlist"
+                },
+                "objs": [
+                  "err5"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error",
+                "ruleName": "Import Changes",
+                "ruleTypeName": "Import Changes",
+                "visible": true
+              }
+            ],
+            "name": "Netlist Error",
+            "title": [
+              "Netlist Error",
+              "(1)"
+            ],
+            "visible": true
+          }
+        ],
+        "name": "Netlist Error",
+        "title": [
+          "Netlist Error",
+          "(1)"
+        ],
+        "visible": true
+      }
+    ]
+  }
+}

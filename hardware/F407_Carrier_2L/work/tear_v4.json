@@ -1,0 +1,5352 @@
+{
+ "clearance": 6.48,
+ "lines": [
+  {
+   "net": "BUCK_BOOT",
+   "layer": 1,
+   "width": 12,
+   "from": [
+    1091.54,
+    3590.55
+   ],
+   "to": [
+    1100.6,
+    3609.5
+   ],
+   "reason": "teardrop C_BOOT.1"
+  },
+  {
+   "net": "BUCK_BOOT",
+   "layer": 1,
+   "width": 12,
+   "from": [
+    1109.66,
+    3590.55
+   ],
+   "to": [
+    1100.6,
+    3608.5
+   ],
+   "reason": "teardrop C_BOOT.1"
+  },
+  {
+   "net": "VM_24V",
+   "layer": 1,
+   "width": 20,
+   "from": [
+    927.85,
+    3103.45
+   ],
+   "to": [
+    910.6,
+    3057.5
+   ],
+   "reason": "teardrop C_BUCK_IN3.1"
+  },
+  {
+   "net": "VM_24V",
+   "layer": 1,
+   "width": 20,
+   "from": [
+    893.35,
+    3103.45
+   ],
+   "to": [
+    910.6,
+    3058.5
+   ],
+   "reason": "teardrop C_BUCK_IN3.1"
+  },
+  {
+   "net": "+5V_MCU",
+   "layer": 1,
+   "width": 30,
+   "from": [
+    1399.35,
+    3697.25
+   ],
+   "to": [
+    1462.5,
+    3673.4
+   ],
+   "reason": "teardrop D_OR.1"
+  },
+  {
+   "net": "+5V_MCU",
+   "layer": 1,
+   "width": 30,
+   "from": [
+    1399.35,
+    3649.55
+   ],
+   "to": [
+    1461.5,
+    3673.4
+   ],
+   "reason": "teardrop D_OR.1"
+  },
+  {
+   "net": "PWM_W_D",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    205.2,
+    1705.67
+   ],
+   "to": [
+    227.5,
+    1695
+   ],
+   "reason": "teardrop H_A1.22"
+  },
+  {
+   "net": "PWM_W_D",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    205.2,
+    1684.33
+   ],
+   "to": [
+    226.5,
+    1695
+   ],
+   "reason": "teardrop H_A1.22"
+  },
+  {
+   "net": "+5V_MCU",
+   "layer": 1,
+   "width": 30,
+   "from": [
+    1638.4,
+    3773.35
+   ],
+   "to": [
+    1533.4,
+    3791.3
+   ],
+   "reason": "teardrop H_B1.1"
+  },
+  {
+   "net": "+5V_MCU",
+   "layer": 1,
+   "width": 30,
+   "from": [
+    1638.4,
+    3809.25
+   ],
+   "to": [
+    1534.4,
+    3791.3
+   ],
+   "reason": "teardrop H_B1.1"
+  },
+  {
+   "net": "PWM_U_C",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    2040.2,
+    2578.91
+   ],
+   "to": [
+    2110.35,
+    2570
+   ],
+   "reason": "teardrop J_DRV_C.9"
+  },
+  {
+   "net": "PWM_U_C",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    2040.2,
+    2561.09
+   ],
+   "to": [
+    2109.35,
+    2570
+   ],
+   "reason": "teardrop J_DRV_C.9"
+  },
+  {
+   "net": "HALL1_A",
+   "layer": 2,
+   "width": 6.5,
+   "from": [
+    264.54,
+    294.3
+   ],
+   "to": [
+    275,
+    312.5
+   ],
+   "reason": "teardrop J_HALL_A.3"
+  },
+  {
+   "net": "HALL1_A",
+   "layer": 2,
+   "width": 6.5,
+   "from": [
+    285.46,
+    294.3
+   ],
+   "to": [
+    275,
+    311.5
+   ],
+   "reason": "teardrop J_HALL_A.3"
+  },
+  {
+   "net": "HALL1_B",
+   "layer": 2,
+   "width": 6.5,
+   "from": [
+    844.54,
+    294.3
+   ],
+   "to": [
+    855,
+    312.5
+   ],
+   "reason": "teardrop J_HALL_B.3"
+  },
+  {
+   "net": "HALL1_B",
+   "layer": 2,
+   "width": 6.5,
+   "from": [
+    865.47,
+    294.3
+   ],
+   "to": [
+    855,
+    311.5
+   ],
+   "reason": "teardrop J_HALL_B.3"
+  },
+  {
+   "net": "+5V",
+   "layer": 1,
+   "width": 14,
+   "from": [
+    1256.95,
+    253.96
+   ],
+   "to": [
+    1194.85,
+    270
+   ],
+   "reason": "teardrop J_HALL_C.1"
+  },
+  {
+   "net": "+5V",
+   "layer": 1,
+   "width": 14,
+   "from": [
+    1256.95,
+    286.04
+   ],
+   "to": [
+    1195.85,
+    270
+   ],
+   "reason": "teardrop J_HALL_C.1"
+  },
+  {
+   "net": "HALL1_C",
+   "layer": 2,
+   "width": 6.5,
+   "from": [
+    1424.54,
+    294.3
+   ],
+   "to": [
+    1435,
+    312.5
+   ],
+   "reason": "teardrop J_HALL_C.3"
+  },
+  {
+   "net": "HALL1_C",
+   "layer": 2,
+   "width": 6.5,
+   "from": [
+    1445.47,
+    294.3
+   ],
+   "to": [
+    1435,
+    311.5
+   ],
+   "reason": "teardrop J_HALL_C.3"
+  },
+  {
+   "net": "VM_24V",
+   "layer": 1,
+   "width": 15,
+   "from": [
+    689.18,
+    3100.4
+   ],
+   "to": [
+    680.6,
+    3057.5
+   ],
+   "reason": "teardrop R_EN.1"
+  },
+  {
+   "net": "VM_24V",
+   "layer": 1,
+   "width": 15,
+   "from": [
+    672.02,
+    3100.4
+   ],
+   "to": [
+    680.6,
+    3058.5
+   ],
+   "reason": "teardrop R_EN.1"
+  },
+  {
+   "net": "GND",
+   "layer": 1,
+   "width": 10,
+   "from": [
+    1199.95,
+    3389.79
+   ],
+   "to": [
+    1247.5,
+    3360
+   ],
+   "reason": "teardrop U_BUCK.9"
+  },
+  {
+   "net": "GND",
+   "layer": 1,
+   "width": 10,
+   "from": [
+    1199.95,
+    3330.22
+   ],
+   "to": [
+    1246.5,
+    3360
+   ],
+   "reason": "teardrop U_BUCK.9"
+  },
+  {
+   "net": "ENC_A_N",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    843.25,
+    2601.48
+   ],
+   "to": [
+    870.2,
+    2595
+   ],
+   "reason": "teardrop U_ENC.1"
+  },
+  {
+   "net": "ENC_A_N",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    843.25,
+    2588.52
+   ],
+   "to": [
+    869.2,
+    2595
+   ],
+   "reason": "teardrop U_ENC.1"
+  },
+  {
+   "net": "ENC_I_P",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    627.85,
+    2901.48
+   ],
+   "to": [
+    654.8,
+    2895
+   ],
+   "reason": "teardrop U_ENC.10"
+  },
+  {
+   "net": "ENC_I_P",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    627.85,
+    2888.52
+   ],
+   "to": [
+    653.8,
+    2895
+   ],
+   "reason": "teardrop U_ENC.10"
+  },
+  {
+   "net": "ENC_I",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    556.75,
+    2838.52
+   ],
+   "to": [
+    529.8,
+    2845
+   ],
+   "reason": "teardrop U_ENC.11"
+  },
+  {
+   "net": "ENC_I",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    556.75,
+    2851.48
+   ],
+   "to": [
+    530.8,
+    2845
+   ],
+   "reason": "teardrop U_ENC.11"
+  },
+  {
+   "net": "ENC_B_P",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    843.25,
+    2851.48
+   ],
+   "to": [
+    870.2,
+    2845
+   ],
+   "reason": "teardrop U_ENC.6"
+  },
+  {
+   "net": "ENC_B_P",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    843.25,
+    2838.52
+   ],
+   "to": [
+    869.2,
+    2845
+   ],
+   "reason": "teardrop U_ENC.6"
+  },
+  {
+   "net": "ENC_B_N",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    843.25,
+    2901.48
+   ],
+   "to": [
+    870.2,
+    2895
+   ],
+   "reason": "teardrop U_ENC.7"
+  },
+  {
+   "net": "ENC_B_N",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    843.25,
+    2888.52
+   ],
+   "to": [
+    869.2,
+    2895
+   ],
+   "reason": "teardrop U_ENC.7"
+  },
+  {
+   "net": "ENC_I_N",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    627.85,
+    2951.48
+   ],
+   "to": [
+    654.8,
+    2945
+   ],
+   "reason": "teardrop U_ENC.9"
+  },
+  {
+   "net": "ENC_I_N",
+   "layer": 1,
+   "width": 6.5,
+   "from": [
+    627.85,
+    2938.52
+   ],
+   "to": [
+    653.8,
+    2945
+   ],
+   "reason": "teardrop U_ENC.9"
+  }
+ ],
+ "skipped": [
+  {
+   "track": "b2ea68db13679a37",
+   "pad": "J_PWR_IN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4ffc4911f696fb06",
+   "pad": "F1.1",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "ab3cdd63e7549184",
+   "pad": "F1.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "64ed079d8cd92798",
+   "pad": "D_TVS.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "40ad87a5c2cf3cec",
+   "pad": "F1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "40ad87a5c2cf3cec",
+   "pad": "F1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a67ed142613e4d88",
+   "pad": "F1.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "a67ed142613e4d88",
+   "pad": "C_DRV_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "c2c00af275d66de9",
+   "pad": "C_DRV_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "f824726cd45ec6d3",
+   "pad": "C_DRV_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "554cda0ff9f3bb2e",
+   "pad": "C_DRV_B.1",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "16c42dd92b93de39",
+   "pad": "C_DRV_D.1",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "8f441210a9785ea6",
+   "pad": "J_PWR_A.1",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "9dde9b90bac32c3e",
+   "pad": "J_PWR_B.1",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "3892d5ed978be2c3",
+   "pad": "J_PWR_C.1",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "0b6984e53eb722db",
+   "pad": "J_PWR_D.1",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "a3b8a89b94691868",
+   "pad": "C_BUCK_IN1.1",
+   "reason": "clearance to track 43552cd459567ba0 (CS1_A_RAW)"
+  },
+  {
+   "track": "8604b3758ec19769",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8604b3758ec19769",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e381d2819edc2dd9",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "pad has 12 track entries"
+  },
+  {
+   "track": "e381d2819edc2dd9",
+   "pad": "U_BUCK.2",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "83e2335ae2631c26",
+   "pad": "U_BUCK.8",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "f27afca142ab450a",
+   "pad": "L_BUCK.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2744ccbe0acf8d35",
+   "pad": "C_BOOT.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "96a9a67be74189f7",
+   "pad": "U_BUCK.1",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "aea91c6b3350b223",
+   "pad": "L_BUCK.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "b3b491ab7b7244ca",
+   "pad": "C_BUCK_OUT3.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b3b491ab7b7244ca",
+   "pad": "C_BUCK_OUT3.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ba83ee988000e535",
+   "pad": "C_BUCK_OUT3.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "ba83ee988000e535",
+   "pad": "C_BUCK_OUT2.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "ff3d741fcd52702b",
+   "pad": "C_BUCK_OUT2.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "ff3d741fcd52702b",
+   "pad": "C_BUCK_OUT1.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "037512a54c8b1037",
+   "pad": "D_OR.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "047ba5acf4ae0683",
+   "pad": "R_FB1.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "891e9fb1b02c6c71",
+   "pad": "C_5V_MCU.1",
+   "reason": "pad not wider than the track"
+  },
+  {
+   "track": "545aa68792c71551",
+   "pad": "H_B2.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "e7233d385c7f5b76",
+   "pad": "H_B2.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a3eeccef1d28e711",
+   "pad": "C_CS1_A.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a3eeccef1d28e711",
+   "pad": "C_CS1_A.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fda7a1383ccd8653",
+   "pad": "C_CS1_A.1",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "543de78e5780c63f",
+   "pad": "R_CS1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ed7150f62716b481",
+   "pad": "R_CS1_A.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "ed7150f62716b481",
+   "pad": "R_CS1_A.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "fbe45042c7b4bee1",
+   "pad": "R_CS1_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "785a0343230d5e3c",
+   "pad": "C_CS1_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "87ce6ece3540222b",
+   "pad": "C_CS1_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "87ce6ece3540222b",
+   "pad": "C_CS1_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "6828e565eed87564",
+   "pad": "R_CS1_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f0d72f8334abdf67",
+   "pad": "C_CS1_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "e469c05037477d69",
+   "pad": "C_CS1_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "e469c05037477d69",
+   "pad": "C_CS1_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "b022f795fbafe4c9",
+   "pad": "C_CS1_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b022f795fbafe4c9",
+   "pad": "C_CS1_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8a1cc0621395c75d",
+   "pad": "C_CS1_D.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "52f1b6db3387ac99",
+   "pad": "R_CS1_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9f297e84e74dc85d",
+   "pad": "R_CS1_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "9f297e84e74dc85d",
+   "pad": "R_CS1_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "46ecf02d52ff0969",
+   "pad": "R_CS1_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "46ecf02d52ff0969",
+   "pad": "R_CS1_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "3a1f8df1f03ec474",
+   "pad": "C_CS2_A.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3a1f8df1f03ec474",
+   "pad": "C_CS2_A.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "39196d54c71f741c",
+   "pad": "C_CS2_A.1",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "0b6570c079445348",
+   "pad": "R_CS2_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f9725513a644ca26",
+   "pad": "R_CS2_A.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "f9725513a644ca26",
+   "pad": "R_CS2_A.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "ff36cf77b9c18917",
+   "pad": "R_CS2_A.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "ff36cf77b9c18917",
+   "pad": "R_CS2_A.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "45eab385fa2f9ccc",
+   "pad": "R_CS2_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fe57377eddd8fd0e",
+   "pad": "C_CS2_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "29c561f73f43ac1c",
+   "pad": "C_CS2_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "29c561f73f43ac1c",
+   "pad": "C_CS2_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "c7670234645b6e56",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1516b5d6a75688e3",
+   "pad": "C_CS2_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "5e6b1090228be4a8",
+   "pad": "C_CS2_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "5e6b1090228be4a8",
+   "pad": "C_CS2_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "0421575a594d7aa5",
+   "pad": "R_CS3_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e13c31f630af2021",
+   "pad": "C_CS3_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a0a32ac48a43673b",
+   "pad": "C_CS3_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a0a32ac48a43673b",
+   "pad": "C_CS3_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "209ec89369a38fa0",
+   "pad": "R_CS3_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ec1c2d16b5667e9c",
+   "pad": "C_CS3_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "df403ff242bd09e3",
+   "pad": "C_CS3_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "df403ff242bd09e3",
+   "pad": "C_CS3_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "c4dca2115c2b95d8",
+   "pad": "C_CS3_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c4dca2115c2b95d8",
+   "pad": "C_CS3_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5118a798c1c29534",
+   "pad": "C_CS3_D.1",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "859440429b9efff7",
+   "pad": "R_CS3_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5151f87ae9857195",
+   "pad": "R_CS3_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "5151f87ae9857195",
+   "pad": "R_CS3_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "b6c18a62de92f55b",
+   "pad": "R_CS3_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "b6c18a62de92f55b",
+   "pad": "R_CS3_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0577d71b63a64455",
+   "pad": "R_VS1.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2740f72bcaf60574",
+   "pad": "C_DRV_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "6e51f1348b866a18",
+   "pad": "C_DRV_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "6e51f1348b866a18",
+   "pad": "C_DRV_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "048bdcbcb2a8edb1",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "pad has 12 track entries"
+  },
+  {
+   "track": "048bdcbcb2a8edb1",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "pad has 12 track entries"
+  },
+  {
+   "track": "c3190c94035322b7",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c3190c94035322b7",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5f2b92472b8a3162",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5f2b92472b8a3162",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "699a8504c353a75f",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "pad has 12 track entries"
+  },
+  {
+   "track": "c563592bde5dff04",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "pad has 12 track entries"
+  },
+  {
+   "track": "c563592bde5dff04",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "pad has 12 track entries"
+  },
+  {
+   "track": "0670442e7a3aa023",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0670442e7a3aa023",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e8352ca283be0566",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e8352ca283be0566",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "08f2739511b93054",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "08f2739511b93054",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1bce498e2bf96e89",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1bce498e2bf96e89",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "420985a2b0e242f1",
+   "pad": "C_BUCK_IN2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fb54abdbddb31279",
+   "pad": "R_VS1.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "696a8fa2ad4f9a53",
+   "pad": "R_VS1.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "4bed3149023d311b",
+   "pad": "J_DRV_C.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5eeebcc776017f38",
+   "pad": "R_CS3_C.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "5eeebcc776017f38",
+   "pad": "R_CS3_C.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "714efdbbe76b5861",
+   "pad": "J_DRV_C.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "39fe7e6cc85ee8c0",
+   "pad": "R_CS2_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "3cb306a10a7523ed",
+   "pad": "R_CS2_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "3cb306a10a7523ed",
+   "pad": "R_CS2_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "f8b787dfa346ecdc",
+   "pad": "J_DRV_A.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ef9b805d210d6780",
+   "pad": "R_CS3_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "ef9b805d210d6780",
+   "pad": "R_CS3_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "b86ee89d48a257cd",
+   "pad": "R_CS3_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "b86ee89d48a257cd",
+   "pad": "R_CS3_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "fca3d43a8ba145f9",
+   "pad": "J_DRV_C.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8190da894a41736b",
+   "pad": "R_CS1_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "df77587318cb5d7f",
+   "pad": "R_CS1_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "df77587318cb5d7f",
+   "pad": "R_CS1_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "d7d85587be54a713",
+   "pad": "J_DRV_A.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3c63af748309ea8b",
+   "pad": "R_CS2_A.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "3c63af748309ea8b",
+   "pad": "R_CS2_A.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "5ebaef22128c250c",
+   "pad": "J_DRV_D.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e2f3bedbe1241f35",
+   "pad": "R_CS3_D.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "6c6fc0e576a8676c",
+   "pad": "R_CS3_D.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "6c6fc0e576a8676c",
+   "pad": "R_CS3_D.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "e6d27d00b6f211a6",
+   "pad": "J_DRV_A.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "eda19e3dc1fd71f1",
+   "pad": "R_CS1_A.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "eda19e3dc1fd71f1",
+   "pad": "R_CS1_A.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "7103e2c4d863c211",
+   "pad": "J_DRV_D.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8d1e1ca7f59b990f",
+   "pad": "R_CS2_D.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a2cf8a0e06dce2b7",
+   "pad": "R_CS2_D.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a2cf8a0e06dce2b7",
+   "pad": "R_CS2_D.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "7691230b4f92dad2",
+   "pad": "J_DRV_B.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0623e11c6f6fc07d",
+   "pad": "R_CS3_B.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "0623e11c6f6fc07d",
+   "pad": "R_CS3_B.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "c99c6544a2264664",
+   "pad": "J_DRV_B.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1cffbe60600e63bd",
+   "pad": "R_CS2_B.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "1cffbe60600e63bd",
+   "pad": "R_CS2_B.1",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "1db4f1c9c84cbf23",
+   "pad": "R_CS1_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "bae93c0205c3b283",
+   "pad": "R_CS1_B.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a4375e55c05aab24",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "44907473b560aba4",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "44907473b560aba4",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "74501ffa994b511b",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "74501ffa994b511b",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0a38e94cc1076dc6",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0a38e94cc1076dc6",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "27d86bc739315883",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "27d86bc739315883",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "98e12780189f0c89",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "98e12780189f0c89",
+   "pad": "J_DRV_B.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "cdf6de4d3dbdfa81",
+   "pad": "J_DRV_B.8",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "cdf6de4d3dbdfa81",
+   "pad": "J_DRV_B.8",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "e992f4993413c3ef",
+   "pad": "JP_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5b10612d49f183fd",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9522ce0f051e7c43",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9522ce0f051e7c43",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4f3ade6e798dfd8d",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4f3ade6e798dfd8d",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "410de9c2c59cbd7f",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "410de9c2c59cbd7f",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2c4c24d23a6244fa",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2c4c24d23a6244fa",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "67cdb85340f9e41e",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "67cdb85340f9e41e",
+   "pad": "R_CAN_TERM.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "36933dfc4392d193",
+   "pad": "R_CAN_TERM.1",
+   "reason": "pad has 8 track entries"
+  },
+  {
+   "track": "36933dfc4392d193",
+   "pad": "R_CAN_TERM.1",
+   "reason": "pad has 8 track entries"
+  },
+  {
+   "track": "7b8e1762349231bd",
+   "pad": "R_CAN_TERM.1",
+   "reason": "pad has 8 track entries"
+  },
+  {
+   "track": "7b8e1762349231bd",
+   "pad": "R_CAN_TERM.1",
+   "reason": "pad has 8 track entries"
+  },
+  {
+   "track": "e180e159c1bbfa2f",
+   "pad": "J_CAN.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "e180e159c1bbfa2f",
+   "pad": "J_CAN.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "e8dc2f065987625a",
+   "pad": "J_CAN.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2a8ac5392f858dc7",
+   "pad": "R_ENC_B.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "67590826ccdefb84",
+   "pad": "R_ENC_A.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "133677d4c91f5ad8",
+   "pad": "U_ENC.2",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "133677d4c91f5ad8",
+   "pad": "U_ENC.2",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "fb08af80d20acd83",
+   "pad": "J_CAN.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "6d6f5b96684eb655",
+   "pad": "J_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7373751d34a085bd",
+   "pad": "JP_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4c025f83bbe4822d",
+   "pad": "R_ENC_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4c025f83bbe4822d",
+   "pad": "R_ENC_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6756846b287afb4e",
+   "pad": "R_ENC_B.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "caf696e4ee4073db",
+   "pad": "H_A1.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1845d4c03a56a0e3",
+   "pad": "R_ENC_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ff7e54775809bfef",
+   "pad": "R_ENC_I.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "18875bca0fdc0d5e",
+   "pad": "JP_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2aed81fe3c4875fe",
+   "pad": "U_CAN.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "eeb224e6c7b925e0",
+   "pad": "U_CAN.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "eeb224e6c7b925e0",
+   "pad": "U_CAN.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "df28df7cbc19be8c",
+   "pad": "U_CAN.7",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "df28df7cbc19be8c",
+   "pad": "U_CAN.7",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "198f30ef3a226bfe",
+   "pad": "R_CAN_TERM.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "06d0d0f97d64cf8c",
+   "pad": "R_CAN_TERM.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "06d0d0f97d64cf8c",
+   "pad": "R_CAN_TERM.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "ccf46d3c6d0e37a0",
+   "pad": "R_CAN_TERM.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "40856ee4865b8974",
+   "pad": "U_CAN.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a84505d04c09c00b",
+   "pad": "U_CAN.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a84505d04c09c00b",
+   "pad": "U_CAN.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "09f7d4cf5cb4a632",
+   "pad": "U_CAN.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "09f7d4cf5cb4a632",
+   "pad": "U_CAN.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c3ed159c84054b4a",
+   "pad": "U_CAN.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c3ed159c84054b4a",
+   "pad": "U_CAN.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "81636cfc1093e23e",
+   "pad": "U_CAN.6",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "81636cfc1093e23e",
+   "pad": "U_CAN.6",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "94b036ea9c8826d0",
+   "pad": "H_A1.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "84239b28724fbeb1",
+   "pad": "U_ENC.5",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "84239b28724fbeb1",
+   "pad": "U_ENC.5",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "8034527beeae2649",
+   "pad": "H_A2.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8716467a6bf78014",
+   "pad": "U_ENC.3",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "8716467a6bf78014",
+   "pad": "U_ENC.3",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "90b57f883c3d05cd",
+   "pad": "J_ENC_D.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7a9ec876a6fbdbc2",
+   "pad": "J_ENC_D.10",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a5cb32a6ab25c528",
+   "pad": "R_ENC_I.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a5cb32a6ab25c528",
+   "pad": "R_ENC_I.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "e8d4493390522130",
+   "pad": "J_ENC_D.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "539e476b76a71c5c",
+   "pad": "R_ENC_B.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ff34a8f5bfb0f2e8",
+   "pad": "R_ENC_B.1",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "ff34a8f5bfb0f2e8",
+   "pad": "R_ENC_B.1",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "b7845045909e28e4",
+   "pad": "R_ENC_B.1",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "b7845045909e28e4",
+   "pad": "R_ENC_B.1",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "cd929041bcb1b254",
+   "pad": "J_ENC_D.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "93abef515dacbe32",
+   "pad": "R_ENC_B.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "fc78a94b449469dd",
+   "pad": "R_ENC_B.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "fc78a94b449469dd",
+   "pad": "R_ENC_B.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "49aded3fcd8aa2be",
+   "pad": "J_ENC_D.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "df8849e0bd60efca",
+   "pad": "R_ENC_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "df8849e0bd60efca",
+   "pad": "R_ENC_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "74f406a6648f4321",
+   "pad": "J_ENC_D.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d71df8ccf0c74117",
+   "pad": "R_ENC_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "bad5cc771aa4ae42",
+   "pad": "R_ENC_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "bad5cc771aa4ae42",
+   "pad": "R_ENC_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "460cce1ca65225c6",
+   "pad": "R_ENC_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "460cce1ca65225c6",
+   "pad": "R_ENC_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9b89c0b16eaac810",
+   "pad": "R_ENC_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9b89c0b16eaac810",
+   "pad": "R_ENC_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c53800753d3cc4c5",
+   "pad": "R_ENC_A.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "c53800753d3cc4c5",
+   "pad": "R_ENC_A.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "61ab1de68bc8b5e0",
+   "pad": "H_B1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "61ab1de68bc8b5e0",
+   "pad": "H_B1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3e3e69425f376690",
+   "pad": "H_B1.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "3e3e69425f376690",
+   "pad": "H_B2.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "bb4ba61aff1a264c",
+   "pad": "U_CAN.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6ac6deb901f877c1",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a0c99ffc57968208",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a0c99ffc57968208",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5358d36f66ed5b31",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5358d36f66ed5b31",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "559a0450719103e8",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "559a0450719103e8",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "eb0c370355935320",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "eb0c370355935320",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0837841dee48b000",
+   "pad": "R_PU1_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "0837841dee48b000",
+   "pad": "R_PU2_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0cd513fcdb5f8fad",
+   "pad": "R_PU2_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0cd513fcdb5f8fad",
+   "pad": "R_PU2_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "a7ff874a38bf6a98",
+   "pad": "R_PU2_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "a7ff874a38bf6a98",
+   "pad": "R_PU3_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "65938b95bed1293b",
+   "pad": "R_PU1_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "65938b95bed1293b",
+   "pad": "R_PU2_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "da7ed613607b4126",
+   "pad": "R_PU2_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "da7ed613607b4126",
+   "pad": "R_PU2_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "2bd0d046f0f0c53f",
+   "pad": "R_PU2_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "2bd0d046f0f0c53f",
+   "pad": "R_PU3_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "f7e3c2e02c1116c4",
+   "pad": "R_PU1_C.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "f7e3c2e02c1116c4",
+   "pad": "R_PU2_C.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "82ac88a6702a206c",
+   "pad": "R_PU2_C.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "82ac88a6702a206c",
+   "pad": "R_PU2_C.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "fa49dbaa60ce2c03",
+   "pad": "R_PU2_C.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "fa49dbaa60ce2c03",
+   "pad": "R_PU3_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "d66457b5480ec29e",
+   "pad": "R_PU3_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "d66457b5480ec29e",
+   "pad": "R_PU3_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "63e9c4aa715aed94",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "63e9c4aa715aed94",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "44a03db1ab0ded9a",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "44a03db1ab0ded9a",
+   "pad": "C_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "653675de57c4f610",
+   "pad": "R_PU1_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "653675de57c4f610",
+   "pad": "R_PU1_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "e383d1af84e74cea",
+   "pad": "U_ENC.14",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8c6e60ffe2549aa3",
+   "pad": "C_ENC.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "f89a186ea046d2bd",
+   "pad": "C_ENC.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "f89a186ea046d2bd",
+   "pad": "C_ENC.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "afa32e07e3b8ec89",
+   "pad": "U_ENC.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "cf9c31246c35c906",
+   "pad": "U_ENC.14",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "60c7a77269de8e2e",
+   "pad": "R_PU3_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "60c7a77269de8e2e",
+   "pad": "R_PU3_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "e3fa57719c3d64ff",
+   "pad": "R_PU3_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "e3fa57719c3d64ff",
+   "pad": "R_PU1_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "88c1b36fb9b90323",
+   "pad": "R_PU1_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "88c1b36fb9b90323",
+   "pad": "R_PU1_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "c69ec242fcf72ceb",
+   "pad": "R_PU3_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "c69ec242fcf72ceb",
+   "pad": "R_PU3_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "03807bc9c951a43d",
+   "pad": "R_PU3_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "03807bc9c951a43d",
+   "pad": "R_PU1_C.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "710c2d6ff43deeec",
+   "pad": "R_PU1_C.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "710c2d6ff43deeec",
+   "pad": "R_PU1_C.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "80982dc2c1b756d7",
+   "pad": "J_HALL_B.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fd9e3b18564231eb",
+   "pad": "J_HALL_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "fd9e3b18564231eb",
+   "pad": "J_HALL_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "e89bfc0c2fc30944",
+   "pad": "J_HALL_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "e3d2b5e10efaf828",
+   "pad": "J_HALL_A.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d82cea2838a58165",
+   "pad": "J_HALL_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "d82cea2838a58165",
+   "pad": "J_HALL_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "4d46fdfc3bb4168b",
+   "pad": "J_HALL_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "4d46fdfc3bb4168b",
+   "pad": "J_HALL_A.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0b2d79670e6bfc51",
+   "pad": "H_B2.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0b2d79670e6bfc51",
+   "pad": "H_B2.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "75b211782093dc87",
+   "pad": "H_B2.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d25e934d1ce99648",
+   "pad": "U_ENC.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3d1e0d6660c3d24f",
+   "pad": "U_ENC.4",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "3d1e0d6660c3d24f",
+   "pad": "U_ENC.4",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "09c1e69cc477e5c0",
+   "pad": "U_ENC.4",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "09c1e69cc477e5c0",
+   "pad": "U_ENC.4",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "342d75539c387cf3",
+   "pad": "J_ENC_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4d9c537d9157ee5c",
+   "pad": "J_HALL_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a04f5af795aee2ec",
+   "pad": "J_HALL_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a04f5af795aee2ec",
+   "pad": "J_HALL_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "7c8a5332f31b6761",
+   "pad": "U_ENC.16",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "7c8a5332f31b6761",
+   "pad": "U_ENC.16",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "77ebbbe67c9c7052",
+   "pad": "U_ENC.16",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8a2030db53f75a24",
+   "pad": "U_CAN.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "8a2030db53f75a24",
+   "pad": "U_CAN.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a21973eca09c56e5",
+   "pad": "L_BUCK.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "a21973eca09c56e5",
+   "pad": "L_BUCK.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "52cddfd7baf610d3",
+   "pad": "L_BUCK.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "52cddfd7baf610d3",
+   "pad": "L_BUCK.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "8f9a5bd98d1c7ca0",
+   "pad": "L_BUCK.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "48307a7d010b2c80",
+   "pad": "C_BUCK_OUT3.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "27f6d10312e8074a",
+   "pad": "C_BUCK_OUT1.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "0e00f612cd9971f3",
+   "pad": "J_ENC_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7389cbd40b786041",
+   "pad": "J_ENC_D.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "7389cbd40b786041",
+   "pad": "J_ENC_D.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "bd0de6ebae0f7937",
+   "pad": "R_FB1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "17dcf27e21e998a2",
+   "pad": "R_FB2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "599ee041239f5109",
+   "pad": "R_FB2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "599ee041239f5109",
+   "pad": "R_FB2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7f784e7334a4d116",
+   "pad": "R_FB2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7f784e7334a4d116",
+   "pad": "R_FB2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4fd626a98e8caca8",
+   "pad": "R_FB2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4fd626a98e8caca8",
+   "pad": "R_FB2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6e9bceda8aa521b2",
+   "pad": "R_FB2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6e9bceda8aa521b2",
+   "pad": "R_FB2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0f99fca0562022f0",
+   "pad": "R_FB2.1",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "0f99fca0562022f0",
+   "pad": "R_FB2.1",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "fedb70d20e8b3e70",
+   "pad": "R_FB2.1",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "fedb70d20e8b3e70",
+   "pad": "R_FB2.1",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "1d35c9b856bcb3ea",
+   "pad": "R_COMP.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5965a0ca9e0e0276",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ad61dd7431a33d3f",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ad61dd7431a33d3f",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "80bd9f9a058602f1",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "80bd9f9a058602f1",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ccad1b63d2a1d642",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ccad1b63d2a1d642",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7baffafc57be0958",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7baffafc57be0958",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "376d4ceb6373b0d5",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "376d4ceb6373b0d5",
+   "pad": "C_HF.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1969f34f4c35254e",
+   "pad": "C_HF.1",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "1969f34f4c35254e",
+   "pad": "C_HF.1",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "ec646038fbedfb82",
+   "pad": "J_HALL_A.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "ec646038fbedfb82",
+   "pad": "J_HALL_A.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "c99d599a955f922e",
+   "pad": "R_PU3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c99d599a955f922e",
+   "pad": "R_PU3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "acc23cd18d0d8c1e",
+   "pad": "J_HALL_B.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "86940ad589150a47",
+   "pad": "J_HALL_B.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "86940ad589150a47",
+   "pad": "J_HALL_B.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "5d6057a09980f5b9",
+   "pad": "R_PU3_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5d6057a09980f5b9",
+   "pad": "R_PU3_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b2c64b1f1ec8ce8c",
+   "pad": "J_HALL_C.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "f14b76abc817d99d",
+   "pad": "J_HALL_C.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "f14b76abc817d99d",
+   "pad": "J_HALL_C.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "8dd83cd59a86dc5c",
+   "pad": "R_PU2_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ff2e19729c6f1821",
+   "pad": "J_HALL_A.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a0153c195307dce1",
+   "pad": "J_HALL_A.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a0153c195307dce1",
+   "pad": "J_HALL_A.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "dcedf2764a2b2830",
+   "pad": "R_PU2_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "09883be248f14030",
+   "pad": "J_HALL_B.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "369730158fec342a",
+   "pad": "J_HALL_B.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "369730158fec342a",
+   "pad": "J_HALL_B.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "73c1f856e9f59fe1",
+   "pad": "R_PU2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e2c9b7040d273f8b",
+   "pad": "J_HALL_C.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "fb15b2ad3f5eddf3",
+   "pad": "J_HALL_C.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "fb15b2ad3f5eddf3",
+   "pad": "J_HALL_C.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "2bc474b983f678bf",
+   "pad": "R_VS2.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "2bc474b983f678bf",
+   "pad": "R_VS2.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "72608ab1d8b56224",
+   "pad": "R_VS2.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b75df8da5d3231ee",
+   "pad": "C_VS.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "25bcbaf9e96785a5",
+   "pad": "C_VS.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "25bcbaf9e96785a5",
+   "pad": "C_VS.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1b730229e51debfe",
+   "pad": "C_VS.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1b730229e51debfe",
+   "pad": "C_VS.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "46f319ab2b980edd",
+   "pad": "C_VS.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "46f319ab2b980edd",
+   "pad": "C_VS.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "651710a0d7588ad5",
+   "pad": "C_VS.1",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "651710a0d7588ad5",
+   "pad": "C_VS.1",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "5887d19bc700d7ef",
+   "pad": "C_VS.1",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "5887d19bc700d7ef",
+   "pad": "C_VS.1",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "af43c0e303b51bcd",
+   "pad": "R_PU1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "dea43f5cd25131e3",
+   "pad": "R_PU1_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3c50701c65827c3c",
+   "pad": "R_PU1_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5b16173f736d08a3",
+   "pad": "R_COMP.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "5b16173f736d08a3",
+   "pad": "R_COMP.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "e3cb29ea10e2c557",
+   "pad": "R_COMP.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "741580a6958def58",
+   "pad": "C_COMP.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "adf3bbc1f62348db",
+   "pad": "C_COMP.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "adf3bbc1f62348db",
+   "pad": "C_COMP.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "64d05b0a4c7745ba",
+   "pad": "C_COMP.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "64d05b0a4c7745ba",
+   "pad": "C_COMP.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "bfb8bce76dd7d0ec",
+   "pad": "C_COMP.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "bfb8bce76dd7d0ec",
+   "pad": "C_COMP.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "324fe81f305bc80a",
+   "pad": "C_COMP.1",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "324fe81f305bc80a",
+   "pad": "C_COMP.1",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "0cdeeed080b2f281",
+   "pad": "H_B2.29",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "46fb49a47dbf7d92",
+   "pad": "H_B2.29",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "46fb49a47dbf7d92",
+   "pad": "H_B2.29",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5a0571ffc5b68e18",
+   "pad": "H_B2.29",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "f39457cb1019afbf",
+   "pad": "R_VS1.2",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "f39457cb1019afbf",
+   "pad": "R_VS1.2",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "d29cb12354011bc8",
+   "pad": "R_EN.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "d29cb12354011bc8",
+   "pad": "R_EN.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "2d470d9aee2d81b3",
+   "pad": "R_EN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a108065555a51e6e",
+   "pad": "U_BUCK.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d1416cbb460f1404",
+   "pad": "U_BUCK.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "d1416cbb460f1404",
+   "pad": "U_BUCK.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "d3ad5a509e52717f",
+   "pad": "R_FB1.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "f6d5587a3ca76205",
+   "pad": "R_FB1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a40ab50b9982dd66",
+   "pad": "U_BUCK.5",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "a40ab50b9982dd66",
+   "pad": "U_BUCK.5",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "6f514dc222c6966d",
+   "pad": "R_COMP.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "f1cc693d11bd8593",
+   "pad": "R_COMP.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d74146d461cb7698",
+   "pad": "U_BUCK.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "926ff9dc75b4acee",
+   "pad": "U_BUCK.6",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "926ff9dc75b4acee",
+   "pad": "U_BUCK.6",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "da35f11f3dfc412c",
+   "pad": "R_RT.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "22ccfd3be29825c8",
+   "pad": "R_RT.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "87f205075ad34aa7",
+   "pad": "U_BUCK.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a3b1c6810b7f7618",
+   "pad": "U_BUCK.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a3b1c6810b7f7618",
+   "pad": "U_BUCK.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "fba758d00d6ec499",
+   "pad": "H_A1.16",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "81b11a973af496fa",
+   "pad": "R_PU1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "11c12294c124adf3",
+   "pad": "R_PU1_A.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "9508b3de9761abf1",
+   "pad": "H_A2.16",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "83eac173fda76793",
+   "pad": "R_PU2_A.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "56610849993efbf4",
+   "pad": "H_A1.10",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8531b8d49aa63cf7",
+   "pad": "R_PU2_B.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "5bcaf02b3d501893",
+   "pad": "H_A1.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7cfc75c7191fb3d2",
+   "pad": "R_PU3_A.2",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "7cfc75c7191fb3d2",
+   "pad": "R_PU3_A.2",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "98a8f8b7b8e07f7d",
+   "pad": "H_B1.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "98a8f8b7b8e07f7d",
+   "pad": "H_B1.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5a538c38481e2fa5",
+   "pad": "H_B1.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a22414099a6af58f",
+   "pad": "J_UART.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "53359a4cd1612046",
+   "pad": "J_UART.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "53359a4cd1612046",
+   "pad": "J_UART.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "0840a323f0e53e75",
+   "pad": "H_B2.11",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0840a323f0e53e75",
+   "pad": "H_B2.11",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "005707131697d97f",
+   "pad": "H_B2.11",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f6f885c41b890549",
+   "pad": "U_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a7db272c4b696e4e",
+   "pad": "U_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a7db272c4b696e4e",
+   "pad": "U_CAN.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0354da0ab943e475",
+   "pad": "U_CAN.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0354da0ab943e475",
+   "pad": "U_CAN.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "c619e60d94d77fe7",
+   "pad": "H_A2.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d3f03b040c76e43f",
+   "pad": "R_PU1_B.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "4d6db673e8d330ea",
+   "pad": "H_B1.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4d6db673e8d330ea",
+   "pad": "H_B1.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b9d18b8a895e304b",
+   "pad": "H_B1.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b9d18b8a895e304b",
+   "pad": "H_B1.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "bd69a21ba5bcfb1d",
+   "pad": "H_B1.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "db790463744d12e5",
+   "pad": "R_PU3_C.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "399a88e904ab1e09",
+   "pad": "R_PU3_C.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "a93b520eae5b96c4",
+   "pad": "H_B2.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a93b520eae5b96c4",
+   "pad": "H_B2.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e1fb892a39d985ae",
+   "pad": "H_B2.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "67d9b51a0eb99a61",
+   "pad": "R_PU2_C.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "d85e9cd43e21ec2c",
+   "pad": "H_B1.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d85e9cd43e21ec2c",
+   "pad": "H_B1.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "94c1040c8dc6c3b6",
+   "pad": "H_B1.4",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "94c1040c8dc6c3b6",
+   "pad": "H_B1.4",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "e6845c871290ac09",
+   "pad": "H_B1.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ddf53761b15116bb",
+   "pad": "R_PU1_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b6b051733e06e2d2",
+   "pad": "R_PU1_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b6b051733e06e2d2",
+   "pad": "R_PU1_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "cb92581c8fe1af1e",
+   "pad": "R_PU1_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "cb92581c8fe1af1e",
+   "pad": "R_PU1_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b576c5ea306f4b6a",
+   "pad": "R_PU1_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b576c5ea306f4b6a",
+   "pad": "R_PU1_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "03ae283731c49587",
+   "pad": "R_PU1_C.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "03ae283731c49587",
+   "pad": "R_PU1_C.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "172d8b1b9641cc40",
+   "pad": "R_PU1_C.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "946daf092a4c813f",
+   "pad": "H_B2.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "946daf092a4c813f",
+   "pad": "H_B2.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e91ab035c6396262",
+   "pad": "H_B2.4",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "e91ab035c6396262",
+   "pad": "H_B2.4",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "a699e5c8bafbe9b9",
+   "pad": "H_B2.4",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "df2fdca3e157fa7c",
+   "pad": "R_PU3_B.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "899be838777ad9f2",
+   "pad": "R_PU3_B.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "fcee92e1c87dcda1",
+   "pad": "H_B2.20",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "067954aa8996e915",
+   "pad": "R_EN_B.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "efdb08cefc92cf1d",
+   "pad": "R_EN_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "efdb08cefc92cf1d",
+   "pad": "R_EN_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "461be81b8d597c8a",
+   "pad": "R_EN_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "461be81b8d597c8a",
+   "pad": "R_EN_B.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "180d6f431f818b9a",
+   "pad": "H_B1.17",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "180d6f431f818b9a",
+   "pad": "H_B1.17",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0a687555aed00e64",
+   "pad": "H_B1.17",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5ad99bb04f818bd3",
+   "pad": "J_DRV_C.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4f6002a7babd5af4",
+   "pad": "J_DRV_C.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4f6002a7babd5af4",
+   "pad": "J_DRV_C.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "169886f9b9207391",
+   "pad": "H_B1.21",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "88f1c6e4829bbb81",
+   "pad": "H_B1.21",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7ad59207c2eac139",
+   "pad": "R_EN_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "1925675b28d84c72",
+   "pad": "R_EN_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "1925675b28d84c72",
+   "pad": "R_EN_A.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "2731613a19936da4",
+   "pad": "H_B1.23",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fb981603abf716ae",
+   "pad": "R_EN_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a0902957ffe6213b",
+   "pad": "R_EN_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a0902957ffe6213b",
+   "pad": "R_EN_C.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "8aaa8b3edc0a9661",
+   "pad": "H_B2.23",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8aaa8b3edc0a9661",
+   "pad": "H_B2.23",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "660b879d759cc0db",
+   "pad": "H_B2.23",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "22544e634999924d",
+   "pad": "R_EN_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "22544e634999924d",
+   "pad": "R_EN_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "16edae46c5b7eefd",
+   "pad": "R_EN_D.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "16edae46c5b7eefd",
+   "pad": "R_EN_D.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0f19e09403c37280",
+   "pad": "R_EN_D.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0f19e09403c37280",
+   "pad": "R_EN_D.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "80d047ccc2f8f904",
+   "pad": "H_B1.23",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "80d047ccc2f8f904",
+   "pad": "H_B1.23",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "38f738e4c212ece1",
+   "pad": "H_B1.23",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c72c3fa880d815ae",
+   "pad": "J_DRV_C.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "de8fec714f7f55c5",
+   "pad": "J_DRV_C.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "de8fec714f7f55c5",
+   "pad": "J_DRV_C.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6963fc198e1ed52c",
+   "pad": "J_DRV_C.3",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "6963fc198e1ed52c",
+   "pad": "J_DRV_C.3",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "ad9ac4e2f8b9efac",
+   "pad": "H_B2.25",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ad9ac4e2f8b9efac",
+   "pad": "H_B2.25",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f7144709ce3089f2",
+   "pad": "H_B2.25",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a840dad8b7fbf57f",
+   "pad": "H_B1.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a840dad8b7fbf57f",
+   "pad": "H_B1.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "15b7bcd73b53f5c4",
+   "pad": "H_B1.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "15b7bcd73b53f5c4",
+   "pad": "H_B1.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "928748f3d830636f",
+   "pad": "H_B1.6",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "f66467f9c868e197",
+   "pad": "J_DRV_B.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8fab24ba625a6bae",
+   "pad": "J_DRV_B.7",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "8fab24ba625a6bae",
+   "pad": "J_DRV_B.7",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "2810f96690f7dc9b",
+   "pad": "H_B2.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2810f96690f7dc9b",
+   "pad": "H_B2.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ec03bb9c721b8bdd",
+   "pad": "H_B2.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "42b321d1d458013f",
+   "pad": "J_DRV_B.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e66b591c2efa8989",
+   "pad": "J_DRV_B.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e66b591c2efa8989",
+   "pad": "J_DRV_B.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "317cbbb40dcbb684",
+   "pad": "J_DRV_B.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "317cbbb40dcbb684",
+   "pad": "J_DRV_B.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "51c1541830023c39",
+   "pad": "H_B2.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b7ae2d2cd388356e",
+   "pad": "H_B2.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b7ae2d2cd388356e",
+   "pad": "H_B2.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6e2c6c856b82055c",
+   "pad": "H_B2.6",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "6e2c6c856b82055c",
+   "pad": "H_B2.6",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "c7e207b0dff93e32",
+   "pad": "H_B2.6",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4d85e582906aabe3",
+   "pad": "J_DRV_B.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a4c892cb99ea3119",
+   "pad": "J_DRV_B.9",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a4c892cb99ea3119",
+   "pad": "J_DRV_B.9",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "0ee25b32751b4bde",
+   "pad": "H_B1.21",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0ee25b32751b4bde",
+   "pad": "H_B1.21",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ad9c01753eae8320",
+   "pad": "H_B1.21",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c2ef0bc56786c522",
+   "pad": "J_DRV_A.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "963553711063121e",
+   "pad": "J_DRV_A.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "963553711063121e",
+   "pad": "J_DRV_A.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "5d47d338f4cf64f1",
+   "pad": "H_B2.23",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5d47d338f4cf64f1",
+   "pad": "H_B2.23",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2a2580057a607b68",
+   "pad": "H_B2.23",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f98aa67534115d35",
+   "pad": "J_DRV_D.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3a08b46a6cecc305",
+   "pad": "J_DRV_D.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "3a08b46a6cecc305",
+   "pad": "J_DRV_D.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "24bf7c1068145ae1",
+   "pad": "H_A1.11",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "24bf7c1068145ae1",
+   "pad": "H_A1.11",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "bb3acd492836b6d0",
+   "pad": "H_A1.11",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "78299b2f0ec600cb",
+   "pad": "J_DRV_C.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fc5ccfba5a0610a7",
+   "pad": "J_DRV_C.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "fc5ccfba5a0610a7",
+   "pad": "J_DRV_C.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "7104fa02917d17b8",
+   "pad": "H_A2.12",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4b4bbb97e21e9751",
+   "pad": "J_DRV_A.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "86a68cf86dcd82d0",
+   "pad": "J_DRV_A.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "86a68cf86dcd82d0",
+   "pad": "J_DRV_A.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "96d9178fe2516a78",
+   "pad": "J_DRV_A.7",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "96d9178fe2516a78",
+   "pad": "J_DRV_A.7",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "ad466dcae6a83521",
+   "pad": "J_DRV_A.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c44bc0843a0fbdbe",
+   "pad": "H_A2.13",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "66208a7ca897f0ec",
+   "pad": "H_A2.13",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "66208a7ca897f0ec",
+   "pad": "H_A2.13",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "489c4dc3579e02f7",
+   "pad": "H_B2.20",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "489c4dc3579e02f7",
+   "pad": "H_B2.20",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a48ec6e1b263d8d4",
+   "pad": "H_B2.20",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "a48ec6e1b263d8d4",
+   "pad": "H_B2.20",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "28cff781f37253e6",
+   "pad": "H_B2.20",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3f853bfc89b22418",
+   "pad": "J_DRV_B.3",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6e810e79b8070965",
+   "pad": "J_DRV_B.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "6e810e79b8070965",
+   "pad": "J_DRV_B.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a5c71a6d7223aad0",
+   "pad": "H_A2.14",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7781d9811ca78e7c",
+   "pad": "J_DRV_A.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0421fc7dd325cfe6",
+   "pad": "J_DRV_A.9",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "0421fc7dd325cfe6",
+   "pad": "J_DRV_A.9",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "94374e1785a5fefd",
+   "pad": "J_DRV_D.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "426aa7499c4533b8",
+   "pad": "J_DRV_D.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "426aa7499c4533b8",
+   "pad": "J_DRV_D.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c43b3b170788af0c",
+   "pad": "J_DRV_D.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c43b3b170788af0c",
+   "pad": "J_DRV_D.5",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8e8f1ebe72b396d5",
+   "pad": "H_A1.25",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "18482a88a94d5f0a",
+   "pad": "R_CS1_B.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "f37b540401c52492",
+   "pad": "H_A2.21",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "50bde353d9396de2",
+   "pad": "R_CS1_C.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "2106b46e6258f183",
+   "pad": "H_A1.20",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "adaaf56dbfe88056",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b69b63099f0009d9",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b69b63099f0009d9",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a14eb37c6cd0c50e",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a14eb37c6cd0c50e",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5d0aba78b9683c0a",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5d0aba78b9683c0a",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d79614a09d730ed8",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d79614a09d730ed8",
+   "pad": "R_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8de62ac47084f840",
+   "pad": "R_CS2_C.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "478507b007004a43",
+   "pad": "H_A2.25",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "478507b007004a43",
+   "pad": "H_A2.25",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "9c8240eb045fc77b",
+   "pad": "H_A2.25",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1ba3c2296eac473d",
+   "pad": "R_CS2_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "51eb57acbaabd388",
+   "pad": "R_CS2_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "51eb57acbaabd388",
+   "pad": "R_CS2_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "391a52181e5931fe",
+   "pad": "R_CS2_B.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "a08bdcd5beff953e",
+   "pad": "H_A2.20",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a08bdcd5beff953e",
+   "pad": "H_A2.20",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "8f912e97e1341b7a",
+   "pad": "H_A2.20",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "58121a7dd802a356",
+   "pad": "R_CS3_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4b006ce2f7b978a0",
+   "pad": "R_CS3_C.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "4b006ce2f7b978a0",
+   "pad": "R_CS3_C.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0690d56136d61e64",
+   "pad": "H_A2.28",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "87fbd825e6889b0d",
+   "pad": "R_CS1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "87fbd825e6889b0d",
+   "pad": "R_CS1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1053b9023d877f90",
+   "pad": "R_CS1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5393db1e6c144d45",
+   "pad": "R_CS1_A.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "5393db1e6c144d45",
+   "pad": "R_CS1_A.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "03c64c4e799adbed",
+   "pad": "R_CS1_A.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "03c64c4e799adbed",
+   "pad": "R_CS1_A.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "ace166c904434fc4",
+   "pad": "C_CS1_A.1",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "c527c1807114731a",
+   "pad": "C_CS1_A.1",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "409c592494cfc247",
+   "pad": "H_A1.28",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "409c592494cfc247",
+   "pad": "H_A1.28",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b0394de5ea2f2355",
+   "pad": "H_A1.28",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "82d5fbdebccd9919",
+   "pad": "C_CS2_A.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7059e839256681ed",
+   "pad": "C_CS2_A.1",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "7059e839256681ed",
+   "pad": "C_CS2_A.1",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "ce057aab06136739",
+   "pad": "C_CS2_A.1",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "bc4a8fbc343f3fbe",
+   "pad": "H_A2.29",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "bc4a8fbc343f3fbe",
+   "pad": "H_A2.29",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "be0587bd90874add",
+   "pad": "H_A2.29",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "bdc4b258176a248d",
+   "pad": "R_CS3_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4fdbcc026d840917",
+   "pad": "R_CS3_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4fdbcc026d840917",
+   "pad": "R_CS3_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "539046edc89e481d",
+   "pad": "R_CS3_A.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "f34f7165881aa1de",
+   "pad": "H_B1.29",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8d7918dd3c3e6621",
+   "pad": "H_B1.29",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d6a6ae68bea21123",
+   "pad": "C_CS3_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d6a6ae68bea21123",
+   "pad": "C_CS3_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "64cf051fadba15a3",
+   "pad": "C_CS3_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "64cf051fadba15a3",
+   "pad": "C_CS3_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "72f30bbea21e4458",
+   "pad": "C_CS3_D.1",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "72f30bbea21e4458",
+   "pad": "C_CS3_D.1",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "8fefe5013404f252",
+   "pad": "C_CS3_D.1",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "8ca17a221bd5fb78",
+   "pad": "H_B1.28",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8ca17a221bd5fb78",
+   "pad": "H_B1.28",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "320de8f94800dace",
+   "pad": "H_B1.28",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "038269aca162973a",
+   "pad": "C_CS1_D.1",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "54c52a9141fe8b0d",
+   "pad": "J_HALL_A.5",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "521d24e540d3676b",
+   "pad": "C_BUCK_IN3.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "521d24e540d3676b",
+   "pad": "C_BUCK_IN3.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0d9bda7cb79abeea",
+   "pad": "C_BUCK_IN3.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "3e055a830f78e1a2",
+   "pad": "C_BUCK_IN2.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "fb6faf0bee68e089",
+   "pad": "C_BUCK_IN2.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "fb6faf0bee68e089",
+   "pad": "C_BUCK_IN2.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "c3757b4ecd9ca9fa",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "c3757b4ecd9ca9fa",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "4db09dd167d4b4f6",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "4db09dd167d4b4f6",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "25497aa5947695c4",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7f646db5f2b65557",
+   "pad": "C_BUCK_OUT3.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "7f646db5f2b65557",
+   "pad": "C_BUCK_OUT3.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "6d69d0f192b5e8a7",
+   "pad": "C_BUCK_OUT3.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6d69d0f192b5e8a7",
+   "pad": "C_BUCK_OUT3.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fee903880bc19a48",
+   "pad": "C_BUCK_OUT3.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "fee903880bc19a48",
+   "pad": "C_BUCK_OUT2.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "30e31749ee8705fb",
+   "pad": "C_BUCK_OUT2.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "30e31749ee8705fb",
+   "pad": "C_BUCK_OUT2.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "af0d310afa476239",
+   "pad": "U_CAN.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "af0d310afa476239",
+   "pad": "U_CAN.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "9ddb89d8c265acef",
+   "pad": "U_CAN.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "9ddb89d8c265acef",
+   "pad": "U_CAN.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "852aa33f8c05270f",
+   "pad": "U_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9adcbf5b3738ac4d",
+   "pad": "U_CAN.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1e49ecd0518d3b63",
+   "pad": "U_CAN.8",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "1e49ecd0518d3b63",
+   "pad": "U_CAN.8",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "78a03e3380e6c66c",
+   "pad": "C_VS.2",
+   "reason": "pad has 10 track entries"
+  },
+  {
+   "track": "2c8a34e5c2040aed",
+   "pad": "J_CAN.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "c20feccb915df236",
+   "pad": "J_CAN.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "c20feccb915df236",
+   "pad": "J_CAN.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "54619c3d59f49085",
+   "pad": "C_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "54619c3d59f49085",
+   "pad": "C_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7d7db2a72303dee1",
+   "pad": "C_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7d7db2a72303dee1",
+   "pad": "C_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9c750daff4f06069",
+   "pad": "C_CAN.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "12b32166c5b55bc8",
+   "pad": "U_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "12b32166c5b55bc8",
+   "pad": "U_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f1ae030628814f42",
+   "pad": "U_CAN.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "f1ae030628814f42",
+   "pad": "U_CAN.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "4d4ac64f3495bf8d",
+   "pad": "U_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4d4ac64f3495bf8d",
+   "pad": "U_CAN.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2b27907177c5f231",
+   "pad": "C_5V_MCU.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "9a1e0a9ce2eaf111",
+   "pad": "C_5V_MCU.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9a1e0a9ce2eaf111",
+   "pad": "C_5V_MCU.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "67565302c040c6ca",
+   "pad": "C_5V_MCU.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "87ba4195420fa5b4",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "03c9f294afba81c6",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "03c9f294afba81c6",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7496919dc496cacf",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "7496919dc496cacf",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "pad has 7 track entries"
+  },
+  {
+   "track": "838610638b3fb001",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "838610638b3fb001",
+   "pad": "C_BUCK_IN1.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "470a73d41ccb63c9",
+   "pad": "U_ENC.12",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "470a73d41ccb63c9",
+   "pad": "U_ENC.12",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "8d0a059bb0268855",
+   "pad": "U_ENC.12",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f97348098162bbb3",
+   "pad": "C_ENC.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "260ed4158b0821f3",
+   "pad": "C_ENC.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "260ed4158b0821f3",
+   "pad": "C_ENC.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "93607a4018382969",
+   "pad": "U_ENC.15",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "93607a4018382969",
+   "pad": "U_ENC.15",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "022ea01435f085c2",
+   "pad": "U_ENC.15",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a78ee01b61737a48",
+   "pad": "U_ENC.12",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a78ee01b61737a48",
+   "pad": "U_ENC.12",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c1af2aeec877e1c7",
+   "pad": "U_ENC.8",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "c1af2aeec877e1c7",
+   "pad": "U_ENC.8",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "7d4962eb5e611b63",
+   "pad": "U_ENC.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e2838caa910c7d9c",
+   "pad": "C_BUCK_IN3.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e2838caa910c7d9c",
+   "pad": "C_BUCK_IN3.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "65f04e85a35c5db5",
+   "pad": "U_ENC.15",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e9f7c403f25e4937",
+   "pad": "U_ENC.15",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "e9f7c403f25e4937",
+   "pad": "U_ENC.15",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "2747c3187d8de89d",
+   "pad": "U_ENC.15",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2747c3187d8de89d",
+   "pad": "U_ENC.15",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "71703a77fefe7534",
+   "pad": "U_ENC.15",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "71703a77fefe7534",
+   "pad": "U_ENC.15",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "b824d326aaf8125a",
+   "pad": "U_ENC.15",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b824d326aaf8125a",
+   "pad": "U_ENC.15",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "61006838abe4ad6e",
+   "pad": "C_CS1_B.2",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "54b43cc54cb780c2",
+   "pad": "C_CS1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "54b43cc54cb780c2",
+   "pad": "C_CS1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "53014338871e5101",
+   "pad": "C_CS1_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "53014338871e5101",
+   "pad": "C_CS1_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "e52d63beb22f4984",
+   "pad": "C_CS1_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c8a4d489ba3ce080",
+   "pad": "U_ENC.15",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "c8a4d489ba3ce080",
+   "pad": "U_ENC.15",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "5d611699378bc7a2",
+   "pad": "U_ENC.15",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5d611699378bc7a2",
+   "pad": "U_ENC.15",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5677bb75d9f62059",
+   "pad": "C_CS2_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "10d8e955272290da",
+   "pad": "C_CS2_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "c62a1d1131b86380",
+   "pad": "C_ENC.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "03a92d226e2f534b",
+   "pad": "C_CS1_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "ebfc29d561438edf",
+   "pad": "C_CS1_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ebfc29d561438edf",
+   "pad": "C_CS1_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5f81727223de8331",
+   "pad": "C_CS1_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "5f81727223de8331",
+   "pad": "C_CS1_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "dac6c0e61c6b7e34",
+   "pad": "C_CS1_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "dac6c0e61c6b7e34",
+   "pad": "C_CS1_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e30cd735f11f7677",
+   "pad": "C_CS3_A.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "e30cd735f11f7677",
+   "pad": "C_CS3_A.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "0ed8cab7ba439ec3",
+   "pad": "C_CS3_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "70337314009057b9",
+   "pad": "C_CS2_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "70337314009057b9",
+   "pad": "C_CS2_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "7f6f05f75b9b753f",
+   "pad": "C_CS2_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7f6f05f75b9b753f",
+   "pad": "C_CS2_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e788c500b69b9276",
+   "pad": "C_CS2_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "e788c500b69b9276",
+   "pad": "C_CS2_D.2",
+   "reason": "pad has 6 track entries"
+  },
+  {
+   "track": "f07180e515aea225",
+   "pad": "C_CS2_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f07180e515aea225",
+   "pad": "C_CS2_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6064345139f1d33d",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "7cb13332993b40f5",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "33f5b8856a5dbfd3",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5c81506f7acbb494",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5c81506f7acbb494",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e7e6ce6c9cdd02ed",
+   "pad": "C_CS3_C.2",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "39bc7ec385706598",
+   "pad": "C_CS3_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "76a81aee5354f2e4",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e35648c59ad49afc",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "e35648c59ad49afc",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "8d8912d3e09a8745",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "8d8912d3e09a8745",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "b71bb75898f22bd5",
+   "pad": "R_EN_A.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "b71bb75898f22bd5",
+   "pad": "R_EN_A.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "addafed6e837e35b",
+   "pad": "R_EN_A.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "bec40d8c5aaf9444",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5ecee06ddef14fbb",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "5ecee06ddef14fbb",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "ae8d3441cbed4114",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ae8d3441cbed4114",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "172255f40dce6746",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "172255f40dce6746",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "44024a1fa68a7d88",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "44024a1fa68a7d88",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8249b1128d772ae1",
+   "pad": "R_EN_B.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "8249b1128d772ae1",
+   "pad": "R_EN_B.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "32f30f4e0ee19c60",
+   "pad": "R_EN_B.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "9e3d825da4de4267",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9e3d825da4de4267",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0db93e6bcaf91df6",
+   "pad": "R_EN_C.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0db93e6bcaf91df6",
+   "pad": "R_EN_C.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "dfec5aee432aec18",
+   "pad": "R_EN_C.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "dfec5aee432aec18",
+   "pad": "R_EN_C.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "dcac463004593da7",
+   "pad": "R_EN_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "69f978fd636c0272",
+   "pad": "C_CS3_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4d4d70ac9c6ed137",
+   "pad": "C_CS3_C.2",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "4d4d70ac9c6ed137",
+   "pad": "C_CS3_C.2",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "3723bf9182377669",
+   "pad": "C_CS3_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3723bf9182377669",
+   "pad": "C_CS3_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "064db298797b0ffd",
+   "pad": "R_FB2.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "064db298797b0ffd",
+   "pad": "R_FB2.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "981514f74573154f",
+   "pad": "R_FB2.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c379b19e58861046",
+   "pad": "C_BUCK_OUT3.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c379b19e58861046",
+   "pad": "C_BUCK_OUT3.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3fd9ad9ee9e27f0e",
+   "pad": "R_VS2.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "d077dbcb9460f2e1",
+   "pad": "R_VS2.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d077dbcb9460f2e1",
+   "pad": "R_VS2.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8e7cf335ad719b5e",
+   "pad": "C_VS.2",
+   "reason": "pad has 10 track entries"
+  },
+  {
+   "track": "430c1d423aaca6b4",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "430c1d423aaca6b4",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c42ca8f587912f32",
+   "pad": "C_VS.2",
+   "reason": "pad has 10 track entries"
+  },
+  {
+   "track": "c42ca8f587912f32",
+   "pad": "C_VS.2",
+   "reason": "pad has 10 track entries"
+  },
+  {
+   "track": "58ccff783a8348ba",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "58ccff783a8348ba",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "dbdd3f6bd1327773",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "dbdd3f6bd1327773",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "a0d8c52133b6d15e",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c31e16c40d1d4d86",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c31e16c40d1d4d86",
+   "pad": "C_VS.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6f8b94726f4d0a32",
+   "pad": "C_CS3_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "6f8b94726f4d0a32",
+   "pad": "C_CS3_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "cc682e04a952235b",
+   "pad": "C_CS3_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "cc682e04a952235b",
+   "pad": "C_CS3_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "628afb85833d2d4c",
+   "pad": "C_CS3_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1a0d851783d0b7b3",
+   "pad": "R_EN_D.2",
+   "reason": "track leaves the pad too short for a teardrop"
+  },
+  {
+   "track": "3b75d7ca5234f680",
+   "pad": "C_CS2_A.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "3b75d7ca5234f680",
+   "pad": "C_CS2_A.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "c612a0d42b0a00a3",
+   "pad": "C_CS2_A.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "c612a0d42b0a00a3",
+   "pad": "C_CS2_A.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "2260a960ae9cde3a",
+   "pad": "C_CS2_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1816e39bb475ac41",
+   "pad": "C_CS1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1816e39bb475ac41",
+   "pad": "C_CS1_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ea2115c06e36c45b",
+   "pad": "C_CS1_A.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "8bb4482126200487",
+   "pad": "C_CS1_A.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "8bb4482126200487",
+   "pad": "C_CS1_A.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "7130dd6d72bcccf4",
+   "pad": "C_CS1_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "7e6190a8851c9398",
+   "pad": "C_CS1_B.2",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "7e6190a8851c9398",
+   "pad": "C_CS1_B.2",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "5b231bc40d811b47",
+   "pad": "C_CS1_B.2",
+   "reason": "pad has 5 track entries"
+  },
+  {
+   "track": "b7d1c08df24f958f",
+   "pad": "C_CS3_A.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fbca722838c9344a",
+   "pad": "C_CS3_A.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "fbca722838c9344a",
+   "pad": "C_CS3_A.2",
+   "reason": "pad has 4 track entries"
+  },
+  {
+   "track": "d16669f52866e70e",
+   "pad": "C_CS1_C.2",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "d16669f52866e70e",
+   "pad": "C_CS1_C.2",
+   "reason": "short pad-to-pad link"
+  },
+  {
+   "track": "2b2b96f94132655b",
+   "pad": "C_CS1_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2b2b96f94132655b",
+   "pad": "C_CS1_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "de9d7f945f6cb317",
+   "pad": "J_DRV_C.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "6228be5d1d690c0b",
+   "pad": "C_CS2_B.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "6228be5d1d690c0b",
+   "pad": "C_CS2_B.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "71b08ac3c482402a",
+   "pad": "C_CS2_B.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "d088fa8e97ed892d",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "da05c4582669f45d",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "da05c4582669f45d",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "1b5c667e12233c37",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1b5c667e12233c37",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "735cb6d4c00572fc",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "735cb6d4c00572fc",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0a46b1dd843d626b",
+   "pad": "C_CS2_C.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "0a46b1dd843d626b",
+   "pad": "C_CS2_C.2",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "defa4abe7be7b755",
+   "pad": "C_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "defa4abe7be7b755",
+   "pad": "C_CS2_C.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "4ee302bb44be565c",
+   "pad": "C_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "e8530efb36175211",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "e8530efb36175211",
+   "pad": "C_CS3_B.2",
+   "reason": "pad has 17 track entries"
+  },
+  {
+   "track": "56648de25f0962ec",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "56648de25f0962ec",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "dfec239ba8e4bc4d",
+   "pad": "C_CS2_D.1",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "7ed99f5bbde97644",
+   "pad": "R_CS2_D.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ba062fe9f87c6fb3",
+   "pad": "R_CS2_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "ba062fe9f87c6fb3",
+   "pad": "R_CS2_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "9e0371fc2b35e696",
+   "pad": "R_CS2_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "9e0371fc2b35e696",
+   "pad": "R_CS2_D.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "d3b1c5b7f5bc92ee",
+   "pad": "R_CS3_B.2",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "40bbd5cfd1a9a569",
+   "pad": "C_CS3_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "b5293a2c88c2badb",
+   "pad": "C_CS3_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "b5293a2c88c2badb",
+   "pad": "C_CS3_B.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "a63031cf02707981",
+   "pad": "J_DRV_D.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3cf09f317169f19b",
+   "pad": "R_CS1_D.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "49385de6ce99fd7f",
+   "pad": "R_CS1_D.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "49385de6ce99fd7f",
+   "pad": "R_CS1_D.1",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "8faf5c40542ee370",
+   "pad": "H_B1.18",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8faf5c40542ee370",
+   "pad": "H_B1.18",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fd44f38e61b15742",
+   "pad": "H_B1.18",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fd44f38e61b15742",
+   "pad": "H_B1.18",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1360015571a4fc20",
+   "pad": "H_B1.18",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1b45ae7b2138f065",
+   "pad": "J_DRV_D.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "79ab34b80eca4928",
+   "pad": "J_DRV_D.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "79ab34b80eca4928",
+   "pad": "J_DRV_D.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f15dd5b6aef3d789",
+   "pad": "J_DRV_D.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "f15dd5b6aef3d789",
+   "pad": "J_DRV_D.7",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2bc769620f716bf5",
+   "pad": "H_B2.17",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "2bc769620f716bf5",
+   "pad": "H_B2.17",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "0625d81893712487",
+   "pad": "H_B2.17",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "0625d81893712487",
+   "pad": "H_B2.17",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "3e518ccd1332f8aa",
+   "pad": "H_B2.17",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8f7c71fb914901c9",
+   "pad": "J_DRV_D.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c06180f61b3f91e9",
+   "pad": "J_DRV_D.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "c06180f61b3f91e9",
+   "pad": "J_DRV_D.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "21c4e925177d56b4",
+   "pad": "J_DRV_D.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "21c4e925177d56b4",
+   "pad": "J_DRV_D.9",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5f658819d34b864f",
+   "pad": "H_B1.11",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5f658819d34b864f",
+   "pad": "H_B1.11",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3214509947dbe5e9",
+   "pad": "H_B1.11",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3214509947dbe5e9",
+   "pad": "H_B1.11",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "1a21d429495838bd",
+   "pad": "H_B1.11",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "1d7235aa050a2697",
+   "pad": "U_CAN.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "9db4cc633728fb4d",
+   "pad": "U_CAN.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "9db4cc633728fb4d",
+   "pad": "U_CAN.4",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "dcb0c22b7c4d7080",
+   "pad": "H_B2.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "dcb0c22b7c4d7080",
+   "pad": "H_B2.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "ed22f57f715cd17d",
+   "pad": "H_B2.8",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d0bee3e8bed24058",
+   "pad": "J_UART.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "b1498f69572f8ccb",
+   "pad": "J_UART.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "b1498f69572f8ccb",
+   "pad": "J_UART.3",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "24e2a07bb37c85d2",
+   "pad": "H_B2.28",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "24e2a07bb37c85d2",
+   "pad": "H_B2.28",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "8d844d1ae069a0a1",
+   "pad": "H_B2.28",
+   "reason": "pad has 2 track entries"
+  },
+  {
+   "track": "61ddbb2350aff649",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "86e08b9b1824802e",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "86e08b9b1824802e",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d6d4098f21ad96fd",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "d6d4098f21ad96fd",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5b0b16fa39ba9f83",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "5b0b16fa39ba9f83",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3bb6152578b7d2c1",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "3bb6152578b7d2c1",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9ac809fd5e1ab99d",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "9ac809fd5e1ab99d",
+   "pad": "C_CS2_D.1",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "b5d24780414596b5",
+   "pad": "C_CS2_D.1",
+   "reason": "pad has 9 track entries"
+  },
+  {
+   "track": "a033733eebff312b",
+   "pad": "H_A1.24",
+   "reason": "entry not along an axis"
+  },
+  {
+   "track": "fa09b05954eb57d1",
+   "pad": "R_CS3_B.2",
+   "reason": "pad has 3 track entries"
+  },
+  {
+   "track": "ab679a48143525b0",
+   "pad": "R_CS3_B.2",
+   "reason": "pad has 3 track entries"
+  }
+ ],
+ "units": "mil"
+}

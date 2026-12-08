@@ -1,0 +1,45 @@
+{
+  "connections": [
+    {
+      "pin": "C210:2",
+      "kind": "net_label",
+      "net": "SOA_B"
+    },
+    {
+      "pin": "C210:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C211:2",
+      "kind": "net_label",
+      "net": "SOB_B"
+    },
+    {
+      "pin": "C211:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C212:2",
+      "kind": "net_label",
+      "net": "SOC_B"
+    },
+    {
+      "pin": "C212:1",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      80
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

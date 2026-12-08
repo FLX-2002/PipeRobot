@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "documentId": "689fe382153e54f6",
+  "frames": [
+    {
+      "id": "pwr_input",
+      "title": "1. 18V 输入与防反接保护",
+      "rect": {
+        "minX": 14,
+        "minY": 572,
+        "maxX": 574,
+        "maxY": 806
+      },
+      "titleX": 220,
+      "titleY": 798,
+      "fontSize": 18,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "vbus_sense",
+      "title": "2. 母线电压采样",
+      "rect": {
+        "minX": 584,
+        "minY": 670,
+        "maxX": 968,
+        "maxY": 806
+      },
+      "titleX": 592,
+      "titleY": 796,
+      "fontSize": 16,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "uart6_if",
+      "title": "3. USART6 接口",
+      "rect": {
+        "minX": 978,
+        "minY": 670,
+        "maxX": 1148,
+        "maxY": 806
+      },
+      "titleX": 986,
+      "titleY": 800,
+      "fontSize": 15,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "buck_comp",
+      "title": "4. 降压时钟与环路补偿",
+      "rect": {
+        "minX": 584,
+        "minY": 572,
+        "maxX": 1148,
+        "maxY": 662
+      },
+      "titleX": 930,
+      "titleY": 628,
+      "fontSize": 16,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "buck_main",
+      "title": "5. 18V->5V 降压电源 (TPS54360B)",
+      "rect": {
+        "minX": 14,
+        "minY": 348,
+        "maxX": 1148,
+        "maxY": 564
+      },
+      "titleX": 24,
+      "titleY": 388,
+      "fontSize": 18,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "ldo_3v3",
+      "title": "6. 5V->3.3V LDO (AMS1117-3.3)",
+      "rect": {
+        "minX": 14,
+        "minY": 198,
+        "maxX": 608,
+        "maxY": 340
+      },
+      "titleX": 108,
+      "titleY": 228,
+      "fontSize": 15,
+      "color": "#AA00AA",
+      "lineType": 1
+    },
+    {
+      "id": "can1_if",
+      "title": "7. CAN1 收发器与接口",
+      "rect": {
+        "minX": 616,
+        "minY": 198,
+        "maxX": 1148,
+        "maxY": 340
+      },
+      "titleX": 624,
+      "titleY": 235,
+      "fontSize": 16,
+      "color": "#AA00AA",
+      "lineType": 1
+    }
+  ]
+}

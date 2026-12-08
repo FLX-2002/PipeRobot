@@ -1,0 +1,74 @@
+{
+  "connections": [
+    {
+      "pin": "R_EN:2",
+      "kind": "net_label",
+      "net": "BUCK_EN"
+    },
+    {
+      "pin": "R_EN:1",
+      "kind": "net_label",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "R_VS1:2",
+      "kind": "net_label",
+      "net": "VM_SENSE"
+    },
+    {
+      "pin": "R_VS1:1",
+      "kind": "net_label",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "R_RT:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_RT:1",
+      "kind": "net_label",
+      "net": "BUCK_RT"
+    },
+    {
+      "pin": "R_VS2:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_VS2:1",
+      "kind": "net_label",
+      "net": "VM_SENSE"
+    },
+    {
+      "pin": "R_FB2:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_FB2:1",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "C_HF:1",
+      "kind": "net_label",
+      "net": "BUCK_COMP"
+    },
+    {
+      "pin": "C_HF:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_FB1:2",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "R_FB1:1",
+      "kind": "net_label",
+      "net": "+5V"
+    }
+  ]
+}

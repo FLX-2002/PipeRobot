@@ -1,0 +1,274 @@
+{
+  "connections": [
+    {
+      "pin": "R_ENC_A:2",
+      "kind": "net_label",
+      "net": "ENC_A_N"
+    },
+    {
+      "pin": "R_ENC_A:1",
+      "kind": "net_label",
+      "net": "ENC_A_P"
+    },
+    {
+      "pin": "R_ENC_B:2",
+      "kind": "net_label",
+      "net": "ENC_B_N"
+    },
+    {
+      "pin": "R_ENC_B:1",
+      "kind": "net_label",
+      "net": "ENC_B_P"
+    },
+    {
+      "pin": "R_ENC_I:2",
+      "kind": "net_label",
+      "net": "ENC_I_N"
+    },
+    {
+      "pin": "R_ENC_I:1",
+      "kind": "net_label",
+      "net": "ENC_I_P"
+    },
+    {
+      "pin": "J_PWR_A:1",
+      "kind": "net_label",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "J_PWR_A:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J_PWR_B:1",
+      "kind": "net_label",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "J_PWR_B:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J_PWR_C:1",
+      "kind": "net_label",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "J_PWR_C:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J_PWR_D:1",
+      "kind": "net_label",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "J_PWR_D:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J_DRV_A:1",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J_DRV_A:3",
+      "kind": "net_label",
+      "net": "EN_A"
+    },
+    {
+      "pin": "J_DRV_A:8",
+      "kind": "net_label",
+      "net": "CS1_A_RAW"
+    },
+    {
+      "pin": "J_DRV_A:5",
+      "kind": "net_label",
+      "net": "PWM_W_A"
+    },
+    {
+      "pin": "J_DRV_A:6",
+      "kind": "net_label",
+      "net": "CS2_A_RAW"
+    },
+    {
+      "pin": "J_DRV_A:7",
+      "kind": "net_label",
+      "net": "PWM_V_A"
+    },
+    {
+      "pin": "J_DRV_A:4",
+      "kind": "net_label",
+      "net": "CS3_A_RAW"
+    },
+    {
+      "pin": "J_DRV_A:9",
+      "kind": "net_label",
+      "net": "PWM_U_A"
+    },
+    {
+      "pin": "J_DRV_B:1",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J_DRV_B:3",
+      "kind": "net_label",
+      "net": "EN_B"
+    },
+    {
+      "pin": "J_DRV_B:8",
+      "kind": "net_label",
+      "net": "CS1_B_RAW"
+    },
+    {
+      "pin": "J_DRV_B:5",
+      "kind": "net_label",
+      "net": "PWM_W_B"
+    },
+    {
+      "pin": "J_DRV_B:6",
+      "kind": "net_label",
+      "net": "CS2_B_RAW"
+    },
+    {
+      "pin": "J_DRV_B:7",
+      "kind": "net_label",
+      "net": "PWM_V_B"
+    },
+    {
+      "pin": "J_DRV_B:4",
+      "kind": "net_label",
+      "net": "CS3_B_RAW"
+    },
+    {
+      "pin": "J_DRV_B:9",
+      "kind": "net_label",
+      "net": "PWM_U_B"
+    },
+    {
+      "pin": "J_DRV_C:1",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J_DRV_C:3",
+      "kind": "net_label",
+      "net": "EN_C"
+    },
+    {
+      "pin": "J_DRV_C:8",
+      "kind": "net_label",
+      "net": "CS1_C_RAW"
+    },
+    {
+      "pin": "J_DRV_C:5",
+      "kind": "net_label",
+      "net": "PWM_W_C"
+    },
+    {
+      "pin": "J_DRV_C:6",
+      "kind": "net_label",
+      "net": "CS2_C_RAW"
+    },
+    {
+      "pin": "J_DRV_C:7",
+      "kind": "net_label",
+      "net": "PWM_V_C"
+    },
+    {
+      "pin": "J_DRV_C:4",
+      "kind": "net_label",
+      "net": "CS3_C_RAW"
+    },
+    {
+      "pin": "J_DRV_C:9",
+      "kind": "net_label",
+      "net": "PWM_U_C"
+    },
+    {
+      "pin": "J_DRV_D:1",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J_DRV_D:3",
+      "kind": "net_label",
+      "net": "EN_D"
+    },
+    {
+      "pin": "J_DRV_D:8",
+      "kind": "net_label",
+      "net": "CS1_D_RAW"
+    },
+    {
+      "pin": "J_DRV_D:5",
+      "kind": "net_label",
+      "net": "PWM_W_D"
+    },
+    {
+      "pin": "J_DRV_D:6",
+      "kind": "net_label",
+      "net": "CS2_D_RAW"
+    },
+    {
+      "pin": "J_DRV_D:7",
+      "kind": "net_label",
+      "net": "PWM_V_D"
+    },
+    {
+      "pin": "J_DRV_D:4",
+      "kind": "net_label",
+      "net": "CS3_D_RAW"
+    },
+    {
+      "pin": "J_DRV_D:9",
+      "kind": "net_label",
+      "net": "PWM_U_D"
+    },
+    {
+      "pin": "R_EN_A:1",
+      "kind": "net_label",
+      "net": "EN_A"
+    },
+    {
+      "pin": "R_EN_A:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_EN_B:1",
+      "kind": "net_label",
+      "net": "EN_B"
+    },
+    {
+      "pin": "R_EN_B:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_EN_C:1",
+      "kind": "net_label",
+      "net": "EN_C"
+    },
+    {
+      "pin": "R_EN_C:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "R_EN_D:1",
+      "kind": "net_label",
+      "net": "EN_D"
+    },
+    {
+      "pin": "R_EN_D:2",
+      "kind": "ground",
+      "net": "GND"
+    }
+  ]
+}

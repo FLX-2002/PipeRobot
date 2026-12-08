@@ -1,0 +1,675 @@
+{
+  "connections": [
+    {
+      "pin": "U1:1",
+      "kind": "net_label",
+      "net": "NSLEEP_C"
+    },
+    {
+      "pin": "U1:2",
+      "kind": "net_label",
+      "net": "NFAULT_A"
+    },
+    {
+      "pin": "U1:3",
+      "kind": "net_label",
+      "net": "NFAULT_B"
+    },
+    {
+      "pin": "U1:4",
+      "kind": "net_label",
+      "net": "NFAULT_C"
+    },
+    {
+      "pin": "U1:13",
+      "kind": "net_label",
+      "net": "SOA_C"
+    },
+    {
+      "pin": "U1:14",
+      "kind": "net_label",
+      "net": "SOB_C"
+    },
+    {
+      "pin": "U1:15",
+      "kind": "net_label",
+      "net": "SOC_C"
+    },
+    {
+      "pin": "U1:23",
+      "kind": "net_label",
+      "net": "HSE_IN"
+    },
+    {
+      "pin": "U1:24",
+      "kind": "net_label",
+      "net": "HSE_OUT"
+    },
+    {
+      "pin": "U1:25",
+      "kind": "net_label",
+      "net": "NRST"
+    },
+    {
+      "pin": "U1:26",
+      "kind": "net_label",
+      "net": "SOA_A"
+    },
+    {
+      "pin": "U1:27",
+      "kind": "net_label",
+      "net": "SOB_A"
+    },
+    {
+      "pin": "U1:28",
+      "kind": "net_label",
+      "net": "SOC_A"
+    },
+    {
+      "pin": "U1:29",
+      "kind": "net_label",
+      "net": "SOA_B"
+    },
+    {
+      "pin": "U1:34",
+      "kind": "net_label",
+      "net": "HALL1_C"
+    },
+    {
+      "pin": "U1:35",
+      "kind": "net_label",
+      "net": "HALL2_C"
+    },
+    {
+      "pin": "U1:36",
+      "kind": "net_label",
+      "net": "HALL3_C"
+    },
+    {
+      "pin": "U1:37",
+      "kind": "net_label",
+      "net": "VBUS_ADC"
+    },
+    {
+      "pin": "U1:41",
+      "kind": "net_label",
+      "net": "PWM_U_C"
+    },
+    {
+      "pin": "U1:42",
+      "kind": "net_label",
+      "net": "HALL1_A"
+    },
+    {
+      "pin": "U1:43",
+      "kind": "net_label",
+      "net": "HALL2_A"
+    },
+    {
+      "pin": "U1:44",
+      "kind": "net_label",
+      "net": "SOB_B"
+    },
+    {
+      "pin": "U1:45",
+      "kind": "net_label",
+      "net": "SOC_B"
+    },
+    {
+      "pin": "U1:46",
+      "kind": "net_label",
+      "net": "HALL3_A"
+    },
+    {
+      "pin": "U1:69",
+      "kind": "net_label",
+      "net": "PWM_W_C"
+    },
+    {
+      "pin": "U1:71",
+      "kind": "net_label",
+      "net": "VCAP1"
+    },
+    {
+      "pin": "U1:81",
+      "kind": "net_label",
+      "net": "LED0_NET"
+    },
+    {
+      "pin": "U1:82",
+      "kind": "net_label",
+      "net": "LED1_NET"
+    },
+    {
+      "pin": "U1:96",
+      "kind": "net_label",
+      "net": "PWM_U_B"
+    },
+    {
+      "pin": "U1:97",
+      "kind": "net_label",
+      "net": "PWM_V_B"
+    },
+    {
+      "pin": "U1:98",
+      "kind": "net_label",
+      "net": "PWM_W_B"
+    },
+    {
+      "pin": "U1:100",
+      "kind": "net_label",
+      "net": "PWM_U_A"
+    },
+    {
+      "pin": "U1:101",
+      "kind": "net_label",
+      "net": "PWM_V_A"
+    },
+    {
+      "pin": "U1:102",
+      "kind": "net_label",
+      "net": "PWM_W_A"
+    },
+    {
+      "pin": "U1:105",
+      "kind": "net_label",
+      "net": "SWDIO"
+    },
+    {
+      "pin": "U1:106",
+      "kind": "net_label",
+      "net": "VCAP2"
+    },
+    {
+      "pin": "U1:109",
+      "kind": "net_label",
+      "net": "SWCLK"
+    },
+    {
+      "pin": "U1:114",
+      "kind": "net_label",
+      "net": "CAN1_RX"
+    },
+    {
+      "pin": "U1:115",
+      "kind": "net_label",
+      "net": "CAN1_TX"
+    },
+    {
+      "pin": "U1:124",
+      "kind": "net_label",
+      "net": "UART6_TX"
+    },
+    {
+      "pin": "U1:129",
+      "kind": "net_label",
+      "net": "UART6_RX"
+    },
+    {
+      "pin": "U1:133",
+      "kind": "net_label",
+      "net": "PWM_V_C"
+    },
+    {
+      "pin": "U1:136",
+      "kind": "net_label",
+      "net": "HALL1_B"
+    },
+    {
+      "pin": "U1:137",
+      "kind": "net_label",
+      "net": "HALL2_B"
+    },
+    {
+      "pin": "U1:138",
+      "kind": "net_label",
+      "net": "BOOT0_NET"
+    },
+    {
+      "pin": "U1:139",
+      "kind": "net_label",
+      "net": "HALL3_B"
+    },
+    {
+      "pin": "U1:141",
+      "kind": "net_label",
+      "net": "NSLEEP_A"
+    },
+    {
+      "pin": "U1:142",
+      "kind": "net_label",
+      "net": "NSLEEP_B"
+    },
+    {
+      "pin": "Y1:1",
+      "kind": "net_label",
+      "net": "HSE_IN"
+    },
+    {
+      "pin": "Y1:3",
+      "kind": "net_label",
+      "net": "HSE_OUT"
+    },
+    {
+      "pin": "C1:1",
+      "kind": "net_label",
+      "net": "HSE_IN"
+    },
+    {
+      "pin": "C2:1",
+      "kind": "net_label",
+      "net": "HSE_OUT"
+    },
+    {
+      "pin": "R1:2",
+      "kind": "net_label",
+      "net": "NRST"
+    },
+    {
+      "pin": "SW1:1",
+      "kind": "net_label",
+      "net": "NRST"
+    },
+    {
+      "pin": "C3:1",
+      "kind": "net_label",
+      "net": "NRST"
+    },
+    {
+      "pin": "C4:1",
+      "kind": "net_label",
+      "net": "VCAP1"
+    },
+    {
+      "pin": "C5:1",
+      "kind": "net_label",
+      "net": "VCAP2"
+    },
+    {
+      "pin": "J2:2",
+      "kind": "net_label",
+      "net": "SWDIO"
+    },
+    {
+      "pin": "J2:3",
+      "kind": "net_label",
+      "net": "SWCLK"
+    },
+    {
+      "pin": "J1:2",
+      "kind": "net_label",
+      "net": "BOOT0_NET"
+    },
+    {
+      "pin": "R2:1",
+      "kind": "net_label",
+      "net": "BOOT0_NET"
+    },
+    {
+      "pin": "R3:1",
+      "kind": "net_label",
+      "net": "LED0_NET"
+    },
+    {
+      "pin": "R3:2",
+      "kind": "net_label",
+      "net": "LED0_A"
+    },
+    {
+      "pin": "D1:1",
+      "kind": "net_label",
+      "net": "LED0_A"
+    },
+    {
+      "pin": "R4:1",
+      "kind": "net_label",
+      "net": "LED1_NET"
+    },
+    {
+      "pin": "R4:2",
+      "kind": "net_label",
+      "net": "LED1_A"
+    },
+    {
+      "pin": "D2:1",
+      "kind": "net_label",
+      "net": "LED1_A"
+    },
+    {
+      "pin": "U1:6",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:17",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:30",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:32",
+      "kind": "power",
+      "net": "+3V3_A"
+    },
+    {
+      "pin": "U1:33",
+      "kind": "power",
+      "net": "+3V3_A"
+    },
+    {
+      "pin": "U1:39",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:52",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:62",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:72",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:84",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:95",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:108",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:121",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:131",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:143",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:144",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "R1:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "FB1:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "FB1:2",
+      "kind": "power",
+      "net": "+3V3_A"
+    },
+    {
+      "pin": "C15:1",
+      "kind": "power",
+      "net": "+3V3_A"
+    },
+    {
+      "pin": "C16:1",
+      "kind": "power",
+      "net": "+3V3_A"
+    },
+    {
+      "pin": "J2:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "J1:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C6:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C7:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C8:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C9:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C10:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C11:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C12:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C13:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C14:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U1:16",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:31",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:38",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:51",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:61",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:83",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:94",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:107",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:120",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U1:130",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "Y1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "Y1:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C2:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "SW1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C3:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C15:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C16:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C4:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C5:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J2:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R2:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "D1:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "D2:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C6:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C7:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C8:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C9:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C10:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C11:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C12:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C13:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C14:2",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      80
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "availability": {
+    "components": "available",
+    "copper": "available",
+    "footprintNonPadPrimitives": "unsupported",
+    "layers": "available",
+    "outline": "available",
+    "routedLines": "available",
+    "rules": "available",
+    "silk": "available"
+  },
+  "bytes": 1775906,
+  "capture": {
+    "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+    "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+    "projectName": "PipeRobot_F103_Carrier_2L",
+    "documentUuid": "86cbf146df172191",
+    "documentType": "pcb",
+    "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7",
+    "startedAt": "2026-12-06T20:29:13.3775167Z",
+    "completedAt": "2026-12-06T20:29:13.7649068Z",
+    "consistency": "sequential-response-boundaries",
+    "identityVerified": true,
+    "requests": [
+      {
+        "action": "pcb.components.list",
+        "requestId": "req_7428",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.3775167Z",
+        "completedAt": "2026-12-06T20:29:13.4578887Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.4323519Z",
+        "resultSha256": "7675aec2b750c34f393b248f92282ac514ac921ecbbd7daca0b0a3f35ad6c00e",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2704,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.outline.get",
+        "requestId": "req_7429",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.4614638Z",
+        "completedAt": "2026-12-06T20:29:13.4692015Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.4686941Z",
+        "resultSha256": "d361450e19cd1dd6d376d8c4d0b53a8bbd0f5f1316c93bb08464ec2aa32877da",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2705,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_7430",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.4692015Z",
+        "completedAt": "2026-12-06T20:29:13.5052399Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.4845266Z",
+        "resultSha256": "eb26f678c9ed21018a9cb844b718ad474f961bac2227ee1a3be1531b9f5f3066",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2706,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.silk.list",
+        "requestId": "req_7431",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.5073768Z",
+        "completedAt": "2026-12-06T20:29:13.5929863Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.5737445Z",
+        "resultSha256": "dbb8bcf9ff5160007af8087458024b564f200c9425848020eb388ffa8b5c9cda",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2707,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.drc.rules",
+        "requestId": "req_7432",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.5950182Z",
+        "completedAt": "2026-12-06T20:29:13.6021735Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.6000758Z",
+        "resultSha256": "dbc085c8494d4e445af9d260128a36f285aa8cd789150774ccb5d6eb7946c02f",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2708,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.layers.list",
+        "requestId": "req_7433",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.6026824Z",
+        "completedAt": "2026-12-06T20:29:13.6611259Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.6569619Z",
+        "resultSha256": "82788987d9e99a55276ecff8271586968a7ce280231693d701c7a748c4ccc9a1",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2709,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_7434",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.66165Z",
+        "completedAt": "2026-12-06T20:29:13.6960163Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.6741778Z",
+        "resultSha256": "eb26f678c9ed21018a9cb844b718ad474f961bac2227ee1a3be1531b9f5f3066",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2710,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.via.list",
+        "requestId": "req_7435",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.6985985Z",
+        "completedAt": "2026-12-06T20:29:13.7083059Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.7032209Z",
+        "resultSha256": "1dffd86bb89a21d04c41696aef6e5fd115d0e5a27596f2fb88bfa84cc67fa9a3",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2711,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.pour.list",
+        "requestId": "req_7436",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.7088286Z",
+        "completedAt": "2026-12-06T20:29:13.715106Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.7145906Z",
+        "resultSha256": "e8d478eb6e781b23eda7d4abd470ce13d28cc62e784244b031b2351bac04ac20",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2712,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.poured.list",
+        "requestId": "req_7437",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.715106Z",
+        "completedAt": "2026-12-06T20:29:13.7529107Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.7319115Z",
+        "resultSha256": "e92a444042d15791b0ac6a9ba0fe9fc7cd7318dbd065a4f92081aa925f5467e3",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2713,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.region.list",
+        "requestId": "req_7438",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.7539265Z",
+        "completedAt": "2026-12-06T20:29:13.7607869Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.7602694Z",
+        "resultSha256": "f858a9032a00adb1e2dfffb8d72dc83cfa3c090279c9dbf7324ce67aa2452a78",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2714,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.fill.list",
+        "requestId": "req_7439",
+        "windowId": "d3af2c5e-07c4-4012-93d7-65889e190a16",
+        "startedAt": "2026-12-06T20:29:13.7607869Z",
+        "completedAt": "2026-12-06T20:29:13.7649068Z",
+        "responseCreatedAt": "2026-12-06T20:29:13.7643863Z",
+        "resultSha256": "2fbf6c65415cb62d6fd0f7b3f47d7edabf4f43a15a4f949407803c82b831a8bd",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 2715,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      }
+    ]
+  },
+  "capturedAt": "2026-12-06T20:29:13.3775167Z",
+  "kind": "pcb-dump-file",
+  "partial": null,
+  "sha256": "5b6a374a450039498298dc9857d3a8a3e3c2a5d007fe92b34b4689d1e0adc40c",
+  "snapshot": "pcb_v3_routed.json",
+  "version": 1
+}

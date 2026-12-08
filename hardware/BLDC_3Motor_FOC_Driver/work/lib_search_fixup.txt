@@ -1,0 +1,398 @@
+=== QUERY: SWPA6045S100MT ===
+{
+  "id": "req_52",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:42:00.1954303Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "电感值:10uH;精度:±20%;额定电流:2.45A;饱和电流(Isat):3.5A;类型:-;",
+        "footprintName": "IND-SMD_L6.0-W6.0_SWPA6045S",
+        "lcsc": "C79272",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Sunlord(顺络)",
+        "manufacturerId": "SWPA6045S100MT",
+        "name": "SWPA6045S100MT",
+        "score": 3,
+        "symbolName": "SWPA6045S100MT",
+        "uuid": "98fd763cb6ad45ec9d098f7980d989e5",
+        "value": "10uH"
+      }
+    ],
+    "count": 1,
+    "query": "SWPA6045S100MT"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 45,
+  "seqAbandoned": 0
+}
+=== QUERY: FXL0630-100-M ===
+{
+  "id": "req_53",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:42:00.403011Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "SMD，7x6.6x2.8mm   合金电感，一体成型电感，大电流",
+        "footprintName": "IND-SMD_L7.3-W6.8",
+        "lcsc": "C167223",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "cjiang(长江微电)",
+        "manufacturerId": "FXL0630-100-M",
+        "name": "FXL0630-100-M",
+        "score": 3,
+        "symbolName": "FXL0630-100-M",
+        "uuid": "926dbb10646a433c8a5a1f80f68d6277",
+        "value": "10uH"
+      }
+    ],
+    "count": 1,
+    "query": "FXL0630-100-M"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 46,
+  "seqAbandoned": 0
+}
+=== QUERY: 0451010 ===
+{
+  "id": "req_54",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:42:00.6674493Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "类型:贴片式保险丝;额定电流:10A;额定电压 (AC):125V;额定电压:125V;分断能力:35A；50A;",
+        "footprintName": "FUSE-SMD_L6.1-W2.7",
+        "lcsc": "C44479",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Littelfuse(美国力特)",
+        "manufacturerId": "0451010.MRL",
+        "name": "0451010.MRL",
+        "score": 3,
+        "symbolName": "0451010.MRL",
+        "uuid": "a4d4b2fbdaab48c39453003e4037a599"
+      },
+      {
+        "description": "类型:-;额定电流:10A;额定电压 (AC):125V;额定电压 (DC):125V;分断能力:35A；50A;",
+        "footprintName": "FUSE-SMD_L6.1-W2.7",
+        "lcsc": "C3163651",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Littelfuse(美国力特)",
+        "manufacturerId": "0451010.NRL",
+        "name": "0451010.NRL",
+        "score": 3,
+        "symbolName": "0451010.NRL",
+        "uuid": "3651abcd358c4b349612c5cf494bebdb"
+      },
+      {
+        "description": "插针结构:2x5P;间距:3mm;安装方式:卧贴;参考系列:Micro-Fit(MX 3.0);总PIN数:10P;排数:2;每排PIN数:5;行距:3mm;额定电流:8.5A;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;",
+        "footprintName": "CONN-SMD_10P-P3.00_HC-MX3.0-2X5AWT-05",
+        "lcsc": "C563827",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "MOLEX",
+        "manufacturerId": "430451010",
+        "name": "430451010",
+        "score": 3,
+        "symbolName": "430451010",
+        "uuid": "02a150832dd9445787c79a80a0718ce0"
+      },
+      {
+        "description": "晶振类型:贴片晶振;频率:10.75045MHz;常温频差:±10ppm;外接负载电容:10pF;频率稳定度(全温):±10ppm;",
+        "footprintName": "OSC-SMD_L11.5-W4.8-LS13.0",
+        "lcsc": "C518111",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "LIMING(利明)",
+        "manufacturerId": "49MD-10.75045-10-10-10/B",
+        "name": "49MD-10.75045-10-10-10/B",
+        "score": 0,
+        "symbolName": "49MD-10.75045-10-10-10/B",
+        "uuid": "b3f81f4c9d314d9390d1bc4a8ae9e1db",
+        "value": "10.75045MHz"
+      }
+    ],
+    "count": 4,
+    "query": "0451010"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 47,
+  "seqAbandoned": 0
+}
+=== QUERY: 0452010 ===
+{
+  "id": "req_55",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:42:00.8529692Z",
+  "ok": true,
+  "result": {
+    "components": [],
+    "count": 0,
+    "query": "0452010"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 48,
+  "seqAbandoned": 0
+}
+=== QUERY: 0603WAF7502T5E ===
+{
+  "id": "req_56",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:42:01.0438686Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "电阻类型:厚膜电阻;阻值:75kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "footprintName": "R0603",
+        "lcsc": "C23242",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF7502T5E",
+        "name": "0603WAF7502T5E",
+        "score": 3,
+        "symbolName": "0603WAF7502T5E",
+        "uuid": "e86db94ff6f44d6ba8f8680283c9c5e0",
+        "value": "75kΩ"
+      }
+    ],
+    "count": 1,
+    "query": "0603WAF7502T5E"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 49,
+  "seqAbandoned": 0
+}
+=== QUERY: 0603WAF1332T5E ===
+{
+  "id": "req_57",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:42:01.2387407Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "电阻类型:厚膜电阻;阻值:13.3kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "footprintName": "R0603",
+        "lcsc": "C25952",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1332T5E",
+        "name": "0603WAF1332T5E",
+        "score": 3,
+        "symbolName": "0603WAF1332T5E",
+        "uuid": "553e14c5b19b4eeba650a5a603833375",
+        "value": "13.3kΩ"
+      }
+    ],
+    "count": 1,
+    "query": "0603WAF1332T5E"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 50,
+  "seqAbandoned": 0
+}
+=== QUERY: 2410 10A 贴片保险丝 ===
+{
+  "id": "req_58",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:42:01.8226591Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "FUSE-SMD_L9.7-W5.0",
+        "lcsc": "C9900023831",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "1808/2410 贴片保险丝座",
+        "name": "1808/2410 贴片保险丝座",
+        "score": 6,
+        "symbolName": "1808/2410 贴片保险丝座",
+        "uuid": "23fb0a9dcecc4a1995aab30c5fefaf5c"
+      },
+      {
+        "description": "CPU位数:16/32-Bit;ROM类型:NOR/NAND Flash, EEPROM, and others;CPU内核:ARM920T;主频（MAX):266MHz;工作电压:-;",
+        "footprintName": "FBGA-272_S3C2410AL-20",
+        "lcsc": "C42148",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "S3C2410AL-20",
+        "name": "S3C2410AL-20",
+        "score": 6,
+        "symbolName": "S3C2410AL-20",
+        "uuid": "85e1a9aae1424205840dd99fd5855ed8"
+      },
+      {
+        "description": "",
+        "footprintName": "DFN-2_L8.0-W6.0_LX2410AILD",
+        "lcsc": "C21814502",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "MICROCHIP(美国微芯)",
+        "manufacturerId": "LX2410AILD-TR",
+        "name": "LX2410AILD-TR",
+        "score": 6,
+        "symbolName": "LX2410AILD-TR",
+        "uuid": "88fa0e4e2a3d445db8da4e97f4779b38"
+      },
+      {
+        "description": "",
+        "footprintName": "BGA-272_S3C2410A",
+        "lcsc": "C2936891",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "S3C2410A",
+        "name": "S3C2410A",
+        "score": 6,
+        "symbolName": "S3C2410A",
+        "uuid": "56292e47899343a8880ca7fb463233ae"
+      },
+      {
+        "description": "",
+        "footprintName": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+        "lcsc": "C20127358",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SUNTSU",
+        "manufacturerId": "SAX32410AA4A-10.000M",
+        "name": "SAX32410AA4A-10.000M",
+        "score": 6,
+        "symbolName": "SAX32410AA4A-10.000M",
+        "uuid": "36f865fde55643358c03361531152bbc"
+      }
+    ],
+    "count": 5,
+    "query": "2410 10A 贴片保险丝"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 51,
+  "seqAbandoned": 0
+}

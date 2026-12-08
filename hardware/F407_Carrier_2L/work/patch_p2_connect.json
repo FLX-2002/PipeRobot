@@ -1,0 +1,179 @@
+{
+  "connections": [
+    {
+      "pin": "C_DRV_A:1",
+      "kind": "power",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "C_DRV_A:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_DRV_B:1",
+      "kind": "power",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "C_DRV_B:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_DRV_C:1",
+      "kind": "power",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "C_DRV_C:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_DRV_D:1",
+      "kind": "power",
+      "net": "VM_24V"
+    },
+    {
+      "pin": "C_DRV_D:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS1_A:1",
+      "kind": "net_port_bi",
+      "net": "CS1_A"
+    },
+    {
+      "pin": "C_CS1_A:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS2_A:1",
+      "kind": "net_port_bi",
+      "net": "CS2_A"
+    },
+    {
+      "pin": "C_CS2_A:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS3_A:1",
+      "kind": "net_port_bi",
+      "net": "CS3_A"
+    },
+    {
+      "pin": "C_CS3_A:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS1_B:1",
+      "kind": "net_port_bi",
+      "net": "CS1_B"
+    },
+    {
+      "pin": "C_CS1_B:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS2_B:1",
+      "kind": "net_port_bi",
+      "net": "CS2_B"
+    },
+    {
+      "pin": "C_CS2_B:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS3_B:1",
+      "kind": "net_port_bi",
+      "net": "CS3_B"
+    },
+    {
+      "pin": "C_CS3_B:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS1_C:1",
+      "kind": "net_port_bi",
+      "net": "CS1_C"
+    },
+    {
+      "pin": "C_CS1_C:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS2_C:1",
+      "kind": "net_port_bi",
+      "net": "CS2_C"
+    },
+    {
+      "pin": "C_CS2_C:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS3_C:1",
+      "kind": "net_port_bi",
+      "net": "CS3_C"
+    },
+    {
+      "pin": "C_CS3_C:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS1_D:1",
+      "kind": "net_port_bi",
+      "net": "CS1_D"
+    },
+    {
+      "pin": "C_CS1_D:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS2_D:1",
+      "kind": "net_port_bi",
+      "net": "CS2_D"
+    },
+    {
+      "pin": "C_CS2_D:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "C_CS3_D:1",
+      "kind": "net_port_bi",
+      "net": "CS3_D"
+    },
+    {
+      "pin": "C_CS3_D:2",
+      "kind": "ground",
+      "net": "GND"
+    },
+    {
+      "pin": "J_HALL_A:1",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "J_HALL_B:1",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "J_HALL_C:1",
+      "kind": "power",
+      "net": "+5V"
+    }
+  ]
+}

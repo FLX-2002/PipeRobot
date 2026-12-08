@@ -1,0 +1,430 @@
+{
+  "connections": [
+    {
+      "pin": "J3:1",
+      "kind": "net_label",
+      "net": "VIN_RAW"
+    },
+    {
+      "pin": "F1:1",
+      "kind": "net_label",
+      "net": "VIN_RAW"
+    },
+    {
+      "pin": "F1:2",
+      "kind": "net_label",
+      "net": "VIN_FUSED"
+    },
+    {
+      "pin": "Q1:2",
+      "kind": "net_label",
+      "net": "VIN_FUSED"
+    },
+    {
+      "pin": "Q1:1",
+      "kind": "net_label",
+      "net": "Q1_GATE"
+    },
+    {
+      "pin": "D3:2",
+      "kind": "net_label",
+      "net": "Q1_GATE"
+    },
+    {
+      "pin": "R5:2",
+      "kind": "net_label",
+      "net": "Q1_GATE"
+    },
+    {
+      "pin": "R10:1",
+      "kind": "net_label",
+      "net": "VBUS_ADC"
+    },
+    {
+      "pin": "R11:2",
+      "kind": "net_label",
+      "net": "VBUS_ADC"
+    },
+    {
+      "pin": "C26:2",
+      "kind": "net_label",
+      "net": "VBUS_ADC"
+    },
+    {
+      "pin": "U2:2",
+      "kind": "net_label",
+      "net": "BUCK_SW"
+    },
+    {
+      "pin": "U2:6",
+      "kind": "net_label",
+      "net": "BUCK_BOOT"
+    },
+    {
+      "pin": "U2:4",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "C20:1",
+      "kind": "net_label",
+      "net": "BUCK_BOOT"
+    },
+    {
+      "pin": "C20:2",
+      "kind": "net_label",
+      "net": "BUCK_SW"
+    },
+    {
+      "pin": "L1:1",
+      "kind": "net_label",
+      "net": "BUCK_SW"
+    },
+    {
+      "pin": "R6:1",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "R7:2",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "R8:1",
+      "kind": "net_label",
+      "net": "LED_5V_A"
+    },
+    {
+      "pin": "D5:2",
+      "kind": "net_label",
+      "net": "LED_5V_A"
+    },
+    {
+      "pin": "R9:1",
+      "kind": "net_label",
+      "net": "LED_3V3_A"
+    },
+    {
+      "pin": "D6:1",
+      "kind": "net_label",
+      "net": "LED_3V3_A"
+    },
+    {
+      "pin": "U4:1",
+      "kind": "net_label",
+      "net": "CAN1_TX"
+    },
+    {
+      "pin": "U4:4",
+      "kind": "net_label",
+      "net": "CAN1_RX"
+    },
+    {
+      "pin": "U4:7",
+      "kind": "net_label",
+      "net": "CANH"
+    },
+    {
+      "pin": "U4:6",
+      "kind": "net_label",
+      "net": "CANL"
+    },
+    {
+      "pin": "R12:2",
+      "kind": "net_label",
+      "net": "CANH"
+    },
+    {
+      "pin": "R12:1",
+      "kind": "net_label",
+      "net": "CAN_TERM"
+    },
+    {
+      "pin": "J4:1",
+      "kind": "net_label",
+      "net": "CAN_TERM"
+    },
+    {
+      "pin": "J4:2",
+      "kind": "net_label",
+      "net": "CANL"
+    },
+    {
+      "pin": "J5:1",
+      "kind": "net_label",
+      "net": "CANH"
+    },
+    {
+      "pin": "J5:2",
+      "kind": "net_label",
+      "net": "CANL"
+    },
+    {
+      "pin": "J6:2",
+      "kind": "net_label",
+      "net": "UART6_TX"
+    },
+    {
+      "pin": "J6:3",
+      "kind": "net_label",
+      "net": "UART6_RX"
+    },
+    {
+      "pin": "Q1:3",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "D3:1",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "D4:1",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "R10:2",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "C17:2",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "C18:2",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "C19:2",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "U2:3",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "L1:2",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "R6:2",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "C21:2",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "C22:2",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "R8:2",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "C23:2",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "U3:3",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "U3:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U3:4",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C24:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C25:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "R9:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "U4:3",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "C27:2",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "J5:3",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "J6:1",
+      "kind": "power",
+      "net": "+3V3"
+    },
+    {
+      "pin": "J3:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J3:3",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J3:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R5:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "D4:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R11:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C26:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C17:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C18:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C19:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U2:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R7:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C21:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C22:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "D5:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C23:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U3:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C24:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C25:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "D6:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U4:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U4:8",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C27:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J5:4",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "J6:4",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      80
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

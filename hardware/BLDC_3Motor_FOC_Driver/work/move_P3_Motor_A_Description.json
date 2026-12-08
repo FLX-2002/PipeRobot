@@ -1,0 +1,27 @@
+{
+  "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+  "documentUuid": "78243a66f0e9acd1",
+  "ownerType": "sheet",
+  "primitiveId": "8b675e6dfe46f380",
+  "x": 468,
+  "y": 16,
+  "expected": {
+    "AlignMode": null,
+    "Bold": null,
+    "Color": null,
+    "FillColor": null,
+    "FontName": null,
+    "FontSize": null,
+    "Italic": null,
+    "Key": "Description",
+    "KeyVisible": false,
+    "ParentPrimitiveId": "d68b5ff4ab1c8e57",
+    "Rotation": null,
+    "UnderLine": null,
+    "Value": "DRV8316CTRGFR 3xPWM 0.3V/A, +3V3_A VREF, 1nF RC, XH-3P, PH-5P",
+    "ValueVisible": true,
+    "X": 0,
+    "Y": -10,
+    "primitiveId": "8b675e6dfe46f380"
+  }
+}

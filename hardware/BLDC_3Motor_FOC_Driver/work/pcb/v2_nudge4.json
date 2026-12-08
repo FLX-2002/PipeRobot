@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "nudge4",
+    "doc": "bd72e44179f90a0c"
+  },
+  "defaults": {
+    "timeoutSec": 30,
+    "retry": 1
+  },
+  "steps": [
+    {
+      "id": "n1_C15",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "bdee3f4e9d78f597",
+        "patch": {
+          "x": 1660.0,
+          "y": 1400.0,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "n2_C16",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "402245749f89aa03",
+        "patch": {
+          "x": 1710.0,
+          "y": 1400.0,
+          "rotation": 270
+        }
+      }
+    },
+    {
+      "id": "n3_C24",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "be94374dc2aae6a7",
+        "patch": {
+          "x": 1943.0,
+          "y": 835.0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "id": "n4_C25",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "ccc5376f293e570f",
+        "patch": {
+          "x": 1820.0,
+          "y": 920.0,
+          "rotation": 180
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "v2_orient",
+    "doc": "bd72e44179f90a0c"
+  },
+  "defaults": {
+    "timeoutSec": 30,
+    "retry": 1
+  },
+  "steps": [
+    {
+      "id": "o1_C17",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "bb67243e281d5ec6",
+        "patch": {
+          "x": 625.0,
+          "y": 240.0,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "o2_C18",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "7fda3f1fe09fd6df",
+        "patch": {
+          "x": 715.0,
+          "y": 240.0,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "o3_C19",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "a0d435bed17ebdd1",
+        "patch": {
+          "x": 800.0,
+          "y": 265.0,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "o4_C106",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "0b233639c87dd1c3",
+        "patch": {
+          "x": 3180.0,
+          "y": 1988.4,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "o5_C206",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "23a10b29f3ea931f",
+        "patch": {
+          "x": 3180.0,
+          "y": 1238.4,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "o6_C306",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "6518de4dfd8093f2",
+        "patch": {
+          "x": 3180.0,
+          "y": 488.4,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "id": "o7_R101",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "d9db647c864f6f33",
+        "patch": {
+          "x": 3110.0,
+          "y": 1994.4,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "id": "o8_R201",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "b8dd3ee1db32bb29",
+        "patch": {
+          "x": 3110.0,
+          "y": 1244.4,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "id": "o9_R301",
+      "action": "pcb.component.modify",
+      "payload": {
+        "primitiveId": "365b0c4eee239fa5",
+        "patch": {
+          "x": 3110.0,
+          "y": 494.4,
+          "rotation": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+=== BY-LCSC BATCH 1 ===
+{
+  "id": "req_46",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:41:38.8353978Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "footprintName": "C0603",
+        "lcsc": "C14663",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturerId": "CC0603KRX7R9BB104",
+        "uuid": "96b39256cc3f4d80bd3b503deb4f3328",
+        "value": "100nF"
+      },
+      {
+        "footprintName": "L0603",
+        "lcsc": "C14709",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "muRata(村田)",
+        "manufacturerId": "BLM18PG121SN1D",
+        "uuid": "23a291ab27a541929bca72e15b923ccd"
+      },
+      {
+        "footprintName": "C0603",
+        "lcsc": "C15849",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10A105KB8NNNC",
+        "uuid": "f4744ff7405a46a48e360c2c6fadeca3",
+        "value": "1uF"
+      },
+      {
+        "footprintName": "C0603",
+        "lcsc": "C1648",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10C200JB8NNNC",
+        "uuid": "e0686567856c4643a9d9e096620bc930",
+        "value": "20pF"
+      },
+      {
+        "footprintName": "C0603",
+        "lcsc": "C1653",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10C220JB8NNNC",
+        "uuid": "ad1b2fdc99ef4ce998dd40fce460c2d4",
+        "value": "22pF"
+      },
+      {
+        "footprintName": "C0603",
+        "lcsc": "C23630",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10A225KO8NNNC",
+        "uuid": "6190094a031a4d0abfa2344d5a476e28",
+        "value": "2.2uF"
+      },
+      {
+        "footprintName": "CONN-TH_4P-P2.54_PZ254V-11-04P-YL",
+        "lcsc": "C41425294",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerId": "PZ254V-11-04P-RD",
+        "uuid": "3260ae80d47a4583a8f42d300cfc400b"
+      },
+      {
+        "footprintName": "C0805",
+        "lcsc": "C440198",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "muRata(村田)",
+        "manufacturerId": "GRM21BR61H106KE43L",
+        "uuid": "6e5726223dd84f70bc3b626fc7d1f72c",
+        "value": "10uF"
+      },
+      {
+        "footprintName": "C0805",
+        "lcsc": "C45783",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL21A226MAQNNNE",
+        "uuid": "159c3da60be9490abf4e97599788a0d5",
+        "value": "22uF"
+      },
+      {
+        "footprintName": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+        "lcsc": "C467524",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "VISHAY(威世)",
+        "manufacturerId": "BZT52C12-E3-08",
+        "uuid": "f92f86f5b0f847aa8d274cf3ca5d0087"
+      },
+      {
+        "footprintName": "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR",
+        "lcsc": "C6186",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Advanced Monolithic Systems",
+        "manufacturerId": "AMS1117-3.3",
+        "uuid": "9f9c6cb41c7449fd8acf96aceed2661a"
+      },
+      {
+        "footprintName": "SW-SMD_L3.9-W3.0-P4.45",
+        "lcsc": "C720477",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "XUNPU(讯普)",
+        "manufacturerId": "TS-1088-AR02016",
+        "uuid": "cff07d923b95482c818b184e98b80db7"
+      }
+    ],
+    "count": 12,
+    "requested": [
+      "C6186",
+      "C467524",
+      "C14663",
+      "C440198",
+      "C45783",
+      "C14709",
+      "C720477",
+      "C41425294",
+      "C15849",
+      "C23630",
+      "C1648",
+      "C1653"
+    ]
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 39,
+  "seqAbandoned": 0
+}
+=== BY-LCSC BATCH 2 ===
+{
+  "id": "req_47",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:41:38.9680945Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "footprintName": "C0603",
+        "lcsc": "C1622",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMSUNG(三星)",
+        "manufacturerId": "CL10B473KB8NNNC",
+        "uuid": "ed3e2032cdfe4c688efeae34aa292a1d",
+        "value": "47nF"
+      },
+      {
+        "footprintName": "R0603",
+        "lcsc": "C21190",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1001T5E",
+        "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+        "value": "1kΩ"
+      },
+      {
+        "footprintName": "R0603",
+        "lcsc": "C22787",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1200T5E",
+        "uuid": "70ad7c7d259c46308522db94f14f808c",
+        "value": "120Ω"
+      },
+      {
+        "footprintName": "R0603",
+        "lcsc": "C22809",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1502T5E",
+        "uuid": "d0ba2e4f71b148c8988ad726457772ca",
+        "value": "15kΩ"
+      },
+      {
+        "footprintName": "LED-SMD_L1.6-W0.8-R-RD",
+        "lcsc": "C2286",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "KENTO",
+        "manufacturerId": "KT-0603R",
+        "uuid": "044668f4d8a64015bfbf32f95a0f5c4c"
+      },
+      {
+        "footprintName": "R0603",
+        "lcsc": "C23138",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF3300T5E",
+        "uuid": "7c80abced0d649bab9903f9c239fa540",
+        "value": "330Ω"
+      },
+      {
+        "footprintName": "R0603",
+        "lcsc": "C23162",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF4701T5E",
+        "uuid": "0f0661658cdd4f45888ea39caf7e9650",
+        "value": "4.7kΩ"
+      },
+      {
+        "footprintName": "R0603",
+        "lcsc": "C23345",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF220JT5E",
+        "uuid": "dc350a4449fc446cb76492694e54aa4c",
+        "value": "22Ω"
+      },
+      {
+        "footprintName": "R0603",
+        "lcsc": "C25803",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1003T5E",
+        "uuid": "40ff282b3d594c33b798d1707d8406cb",
+        "value": "100kΩ"
+      },
+      {
+        "footprintName": "R0603",
+        "lcsc": "C25804",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF1002T5E",
+        "uuid": "b948db94476e4027ac8953235755ec96",
+        "value": "10kΩ"
+      },
+      {
+        "footprintName": "R0603",
+        "lcsc": "C25819",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "UNI-ROYAL(厚声)",
+        "manufacturerId": "0603WAF4702T5E",
+        "uuid": "eb537ff4734a4a4099440e2c368dc594",
+        "value": "47kΩ"
+      },
+      {
+        "footprintName": "LED0603-RD",
+        "lcsc": "C72043",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "EVERLIGHT(亿光)",
+        "manufacturerId": "19-217/GHC-YR1S2/3T",
+        "uuid": "52fdefd7f63c4d58a4856ea3989e5a74"
+      }
+    ],
+    "count": 12,
+    "requested": [
+      "C1622",
+      "C25804",
+      "C23162",
+      "C21190",
+      "C23138",
+      "C25803",
+      "C22787",
+      "C23345",
+      "C25819",
+      "C22809",
+      "C2286",
+      "C72043"
+    ]
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 40,
+  "seqAbandoned": 0
+}
+=== QUERY: X32258MSB4SI ===
+{
+  "id": "req_48",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:41:39.2009887Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "晶振类型:贴片晶振;频率:8MHz;常温频差:±10ppm;负载电容:20pF;频率稳定度:±20ppm;",
+        "footprintName": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+        "lcsc": "C2682774",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "YXC(扬兴晶振)",
+        "manufacturerId": "X32258MSB4SI",
+        "name": "X32258MSB4SI",
+        "score": 3,
+        "symbolName": "X32258MSB4SI",
+        "uuid": "a670bb0850f445c8b9df12de6a5b57c1",
+        "value": "8MHz"
+      }
+    ],
+    "count": 1,
+    "query": "X32258MSB4SI"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 41,
+  "seqAbandoned": 0
+}
+=== QUERY: 0630 10uH ===
+{
+  "id": "req_49",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:41:39.4664601Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "IND-SMD_L7.0-W6.5",
+        "lcsc": "C9900009031",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "MPEV1D0630L150",
+        "name": "MPEV1D0630L150",
+        "score": 3,
+        "symbolName": "MPEV1D0630L150",
+        "uuid": "84dc6006236248f587bbcea4db014d0c"
+      },
+      {
+        "description": "",
+        "footprintName": "L0603",
+        "lcsc": "C9900020766",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "STWHPC0630-100M-H",
+        "name": "STWHPC0630-100M-H",
+        "score": 3,
+        "symbolName": "STWHPC0630-100M-H",
+        "uuid": "b66ad657981940f5a924845e41ce738b"
+      },
+      {
+        "description": "",
+        "footprintName": "IND-SMD_L7.0-W6.6",
+        "lcsc": "C9900095446",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "XR0630-1R0M",
+        "name": "XR0630-1R0M_C9900095446",
+        "score": 3,
+        "symbolName": "XR0630-1R0M_C9900095446",
+        "uuid": "aa55467f3c014efc8ff4a20d8628221b"
+      },
+      {
+        "description": "",
+        "footprintName": "IND-SMD_L6.8-W6.8_SMMS0630",
+        "lcsc": "C9900016446",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "贴片电感1ROI",
+        "name": "贴片电感1ROI",
+        "score": 2,
+        "symbolName": "贴片电感1ROI",
+        "uuid": "326c166abeeb4497a425835f6508e931"
+      },
+      {
+        "description": "",
+        "footprintName": "IND-SMD_L7.0-W6.6_FXL0630",
+        "lcsc": "C9900023951",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "33uH",
+        "name": "33uH",
+        "score": 2,
+        "symbolName": "33UH_C9900023951",
+        "uuid": "0c633682f7924c53aee578f47a7fdc90"
+      }
+    ],
+    "count": 5,
+    "query": "0630 10uH"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 42,
+  "seqAbandoned": 0
+}
+=== QUERY: 2410 10A ===
+{
+  "id": "req_50",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:41:39.8661275Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "SSOP-10_L5.0-W3.9-P1.00-LS6.0-BL-EP",
+        "lcsc": "C9900224379",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "YMB1801(B)-EY10A",
+        "name": "YMB1801(B)-EY10A",
+        "score": 3,
+        "symbolName": "YMB1801(B)-EY10A",
+        "uuid": "eb5a356d9fce47a09ea5e12d919f63b4"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-SMD_L010A-04-F2MA-R-A",
+        "lcsc": "C9900111182",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "L010A-04-F2MA-R-A",
+        "name": "L010A-04-F2MA-R-A",
+        "score": 3,
+        "symbolName": "L010A-04-F2MA-R-A",
+        "uuid": "7f968994260a44cbb6e4a478c5ccbc50"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-TH_6P_DJ7061-3.5-10AW",
+        "lcsc": "C9900275601",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "DJ7061-3.5-10AW",
+        "name": "DJ7061-3.5-10AW",
+        "score": 3,
+        "symbolName": "DJ7061-3.5-10AW",
+        "uuid": "ff4aa9deeece4772a72bbf9a01f5a4a5"
+      },
+      {
+        "description": "极性:双向;反向工作电压(Vrwm):3.3V;钳位电压:5.4V;峰值脉冲电流(Ipp):6.5A@8/20us;峰值脉冲功率(Ppp):-;击穿电压(VBR):11.5V;",
+        "footprintName": "DFN2510A-10_L2.5-W1.0-P0.50-BL",
+        "lcsc": "C29739485",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Nexperia(安世)",
+        "manufacturerId": "PESD4USB3BBTBR-QZ",
+        "name": "PESD4USB3BBTBR-QZ",
+        "score": 2,
+        "symbolName": "PESD4USB3BBTBR-QZ",
+        "uuid": "45a20ec24bfe4797bfe8e5e05b62715e"
+      },
+      {
+        "description": "极性:单向;反向工作电压(Vrwm):-;钳位电压:4.6V;峰值脉冲电流(Ipp):-;峰值脉冲功率(Ppp):-;击穿电压(VBR):6V;",
+        "footprintName": "DFN2510A-10_L2.5-W1.0-P0.50-BL",
+        "lcsc": "C478121",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Nexperia(安世)",
+        "manufacturerId": "PUSB3F96X",
+        "name": "PUSB3F96X_C478121",
+        "score": 2,
+        "symbolName": "PUSB3F96X",
+        "uuid": "2ef4210a478a4cfc9b62efc846fe121a"
+      }
+    ],
+    "count": 5,
+    "query": "2410 10A"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 43,
+  "seqAbandoned": 0
+}
+=== QUERY: PZ254V-11-02P ===
+{
+  "id": "req_51",
+  "type": "response",
+  "version": "v1",
+  "windowId": "1e3d7df9-ff9c-47ab-998a-49f3f11c2493",
+  "createdAt": "2026-12-01T04:41:40.4798644Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "description": "插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;额定电压:250V;配合针长度:6.1mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;颜色:黑色;",
+        "footprintName": "HDR-TH_2P-P2.54-V-M",
+        "lcsc": "C492401",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerId": "PZ254V-11-02P",
+        "name": "PZ254V-11-02P",
+        "score": 3,
+        "symbolName": "PZ254V-11-02P",
+        "uuid": "99b1039acd624894acb0c01cac9f07f5"
+      },
+      {
+        "description": "插针结构:1x2P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;配合针长度:6.1mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;工作温度:-40℃~+105℃;颜色:红色;",
+        "footprintName": "HDR-TH_2P-P2.54-V-M_RED",
+        "lcsc": "C41425292",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerId": "PZ254V-11-02P-RD",
+        "name": "PZ254V-11-02P-RD",
+        "score": 3,
+        "symbolName": "PZ254V-11-02P-RD",
+        "uuid": "e64bb2df3549416f94ab50930f836ddb"
+      },
+      {
+        "description": "排针2.54mm直插 1X2P 3.5(2.5)3.0 针总长9.00mm 镀金 袋装",
+        "footprintName": "HDR-TH_2P-P2.54-V-M_2",
+        "lcsc": "C56232485",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerId": "PZ254V-11-02P-A35",
+        "name": "PZ254V-11-02P-A35",
+        "score": 3,
+        "symbolName": "PZ254V-11-02P-A35",
+        "uuid": "49f1ad6e537f431f93d24dbdaa063eb4"
+      },
+      {
+        "description": "插针结构:1x2P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;配合针长度:4mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;工作温度:-40℃~+105℃;颜色:黑色;",
+        "footprintName": "HDR-TH_2P-P2.54-V-M-3",
+        "lcsc": "C42419909",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerId": "PZ254V-11-02P-A40",
+        "name": "PZ254V-11-02P-A40",
+        "score": 3,
+        "symbolName": "PZ254V-11-02P-A40",
+        "uuid": "01b94398b5314f87a68918f067c87616"
+      },
+      {
+        "description": "插针结构:1x2P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定电流:3A;配合针长度:6.1mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;工作温度:-40℃~+105℃;颜色:黄色;",
+        "footprintName": "HDR-TH_2P-P2.54-V-M",
+        "lcsc": "C41425305",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "XFCN(兴飞)",
+        "manufacturerId": "PZ254V-11-02P-YL",
+        "name": "PZ254V-11-02P-YL",
+        "score": 3,
+        "symbolName": "PZ254V-11-02P-YL",
+        "uuid": "6107f134db6441e58c0b9e837d677e6b"
+      }
+    ],
+    "count": 5,
+    "query": "PZ254V-11-02P"
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 44,
+  "seqAbandoned": 0
+}

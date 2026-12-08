@@ -1,0 +1,88 @@
+{
+ "options": {
+  "PadGap": 2,
+  "BodyGap": 0,
+  "LabelGap": 2,
+  "EdgeGap": 15,
+  "MaxDist": 180,
+  "Step": 6,
+  "RotPenalty": 25,
+  "Rotations": [
+   0
+  ]
+ },
+ "placed": [
+  {
+   "text": "C201",
+   "primitiveId": "1ef8cbfefa4702e5e22",
+   "designator": "C201",
+   "x": 2108.23,
+   "y": 1476.25,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2108.2299999999996,
+    "MinY": 1476.252,
+    "MaxX": 2208.2299999999996,
+    "MaxY": 1521.252
+   },
+   "distance": 19.05
+  },
+  {
+   "text": "C301",
+   "primitiveId": "2a40e2b96d2f2298e22",
+   "designator": "C301",
+   "x": 2108.23,
+   "y": 716.25,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 2108.2299999999996,
+    "MinY": 716.2520000000001,
+    "MaxX": 2208.2299999999996,
+    "MaxY": 761.2520000000001
+   },
+   "distance": 19.05
+  },
+  {
+   "text": "D8",
+   "primitiveId": "6ffd2bb0250093a0e19",
+   "designator": "D8",
+   "x": 549.02,
+   "y": 2448.91,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 549.0225,
+    "MinY": 2448.911,
+    "MaxX": 601.0225,
+    "MaxY": 2493.911
+   },
+   "distance": 4.96
+  },
+  {
+   "text": "R13",
+   "primitiveId": "d4bbbc29de735086e16",
+   "designator": "R13",
+   "x": 941.57,
+   "y": 294.01,
+   "rotation": 0,
+   "bbox": {
+    "MinX": 941.569,
+    "MinY": 294.008,
+    "MaxX": 1011.4689999999999,
+    "MaxY": 339.008
+   },
+   "distance": 2.79
+  }
+ ],
+ "units": "mil",
+ "unplaced": [
+  "C106",
+  "C19",
+  "C206",
+  "C213",
+  "C25",
+  "C306",
+  "R101",
+  "R201",
+  "R301"
+ ]
+}

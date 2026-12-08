@@ -1,0 +1,3858 @@
+{
+  "id": "req_4239",
+  "type": "response",
+  "version": "v1",
+  "windowId": "53e75190-e191-4717-b859-82337323da29",
+  "createdAt": "2026-12-05T23:29:53.6991491Z",
+  "ok": true,
+  "result": {
+    "check": {
+      "findings": [
+        {
+          "count": 2,
+          "designator": "J_PWR_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 70,
+              "y": 735
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 70,
+              "y": 725
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "62bd26f2a3505256",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_DRV_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 70,
+              "y": 650
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 110,
+              "y": 650
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "4b7785141dcfd98e",
+          "type": "floating-pin"
+        },
+        {
+          "count": 10,
+          "designator": "J_DRV_A",
+          "level": "warn",
+          "message": "10 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 160,
+              "y": 720
+            },
+            {
+              "name": "10",
+              "number": "10",
+              "x": 210,
+              "y": 680
+            },
+            {
+              "name": "3",
+              "number": "3",
+              "x": 160,
+              "y": 710
+            },
+            {
+              "name": "8",
+              "number": "8",
+              "x": 210,
+              "y": 690
+            },
+            {
+              "name": "5",
+              "number": "5",
+              "x": 160,
+              "y": 700
+            },
+            {
+              "name": "6",
+              "number": "6",
+              "x": 210,
+              "y": 700
+            },
+            {
+              "name": "7",
+              "number": "7",
+              "x": 160,
+              "y": 690
+            },
+            {
+              "name": "4",
+              "number": "4",
+              "x": 210,
+              "y": 710
+            },
+            {
+              "name": "9",
+              "number": "9",
+              "x": 160,
+              "y": 680
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 210,
+              "y": 720
+            }
+          ],
+          "pins": [
+            "1",
+            "10",
+            "3",
+            "8",
+            "5",
+            "6",
+            "7",
+            "4",
+            "9",
+            "2"
+          ],
+          "primitiveId": "623ea914f35377d3",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS1_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 120,
+              "y": 585
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 80,
+              "y": 585
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "855a3fe8c4f3a795",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS1_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 185,
+              "y": 555
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 215,
+              "y": 555
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "536d86d7a0f86e6c",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS2_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 120,
+              "y": 525
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 80,
+              "y": 525
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "cd15ecc70876eb89",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS2_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 185,
+              "y": 495
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 215,
+              "y": 495
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "667d967372d09d36",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS3_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 120,
+              "y": 465
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 80,
+              "y": 465
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "2d94b7071458990f",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS3_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 185,
+              "y": 435
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 215,
+              "y": 435
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "f83c06e2dd97b4bd",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "J_PWR_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 320,
+              "y": 735
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 320,
+              "y": 725
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "61537a14692b43e5",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_DRV_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 320,
+              "y": 650
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 360,
+              "y": 650
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "b5af3af40df4bedd",
+          "type": "floating-pin"
+        },
+        {
+          "count": 10,
+          "designator": "J_DRV_B",
+          "level": "warn",
+          "message": "10 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 410,
+              "y": 720
+            },
+            {
+              "name": "10",
+              "number": "10",
+              "x": 460,
+              "y": 680
+            },
+            {
+              "name": "3",
+              "number": "3",
+              "x": 410,
+              "y": 710
+            },
+            {
+              "name": "8",
+              "number": "8",
+              "x": 460,
+              "y": 690
+            },
+            {
+              "name": "5",
+              "number": "5",
+              "x": 410,
+              "y": 700
+            },
+            {
+              "name": "6",
+              "number": "6",
+              "x": 460,
+              "y": 700
+            },
+            {
+              "name": "7",
+              "number": "7",
+              "x": 410,
+              "y": 690
+            },
+            {
+              "name": "4",
+              "number": "4",
+              "x": 460,
+              "y": 710
+            },
+            {
+              "name": "9",
+              "number": "9",
+              "x": 410,
+              "y": 680
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 460,
+              "y": 720
+            }
+          ],
+          "pins": [
+            "1",
+            "10",
+            "3",
+            "8",
+            "5",
+            "6",
+            "7",
+            "4",
+            "9",
+            "2"
+          ],
+          "primitiveId": "7165999b3a3c8527",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS1_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 370,
+              "y": 585
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 330,
+              "y": 585
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "863eeab3eae687c3",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS1_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 435,
+              "y": 555
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 465,
+              "y": 555
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "adb7a20c24de6f1c",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS2_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 370,
+              "y": 525
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 330,
+              "y": 525
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "088a7fc4659487e7",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS2_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 435,
+              "y": 495
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 465,
+              "y": 495
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "47dbbdb570479c53",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS3_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 370,
+              "y": 465
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 330,
+              "y": 465
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "a57131b413787e49",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS3_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 435,
+              "y": 435
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 465,
+              "y": 435
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "3c81952745018f28",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "J_PWR_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 570,
+              "y": 735
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 570,
+              "y": 725
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "2bb1538ace1edc52",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_DRV_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 570,
+              "y": 650
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 610,
+              "y": 650
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "b473c077b30fb7a8",
+          "type": "floating-pin"
+        },
+        {
+          "count": 10,
+          "designator": "J_DRV_C",
+          "level": "warn",
+          "message": "10 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 660,
+              "y": 720
+            },
+            {
+              "name": "10",
+              "number": "10",
+              "x": 710,
+              "y": 680
+            },
+            {
+              "name": "3",
+              "number": "3",
+              "x": 660,
+              "y": 710
+            },
+            {
+              "name": "8",
+              "number": "8",
+              "x": 710,
+              "y": 690
+            },
+            {
+              "name": "5",
+              "number": "5",
+              "x": 660,
+              "y": 700
+            },
+            {
+              "name": "6",
+              "number": "6",
+              "x": 710,
+              "y": 700
+            },
+            {
+              "name": "7",
+              "number": "7",
+              "x": 660,
+              "y": 690
+            },
+            {
+              "name": "4",
+              "number": "4",
+              "x": 710,
+              "y": 710
+            },
+            {
+              "name": "9",
+              "number": "9",
+              "x": 660,
+              "y": 680
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 710,
+              "y": 720
+            }
+          ],
+          "pins": [
+            "1",
+            "10",
+            "3",
+            "8",
+            "5",
+            "6",
+            "7",
+            "4",
+            "9",
+            "2"
+          ],
+          "primitiveId": "43ddf7c3c16c3d57",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS1_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 620,
+              "y": 585
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 580,
+              "y": 585
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "fdc894317acd8df0",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS1_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 685,
+              "y": 555
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 715,
+              "y": 555
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "dc72d1696b7e67f4",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS2_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 620,
+              "y": 525
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 580,
+              "y": 525
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "ec190f05963a74d2",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS2_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 685,
+              "y": 495
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 715,
+              "y": 495
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "043d9ec1146b51fb",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS3_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 620,
+              "y": 465
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 580,
+              "y": 465
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "f4d54de9f4329960",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS3_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 685,
+              "y": 435
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 715,
+              "y": 435
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "ca6145397a60b434",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "J_PWR_D",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 820,
+              "y": 735
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 820,
+              "y": 725
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "da88d5964e767415",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_DRV_D",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 820,
+              "y": 650
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 860,
+              "y": 650
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "3eb066e0e6df323c",
+          "type": "floating-pin"
+        },
+        {
+          "count": 10,
+          "designator": "J_DRV_D",
+          "level": "warn",
+          "message": "10 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 910,
+              "y": 720
+            },
+            {
+              "name": "10",
+              "number": "10",
+              "x": 960,
+              "y": 680
+            },
+            {
+              "name": "3",
+              "number": "3",
+              "x": 910,
+              "y": 710
+            },
+            {
+              "name": "8",
+              "number": "8",
+              "x": 960,
+              "y": 690
+            },
+            {
+              "name": "5",
+              "number": "5",
+              "x": 910,
+              "y": 700
+            },
+            {
+              "name": "6",
+              "number": "6",
+              "x": 960,
+              "y": 700
+            },
+            {
+              "name": "7",
+              "number": "7",
+              "x": 910,
+              "y": 690
+            },
+            {
+              "name": "4",
+              "number": "4",
+              "x": 960,
+              "y": 710
+            },
+            {
+              "name": "9",
+              "number": "9",
+              "x": 910,
+              "y": 680
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 960,
+              "y": 720
+            }
+          ],
+          "pins": [
+            "1",
+            "10",
+            "3",
+            "8",
+            "5",
+            "6",
+            "7",
+            "4",
+            "9",
+            "2"
+          ],
+          "primitiveId": "9f0931cb08dc398d",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS1_D",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 870,
+              "y": 610
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 830,
+              "y": 610
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "f8ccb1b45c1c7fe9",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS1_D",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 935,
+              "y": 580
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 965,
+              "y": 580
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "eebd429ec90c75b5",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS2_D",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 870,
+              "y": 550
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 830,
+              "y": 550
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "ad4a0e96be897774",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS2_D",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 935,
+              "y": 520
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 965,
+              "y": 520
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "cdf31b3629912de8",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_CS3_D",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 870,
+              "y": 490
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 830,
+              "y": 490
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "27e58cd9d30e1b3c",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_CS3_D",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 935,
+              "y": 460
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 965,
+              "y": 460
+            }
+          ],
+          "pins": [
+            "1",
+            "2"
+          ],
+          "primitiveId": "1395a5f12cbdd73d",
+          "type": "floating-pin"
+        },
+        {
+          "count": 5,
+          "designator": "J_HALL_A",
+          "level": "warn",
+          "message": "5 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 135,
+              "y": 325
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 135,
+              "y": 315
+            },
+            {
+              "name": "3",
+              "number": "3",
+              "x": 135,
+              "y": 305
+            },
+            {
+              "name": "4",
+              "number": "4",
+              "x": 135,
+              "y": 295
+            },
+            {
+              "name": "5",
+              "number": "5",
+              "x": 135,
+              "y": 285
+            }
+          ],
+          "pins": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "primitiveId": "a5ebc316a02e5b03",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_PU1_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 260,
+              "y": 360
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 220,
+              "y": 360
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "ab7fb54ce481c40f",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_PU2_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 260,
+              "y": 305
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 220,
+              "y": 305
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "ec7859ce36399801",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_PU3_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 260,
+              "y": 250
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 220,
+              "y": 250
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "4b2b7957a8f24fdf",
+          "type": "floating-pin"
+        },
+        {
+          "count": 5,
+          "designator": "J_HALL_B",
+          "level": "warn",
+          "message": "5 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 375,
+              "y": 325
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 375,
+              "y": 315
+            },
+            {
+              "name": "3",
+              "number": "3",
+              "x": 375,
+              "y": 305
+            },
+            {
+              "name": "4",
+              "number": "4",
+              "x": 375,
+              "y": 295
+            },
+            {
+              "name": "5",
+              "number": "5",
+              "x": 375,
+              "y": 285
+            }
+          ],
+          "pins": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "primitiveId": "5092d16902acdaa1",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_PU1_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 500,
+              "y": 360
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 460,
+              "y": 360
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "0e6da6387edf5b60",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_PU2_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 500,
+              "y": 305
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 460,
+              "y": 305
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "e9323a566fb00be5",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_PU3_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 500,
+              "y": 250
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 460,
+              "y": 250
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "945624e9234a9dad",
+          "type": "floating-pin"
+        },
+        {
+          "count": 5,
+          "designator": "J_HALL_C",
+          "level": "warn",
+          "message": "5 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 605,
+              "y": 325
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 605,
+              "y": 315
+            },
+            {
+              "name": "3",
+              "number": "3",
+              "x": 605,
+              "y": 305
+            },
+            {
+              "name": "4",
+              "number": "4",
+              "x": 605,
+              "y": 295
+            },
+            {
+              "name": "5",
+              "number": "5",
+              "x": 605,
+              "y": 285
+            }
+          ],
+          "pins": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "primitiveId": "28f927c36b9eb697",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_PU1_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 725,
+              "y": 360
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 685,
+              "y": 360
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "11c355dd53b0c236",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_PU2_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 725,
+              "y": 305
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 685,
+              "y": 305
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "815c7e08a2b72b32",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_PU3_C",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 725,
+              "y": 250
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 685,
+              "y": 250
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "60294af325388353",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_ENC_A",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 815,
+              "y": 305
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 815,
+              "y": 345
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "694a9c07e058defb",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_ENC_B",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 855,
+              "y": 305
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 855,
+              "y": 345
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "39ad1b3d63b9ad75",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "R_ENC_I",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 895,
+              "y": 305
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 895,
+              "y": 345
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "38d3de3862b8956c",
+          "type": "floating-pin"
+        },
+        {
+          "count": 10,
+          "designator": "J_ENC_D",
+          "level": "warn",
+          "message": "10 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1",
+              "number": "1",
+              "x": 990,
+              "y": 410
+            },
+            {
+              "name": "10",
+              "number": "10",
+              "x": 1040,
+              "y": 370
+            },
+            {
+              "name": "3",
+              "number": "3",
+              "x": 990,
+              "y": 400
+            },
+            {
+              "name": "8",
+              "number": "8",
+              "x": 1040,
+              "y": 380
+            },
+            {
+              "name": "5",
+              "number": "5",
+              "x": 990,
+              "y": 390
+            },
+            {
+              "name": "6",
+              "number": "6",
+              "x": 1040,
+              "y": 390
+            },
+            {
+              "name": "7",
+              "number": "7",
+              "x": 990,
+              "y": 380
+            },
+            {
+              "name": "4",
+              "number": "4",
+              "x": 1040,
+              "y": 400
+            },
+            {
+              "name": "9",
+              "number": "9",
+              "x": 990,
+              "y": 370
+            },
+            {
+              "name": "2",
+              "number": "2",
+              "x": 1040,
+              "y": 410
+            }
+          ],
+          "pins": [
+            "1",
+            "10",
+            "3",
+            "8",
+            "5",
+            "6",
+            "7",
+            "4",
+            "9",
+            "2"
+          ],
+          "primitiveId": "f073219e27f505ef",
+          "type": "floating-pin"
+        },
+        {
+          "count": 2,
+          "designator": "C_ENC",
+          "level": "warn",
+          "message": "2 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "2",
+              "number": "2",
+              "x": 1105,
+              "y": 370
+            },
+            {
+              "name": "1",
+              "number": "1",
+              "x": 1105,
+              "y": 410
+            }
+          ],
+          "pins": [
+            "2",
+            "1"
+          ],
+          "primitiveId": "bb08b14e7c94cc2e",
+          "type": "floating-pin"
+        },
+        {
+          "count": 16,
+          "designator": "U_ENC",
+          "level": "warn",
+          "message": "16 个引脚悬空(无导线连接,未打 NC 标识)",
+          "pinDetails": [
+            {
+              "name": "1B",
+              "number": "1",
+              "x": 985,
+              "y": 300
+            },
+            {
+              "name": "1A",
+              "number": "2",
+              "x": 985,
+              "y": 290
+            },
+            {
+              "name": "1Y",
+              "number": "3",
+              "x": 985,
+              "y": 280
+            },
+            {
+              "name": "G",
+              "number": "4",
+              "x": 985,
+              "y": 270
+            },
+            {
+              "name": "2Y",
+              "number": "5",
+              "x": 985,
+              "y": 260
+            },
+            {
+              "name": "2A",
+              "number": "6",
+              "x": 985,
+              "y": 250
+            },
+            {
+              "name": "2B",
+              "number": "7",
+              "x": 985,
+              "y": 240
+            },
+            {
+              "name": "GND",
+              "number": "8",
+              "x": 985,
+              "y": 230
+            },
+            {
+              "name": "3B",
+              "number": "9",
+              "x": 1055,
+              "y": 230
+            },
+            {
+              "name": "3A",
+              "number": "10",
+              "x": 1055,
+              "y": 240
+            },
+            {
+              "name": "3Y",
+              "number": "11",
+              "x": 1055,
+              "y": 250
+            },
+            {
+              "name": "G#",
+              "number": "12",
+              "x": 1055,
+              "y": 260
+            },
+            {
+              "name": "4Y",
+              "number": "13",
+              "x": 1055,
+              "y": 270
+            },
+            {
+              "name": "4A",
+              "number": "14",
+              "x": 1055,
+              "y": 280
+            },
+            {
+              "name": "4B",
+              "number": "15",
+              "x": 1055,
+              "y": 290
+            },
+            {
+              "name": "VCC",
+              "number": "16",
+              "x": 1055,
+              "y": 300
+            }
+          ],
+          "pins": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "primitiveId": "29e469c5eef8d899",
+          "type": "floating-pin"
+        }
+      ],
+      "passed": false,
+      "summary": {
+        "componentsWithFloating": 54,
+        "danglingWires": 0,
+        "floatingPins": 171,
+        "geomNetMismatches": 0,
+        "multiNetWires": 0,
+        "netMarkerMismatches": 0,
+        "polarityConventionOutliers": 0,
+        "total": 54,
+        "wireContacts": 0,
+        "wireCrossings": 0,
+        "wireOverPins": 0,
+        "zeroLengthWires": 0
+      }
+    },
+    "componentCount": 55,
+    "components": [
+      {
+        "componentType": "sheet",
+        "designator": "",
+        "footprint": "",
+        "name": "",
+        "pins": [],
+        "primitiveId": "69adcf586f28f0e3",
+        "supplierId": "",
+        "uniqueId": "",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "componentType": "part",
+        "designator": "J_PWR_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_XY301V-A-5.0-2P",
+          "uuid": "c071ede1bf83bd49"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "62bd26f2a3505256",
+        "supplierId": "C9900016950",
+        "uniqueId": "",
+        "x": 90,
+        "y": 730
+      },
+      {
+        "componentType": "part",
+        "designator": "C_DRV_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+          "uuid": "ab30daca262683b2"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "4b7785141dcfd98e",
+        "supplierId": "C48970415",
+        "uniqueId": "",
+        "x": 90,
+        "y": 650
+      },
+      {
+        "componentType": "part",
+        "designator": "J_DRV_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_10P-P2.54-V-F-R2-C5-S2.54-1",
+          "uuid": "2bdcfe6d515c8a67"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "10",
+            "net": null,
+            "number": "10"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "8",
+            "net": null,
+            "number": "8"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          },
+          {
+            "name": "6",
+            "net": null,
+            "number": "6"
+          },
+          {
+            "name": "7",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "9",
+            "net": null,
+            "number": "9"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "623ea914f35377d3",
+        "supplierId": "C9900168935",
+        "uniqueId": "",
+        "x": 185,
+        "y": 700
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS1_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "855a3fe8c4f3a795",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 100,
+        "y": 585
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS1_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "536d86d7a0f86e6c",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 200,
+        "y": 555
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS2_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "cd15ecc70876eb89",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 100,
+        "y": 525
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS2_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "667d967372d09d36",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 200,
+        "y": 495
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS3_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "2d94b7071458990f",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 100,
+        "y": 465
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS3_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "f83c06e2dd97b4bd",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 200,
+        "y": 435
+      },
+      {
+        "componentType": "part",
+        "designator": "J_PWR_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_XY301V-A-5.0-2P",
+          "uuid": "c071ede1bf83bd49"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "61537a14692b43e5",
+        "supplierId": "C9900016950",
+        "uniqueId": "",
+        "x": 340,
+        "y": 730
+      },
+      {
+        "componentType": "part",
+        "designator": "C_DRV_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+          "uuid": "ab30daca262683b2"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "b5af3af40df4bedd",
+        "supplierId": "C48970415",
+        "uniqueId": "",
+        "x": 340,
+        "y": 650
+      },
+      {
+        "componentType": "part",
+        "designator": "J_DRV_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_10P-P2.54-V-F-R2-C5-S2.54-1",
+          "uuid": "2bdcfe6d515c8a67"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "10",
+            "net": null,
+            "number": "10"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "8",
+            "net": null,
+            "number": "8"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          },
+          {
+            "name": "6",
+            "net": null,
+            "number": "6"
+          },
+          {
+            "name": "7",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "9",
+            "net": null,
+            "number": "9"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "7165999b3a3c8527",
+        "supplierId": "C9900168935",
+        "uniqueId": "",
+        "x": 435,
+        "y": 700
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS1_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "863eeab3eae687c3",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 350,
+        "y": 585
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS1_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "adb7a20c24de6f1c",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 450,
+        "y": 555
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS2_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "088a7fc4659487e7",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 350,
+        "y": 525
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS2_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "47dbbdb570479c53",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 450,
+        "y": 495
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS3_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "a57131b413787e49",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 350,
+        "y": 465
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS3_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "3c81952745018f28",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 450,
+        "y": 435
+      },
+      {
+        "componentType": "part",
+        "designator": "J_PWR_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_XY301V-A-5.0-2P",
+          "uuid": "c071ede1bf83bd49"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "2bb1538ace1edc52",
+        "supplierId": "C9900016950",
+        "uniqueId": "",
+        "x": 590,
+        "y": 730
+      },
+      {
+        "componentType": "part",
+        "designator": "C_DRV_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+          "uuid": "ab30daca262683b2"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "b473c077b30fb7a8",
+        "supplierId": "C48970415",
+        "uniqueId": "",
+        "x": 590,
+        "y": 650
+      },
+      {
+        "componentType": "part",
+        "designator": "J_DRV_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_10P-P2.54-V-F-R2-C5-S2.54-1",
+          "uuid": "2bdcfe6d515c8a67"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "10",
+            "net": null,
+            "number": "10"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "8",
+            "net": null,
+            "number": "8"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          },
+          {
+            "name": "6",
+            "net": null,
+            "number": "6"
+          },
+          {
+            "name": "7",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "9",
+            "net": null,
+            "number": "9"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "43ddf7c3c16c3d57",
+        "supplierId": "C9900168935",
+        "uniqueId": "",
+        "x": 685,
+        "y": 700
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS1_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "fdc894317acd8df0",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 600,
+        "y": 585
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS1_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "dc72d1696b7e67f4",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 700,
+        "y": 555
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS2_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "ec190f05963a74d2",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 600,
+        "y": 525
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS2_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "043d9ec1146b51fb",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 700,
+        "y": 495
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS3_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "f4d54de9f4329960",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 600,
+        "y": 465
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS3_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "ca6145397a60b434",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 700,
+        "y": 435
+      },
+      {
+        "componentType": "part",
+        "designator": "J_PWR_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_XY301V-A-5.0-2P",
+          "uuid": "c071ede1bf83bd49"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "da88d5964e767415",
+        "supplierId": "C9900016950",
+        "uniqueId": "",
+        "x": 840,
+        "y": 730
+      },
+      {
+        "componentType": "part",
+        "designator": "C_DRV_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CAP-TH_BD8.0-P3.50-D0.6-FD",
+          "uuid": "ab30daca262683b2"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "3eb066e0e6df323c",
+        "supplierId": "C48970415",
+        "uniqueId": "",
+        "x": 840,
+        "y": 650
+      },
+      {
+        "componentType": "part",
+        "designator": "J_DRV_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "HDR-TH_10P-P2.54-V-F-R2-C5-S2.54-1",
+          "uuid": "2bdcfe6d515c8a67"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "10",
+            "net": null,
+            "number": "10"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "8",
+            "net": null,
+            "number": "8"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          },
+          {
+            "name": "6",
+            "net": null,
+            "number": "6"
+          },
+          {
+            "name": "7",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "9",
+            "net": null,
+            "number": "9"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "9f0931cb08dc398d",
+        "supplierId": "C9900168935",
+        "uniqueId": "",
+        "x": 935,
+        "y": 700
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS1_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "f8ccb1b45c1c7fe9",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 850,
+        "y": 610
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS1_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "eebd429ec90c75b5",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 950,
+        "y": 580
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS2_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "ad4a0e96be897774",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 850,
+        "y": 550
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS2_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "cdf31b3629912de8",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 950,
+        "y": 520
+      },
+      {
+        "componentType": "part",
+        "designator": "R_CS3_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "27e58cd9d30e1b3c",
+        "supplierId": "C2105120",
+        "uniqueId": "",
+        "x": 850,
+        "y": 490
+      },
+      {
+        "componentType": "part",
+        "designator": "C_CS3_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "1395a5f12cbdd73d",
+        "supplierId": "C1804",
+        "uniqueId": "",
+        "x": 950,
+        "y": 460
+      },
+      {
+        "componentType": "part",
+        "designator": "J_HALL_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_S5B-PH-K-S-LF-SN",
+          "uuid": "6ed262a999c3e2bd"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          }
+        ],
+        "primitiveId": "a5ebc316a02e5b03",
+        "supplierId": "C157923",
+        "uniqueId": "",
+        "x": 155,
+        "y": 305
+      },
+      {
+        "componentType": "part",
+        "designator": "R_PU1_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "ab7fb54ce481c40f",
+        "supplierId": "C269746",
+        "uniqueId": "",
+        "x": 240,
+        "y": 360
+      },
+      {
+        "componentType": "part",
+        "designator": "R_PU2_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "ec7859ce36399801",
+        "supplierId": "C269746",
+        "uniqueId": "",
+        "x": 240,
+        "y": 305
+      },
+      {
+        "componentType": "part",
+        "designator": "R_PU3_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "4b2b7957a8f24fdf",
+        "supplierId": "C269746",
+        "uniqueId": "",
+        "x": 240,
+        "y": 250
+      },
+      {
+        "componentType": "part",
+        "designator": "J_HALL_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_S5B-PH-K-S-LF-SN",
+          "uuid": "6ed262a999c3e2bd"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          }
+        ],
+        "primitiveId": "5092d16902acdaa1",
+        "supplierId": "C157923",
+        "uniqueId": "",
+        "x": 395,
+        "y": 305
+      },
+      {
+        "componentType": "part",
+        "designator": "R_PU1_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "0e6da6387edf5b60",
+        "supplierId": "C269746",
+        "uniqueId": "",
+        "x": 480,
+        "y": 360
+      },
+      {
+        "componentType": "part",
+        "designator": "R_PU2_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "e9323a566fb00be5",
+        "supplierId": "C269746",
+        "uniqueId": "",
+        "x": 480,
+        "y": 305
+      },
+      {
+        "componentType": "part",
+        "designator": "R_PU3_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "945624e9234a9dad",
+        "supplierId": "C269746",
+        "uniqueId": "",
+        "x": 480,
+        "y": 250
+      },
+      {
+        "componentType": "part",
+        "designator": "J_HALL_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "CONN-TH_S5B-PH-K-S-LF-SN",
+          "uuid": "6ed262a999c3e2bd"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          }
+        ],
+        "primitiveId": "28f927c36b9eb697",
+        "supplierId": "C157923",
+        "uniqueId": "",
+        "x": 625,
+        "y": 305
+      },
+      {
+        "componentType": "part",
+        "designator": "R_PU1_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "11c355dd53b0c236",
+        "supplierId": "C269746",
+        "uniqueId": "",
+        "x": 705,
+        "y": 360
+      },
+      {
+        "componentType": "part",
+        "designator": "R_PU2_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "815c7e08a2b72b32",
+        "supplierId": "C269746",
+        "uniqueId": "",
+        "x": 705,
+        "y": 305
+      },
+      {
+        "componentType": "part",
+        "designator": "R_PU3_C",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "60294af325388353",
+        "supplierId": "C269746",
+        "uniqueId": "",
+        "x": 705,
+        "y": 250
+      },
+      {
+        "componentType": "part",
+        "designator": "R_ENC_A",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "694a9c07e058defb",
+        "supplierId": "C2091982",
+        "uniqueId": "",
+        "x": 815,
+        "y": 325
+      },
+      {
+        "componentType": "part",
+        "designator": "R_ENC_B",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "39ad1b3d63b9ad75",
+        "supplierId": "C2091982",
+        "uniqueId": "",
+        "x": 855,
+        "y": 325
+      },
+      {
+        "componentType": "part",
+        "designator": "R_ENC_I",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0805",
+          "uuid": "3315a12cac43a9f4"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "38d3de3862b8956c",
+        "supplierId": "C2091982",
+        "uniqueId": "",
+        "x": 895,
+        "y": 325
+      },
+      {
+        "componentType": "part",
+        "designator": "J_ENC_D",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "IDC-TH_10P-P2.54-V-R2-C5-S2.54",
+          "uuid": "b5d792d437bdc766"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "10",
+            "net": null,
+            "number": "10"
+          },
+          {
+            "name": "3",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "8",
+            "net": null,
+            "number": "8"
+          },
+          {
+            "name": "5",
+            "net": null,
+            "number": "5"
+          },
+          {
+            "name": "6",
+            "net": null,
+            "number": "6"
+          },
+          {
+            "name": "7",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "4",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "9",
+            "net": null,
+            "number": "9"
+          },
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          }
+        ],
+        "primitiveId": "f073219e27f505ef",
+        "supplierId": "C7497904",
+        "uniqueId": "",
+        "x": 1015,
+        "y": 390
+      },
+      {
+        "componentType": "part",
+        "designator": "C_ENC",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "C0805",
+          "uuid": "608cde8fe926aebd"
+        },
+        "name": "={Value}",
+        "pins": [
+          {
+            "name": "2",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1",
+            "net": null,
+            "number": "1"
+          }
+        ],
+        "primitiveId": "bb08b14e7c94cc2e",
+        "supplierId": "C49678",
+        "uniqueId": "",
+        "x": 1105,
+        "y": 390
+      },
+      {
+        "componentType": "part",
+        "designator": "U_ENC",
+        "footprint": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "SOIC-16_L9.9-W3.8-P1.27-LS6.0-BL",
+          "uuid": "52002d13d7ddcd55"
+        },
+        "name": "={Manufacturer Part}",
+        "pins": [
+          {
+            "name": "1B",
+            "net": null,
+            "number": "1"
+          },
+          {
+            "name": "1A",
+            "net": null,
+            "number": "2"
+          },
+          {
+            "name": "1Y",
+            "net": null,
+            "number": "3"
+          },
+          {
+            "name": "G",
+            "net": null,
+            "number": "4"
+          },
+          {
+            "name": "2Y",
+            "net": null,
+            "number": "5"
+          },
+          {
+            "name": "2A",
+            "net": null,
+            "number": "6"
+          },
+          {
+            "name": "2B",
+            "net": null,
+            "number": "7"
+          },
+          {
+            "name": "GND",
+            "net": null,
+            "number": "8"
+          },
+          {
+            "name": "3B",
+            "net": null,
+            "number": "9"
+          },
+          {
+            "name": "3A",
+            "net": null,
+            "number": "10"
+          },
+          {
+            "name": "3Y",
+            "net": null,
+            "number": "11"
+          },
+          {
+            "name": "G#",
+            "net": null,
+            "number": "12"
+          },
+          {
+            "name": "4Y",
+            "net": null,
+            "number": "13"
+          },
+          {
+            "name": "4A",
+            "net": null,
+            "number": "14"
+          },
+          {
+            "name": "4B",
+            "net": null,
+            "number": "15"
+          },
+          {
+            "name": "VCC",
+            "net": null,
+            "number": "16"
+          }
+        ],
+        "primitiveId": "29e469c5eef8d899",
+        "supplierId": "C1543745",
+        "uniqueId": "",
+        "x": 1020,
+        "y": 265
+      }
+    ],
+    "floatingPinCount": 171,
+    "floatingPins": [
+      "J_PWR_A.1",
+      "J_PWR_A.2",
+      "C_DRV_A.1",
+      "C_DRV_A.2",
+      "J_DRV_A.1",
+      "J_DRV_A.10",
+      "J_DRV_A.3",
+      "J_DRV_A.8",
+      "J_DRV_A.5",
+      "J_DRV_A.6",
+      "J_DRV_A.7",
+      "J_DRV_A.4",
+      "J_DRV_A.9",
+      "J_DRV_A.2",
+      "R_CS1_A.2",
+      "R_CS1_A.1",
+      "C_CS1_A.1",
+      "C_CS1_A.2",
+      "R_CS2_A.2",
+      "R_CS2_A.1",
+      "C_CS2_A.1",
+      "C_CS2_A.2",
+      "R_CS3_A.2",
+      "R_CS3_A.1",
+      "C_CS3_A.1",
+      "C_CS3_A.2",
+      "J_PWR_B.1",
+      "J_PWR_B.2",
+      "C_DRV_B.1",
+      "C_DRV_B.2",
+      "J_DRV_B.1",
+      "J_DRV_B.10",
+      "J_DRV_B.3",
+      "J_DRV_B.8",
+      "J_DRV_B.5",
+      "J_DRV_B.6",
+      "J_DRV_B.7",
+      "J_DRV_B.4",
+      "J_DRV_B.9",
+      "J_DRV_B.2",
+      "R_CS1_B.2",
+      "R_CS1_B.1",
+      "C_CS1_B.1",
+      "C_CS1_B.2",
+      "R_CS2_B.2",
+      "R_CS2_B.1",
+      "C_CS2_B.1",
+      "C_CS2_B.2",
+      "R_CS3_B.2",
+      "R_CS3_B.1",
+      "C_CS3_B.1",
+      "C_CS3_B.2",
+      "J_PWR_C.1",
+      "J_PWR_C.2",
+      "C_DRV_C.1",
+      "C_DRV_C.2",
+      "J_DRV_C.1",
+      "J_DRV_C.10",
+      "J_DRV_C.3",
+      "J_DRV_C.8",
+      "J_DRV_C.5",
+      "J_DRV_C.6",
+      "J_DRV_C.7",
+      "J_DRV_C.4",
+      "J_DRV_C.9",
+      "J_DRV_C.2",
+      "R_CS1_C.2",
+      "R_CS1_C.1",
+      "C_CS1_C.1",
+      "C_CS1_C.2",
+      "R_CS2_C.2",
+      "R_CS2_C.1",
+      "C_CS2_C.1",
+      "C_CS2_C.2",
+      "R_CS3_C.2",
+      "R_CS3_C.1",
+      "C_CS3_C.1",
+      "C_CS3_C.2",
+      "J_PWR_D.1",
+      "J_PWR_D.2",
+      "C_DRV_D.1",
+      "C_DRV_D.2",
+      "J_DRV_D.1",
+      "J_DRV_D.10",
+      "J_DRV_D.3",
+      "J_DRV_D.8",
+      "J_DRV_D.5",
+      "J_DRV_D.6",
+      "J_DRV_D.7",
+      "J_DRV_D.4",
+      "J_DRV_D.9",
+      "J_DRV_D.2",
+      "R_CS1_D.2",
+      "R_CS1_D.1",
+      "C_CS1_D.1",
+      "C_CS1_D.2",
+      "R_CS2_D.2",
+      "R_CS2_D.1",
+      "C_CS2_D.1",
+      "C_CS2_D.2",
+      "R_CS3_D.2",
+      "R_CS3_D.1",
+      "C_CS3_D.1",
+      "C_CS3_D.2",
+      "J_HALL_A.1",
+      "J_HALL_A.2",
+      "J_HALL_A.3",
+      "J_HALL_A.4",
+      "J_HALL_A.5",
+      "R_PU1_A.2",
+      "R_PU1_A.1",
+      "R_PU2_A.2",
+      "R_PU2_A.1",
+      "R_PU3_A.2",
+      "R_PU3_A.1",
+      "J_HALL_B.1",
+      "J_HALL_B.2",
+      "J_HALL_B.3",
+      "J_HALL_B.4",
+      "J_HALL_B.5",
+      "R_PU1_B.2",
+      "R_PU1_B.1",
+      "R_PU2_B.2",
+      "R_PU2_B.1",
+      "R_PU3_B.2",
+      "R_PU3_B.1",
+      "J_HALL_C.1",
+      "J_HALL_C.2",
+      "J_HALL_C.3",
+      "J_HALL_C.4",
+      "J_HALL_C.5",
+      "R_PU1_C.2",
+      "R_PU1_C.1",
+      "R_PU2_C.2",
+      "R_PU2_C.1",
+      "R_PU3_C.2",
+      "R_PU3_C.1",
+      "R_ENC_A.2",
+      "R_ENC_A.1",
+      "R_ENC_B.2",
+      "R_ENC_B.1",
+      "R_ENC_I.2",
+      "R_ENC_I.1",
+      "J_ENC_D.1",
+      "J_ENC_D.10",
+      "J_ENC_D.3",
+      "J_ENC_D.8",
+      "J_ENC_D.5",
+      "J_ENC_D.6",
+      "J_ENC_D.7",
+      "J_ENC_D.4",
+      "J_ENC_D.9",
+      "J_ENC_D.2",
+      "C_ENC.2",
+      "C_ENC.1",
+      "U_ENC.1",
+      "U_ENC.2",
+      "U_ENC.3",
+      "U_ENC.4",
+      "U_ENC.5",
+      "U_ENC.6",
+      "U_ENC.7",
+      "U_ENC.8",
+      "U_ENC.9",
+      "U_ENC.10",
+      "U_ENC.11",
+      "U_ENC.12",
+      "U_ENC.13",
+      "U_ENC.14",
+      "U_ENC.15",
+      "U_ENC.16"
+    ],
+    "netCount": 0,
+    "netlistAvailable": true,
+    "nets": []
+  },
+  "context": {
+    "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+    "projectName": "PipeRobot_F103_Carrier_2L",
+    "documentUuid": "702a2bba3ea21740",
+    "documentType": "schematic",
+    "tabId": "702a2bba3ea21740@55b4d46b5afa4e7f81e35e14e34f89f7",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+    "projectName": "PipeRobot_F103_Carrier_2L",
+    "documentUuid": "702a2bba3ea21740",
+    "documentType": "schematic",
+    "tabId": "702a2bba3ea21740@55b4d46b5afa4e7f81e35e14e34f89f7",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 220,
+  "seqAbandoned": 0
+}

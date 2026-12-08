@@ -1,0 +1,4563 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "v2_route_3",
+    "doc": "bd72e44179f90a0c"
+  },
+  "defaults": {
+    "timeoutSec": 30,
+    "retry": 1
+  },
+  "steps": [
+    {
+      "id": "dl385",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1565.0,
+        "startY": 1670.0,
+        "endX": 1560.0,
+        "endY": 1665.0,
+        "lineWidth": 7.5,
+        "net": "SOB_A"
+      }
+    },
+    {
+      "id": "dl386",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1560.0,
+        "startY": 1665.0,
+        "endX": 1560.0,
+        "endY": 1555.0,
+        "lineWidth": 7.5,
+        "net": "SOB_A"
+      }
+    },
+    {
+      "id": "dl387",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1560.0,
+        "startY": 1555.0,
+        "endX": 1565.0,
+        "endY": 1550.0,
+        "lineWidth": 7.5,
+        "net": "SOB_A"
+      }
+    },
+    {
+      "id": "dl388",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1565.0,
+        "startY": 1550.0,
+        "endX": 1565.0,
+        "endY": 1500.0,
+        "lineWidth": 7.5,
+        "net": "SOB_A"
+      }
+    },
+    {
+      "id": "dl389",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2627.6,
+        "startY": 2015,
+        "endX": 2630.0,
+        "endY": 2015.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl390",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2469.7,
+        "startY": 2015,
+        "endX": 2470.0,
+        "endY": 2015.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl391",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2630.0,
+        "startY": 2015.0,
+        "endX": 2600.0,
+        "endY": 1985.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl392",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2600.0,
+        "startY": 1985.0,
+        "endX": 2500.0,
+        "endY": 1985.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl393",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2500.0,
+        "startY": 1985.0,
+        "endX": 2470.0,
+        "endY": 2015.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl394",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2469.7,
+        "startY": 2015,
+        "endX": 2470.0,
+        "endY": 2015.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl395",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1547.6,
+        "startY": 1498.7,
+        "endX": 1550.0,
+        "endY": 1500.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl396",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2470.0,
+        "startY": 2015.0,
+        "endX": 2455.0,
+        "endY": 2015.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl397",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2455.0,
+        "startY": 2015.0,
+        "endX": 2440.0,
+        "endY": 2000.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl398",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2440.0,
+        "startY": 2000.0,
+        "endX": 2440.0,
+        "endY": 1990.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl399",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2440.0,
+        "startY": 1990.0,
+        "endX": 2415.0,
+        "endY": 1965.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl400",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2415.0,
+        "startY": 1965.0,
+        "endX": 2015.0,
+        "endY": 1965.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl401",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2015.0,
+        "startY": 1965.0,
+        "endX": 1985.0,
+        "endY": 1935.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl402",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1985.0,
+        "startY": 1935.0,
+        "endX": 1885.0,
+        "endY": 1935.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl403",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1885.0,
+        "startY": 1935.0,
+        "endX": 1875.0,
+        "endY": 1925.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl404",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1875.0,
+        "startY": 1925.0,
+        "endX": 1870.0,
+        "endY": 1925.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl405",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1870.0,
+        "startY": 1925.0,
+        "endX": 1860.0,
+        "endY": 1915.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl406",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1860.0,
+        "startY": 1915.0,
+        "endX": 1855.0,
+        "endY": 1915.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl407",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1855.0,
+        "startY": 1915.0,
+        "endX": 1840.0,
+        "endY": 1900.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl408",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1840.0,
+        "startY": 1900.0,
+        "endX": 1835.0,
+        "endY": 1900.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl409",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1835.0,
+        "startY": 1900.0,
+        "endX": 1815.0,
+        "endY": 1880.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl410",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1815.0,
+        "startY": 1880.0,
+        "endX": 1810.0,
+        "endY": 1880.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl411",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1810.0,
+        "startY": 1880.0,
+        "endX": 1800.0,
+        "endY": 1870.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl412",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1800.0,
+        "startY": 1870.0,
+        "endX": 1795.0,
+        "endY": 1870.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl413",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1795.0,
+        "startY": 1870.0,
+        "endX": 1785.0,
+        "endY": 1860.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl414",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1785.0,
+        "startY": 1860.0,
+        "endX": 1780.0,
+        "endY": 1860.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl415",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1780.0,
+        "startY": 1860.0,
+        "endX": 1770.0,
+        "endY": 1850.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl416",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1770.0,
+        "startY": 1850.0,
+        "endX": 1730.0,
+        "endY": 1850.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl417",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1730.0,
+        "startY": 1850.0,
+        "endX": 1590.0,
+        "endY": 1710.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl418",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1590.0,
+        "startY": 1710.0,
+        "endX": 1565.0,
+        "endY": 1710.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl419",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1565.0,
+        "startY": 1710.0,
+        "endX": 1550.0,
+        "endY": 1695.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl420",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1550.0,
+        "startY": 1695.0,
+        "endX": 1550.0,
+        "endY": 1670.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl421",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1550.0,
+        "startY": 1670.0,
+        "endX": 1535.0,
+        "endY": 1655.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl422",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1535.0,
+        "startY": 1655.0,
+        "endX": 1545.0,
+        "endY": 1645.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl423",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1545.0,
+        "startY": 1645.0,
+        "endX": 1545.0,
+        "endY": 1505.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl424",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1545.0,
+        "startY": 1505.0,
+        "endX": 1550.0,
+        "endY": 1500.0,
+        "lineWidth": 7.5,
+        "net": "SOA_A"
+      }
+    },
+    {
+      "id": "dl425",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2627.6,
+        "startY": 480,
+        "endX": 2630.0,
+        "endY": 480.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl426",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2469.7,
+        "startY": 480,
+        "endX": 2470.0,
+        "endY": 480.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl427",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2630.0,
+        "startY": 480.0,
+        "endX": 2600.0,
+        "endY": 450.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl428",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2600.0,
+        "startY": 450.0,
+        "endX": 2500.0,
+        "endY": 450.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl429",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2500.0,
+        "startY": 450.0,
+        "endX": 2470.0,
+        "endY": 480.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl430",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2469.7,
+        "startY": 480,
+        "endX": 2470.0,
+        "endY": 480.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl431",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2470.0,
+        "startY": 480.0,
+        "endX": 2465.0,
+        "endY": 480.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl432",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2465.0,
+        "startY": 480.0,
+        "endX": 2435.0,
+        "endY": 450.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl433",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2435.0,
+        "startY": 450.0,
+        "endX": 2280.0,
+        "endY": 450.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl434",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2280.0,
+        "startY": 450.0,
+        "endX": 1995.0,
+        "endY": 735.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl435",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1995.0,
+        "startY": 735.0,
+        "endX": 1800.0,
+        "endY": 930.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl436",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1800.0,
+        "startY": 930.0,
+        "endX": 1790.0,
+        "endY": 930.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl437",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1790.0,
+        "startY": 930.0,
+        "endX": 1770.0,
+        "endY": 950.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl438",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1770.0,
+        "startY": 950.0,
+        "endX": 1770.0,
+        "endY": 960.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl439",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1770.0,
+        "startY": 960.0,
+        "endX": 1540.0,
+        "endY": 1190.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl440",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1540.0,
+        "startY": 1190.0,
+        "endX": 1410.0,
+        "endY": 1190.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl441",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1410.0,
+        "startY": 1190.0,
+        "endX": 1290.0,
+        "endY": 1310.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl442",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1290.0,
+        "startY": 1310.0,
+        "endX": 1290.0,
+        "endY": 1380.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl443",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1290.0,
+        "startY": 1380.0,
+        "endX": 1280.0,
+        "endY": 1390.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl444",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1280.0,
+        "startY": 1390.0,
+        "endX": 1280.0,
+        "endY": 1410.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl445",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1280.0,
+        "startY": 1410.0,
+        "endX": 1275.0,
+        "endY": 1415.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl446",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1275.0,
+        "startY": 1415.0,
+        "endX": 1290.0,
+        "endY": 1430.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl447",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1290.0,
+        "startY": 1430.0,
+        "endX": 1290.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "SOA_C"
+      }
+    },
+    {
+      "id": "dl448",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2627.6,
+        "startY": 405,
+        "endX": 2630.0,
+        "endY": 405.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl449",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2469.7,
+        "startY": 405,
+        "endX": 2470.0,
+        "endY": 405.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl450",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2630.0,
+        "startY": 405.0,
+        "endX": 2600.0,
+        "endY": 435.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl451",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2600.0,
+        "startY": 435.0,
+        "endX": 2500.0,
+        "endY": 435.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl452",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2500.0,
+        "startY": 435.0,
+        "endX": 2470.0,
+        "endY": 405.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl453",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2469.7,
+        "startY": 405,
+        "endX": 2470.0,
+        "endY": 405.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl454",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1311.4,
+        "startY": 1498.7,
+        "endX": 1310.0,
+        "endY": 1500.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl455",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2470.0,
+        "startY": 405.0,
+        "endX": 2440.0,
+        "endY": 435.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl456",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2440.0,
+        "startY": 435.0,
+        "endX": 2270.0,
+        "endY": 435.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl457",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2270.0,
+        "startY": 435.0,
+        "endX": 2015.0,
+        "endY": 690.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl458",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2015.0,
+        "startY": 690.0,
+        "endX": 2005.0,
+        "endY": 690.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl459",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2005.0,
+        "startY": 690.0,
+        "endX": 2005.0,
+        "endY": 705.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl460",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2005.0,
+        "startY": 705.0,
+        "endX": 2020.0,
+        "endY": 720.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl461",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2020.0,
+        "startY": 720.0,
+        "endX": 2020.0,
+        "endY": 750.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl462",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2020.0,
+        "startY": 750.0,
+        "endX": 1940.0,
+        "endY": 830.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl463",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1940.0,
+        "startY": 830.0,
+        "endX": 1940.0,
+        "endY": 850.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl464",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1940.0,
+        "startY": 850.0,
+        "endX": 1930.0,
+        "endY": 860.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl465",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1930.0,
+        "startY": 860.0,
+        "endX": 1930.0,
+        "endY": 1230.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl466",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1930.0,
+        "startY": 1230.0,
+        "endX": 1785.0,
+        "endY": 1375.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl467",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1785.0,
+        "startY": 1375.0,
+        "endX": 1785.0,
+        "endY": 1415.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl468",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1785.0,
+        "startY": 1415.0,
+        "endX": 1785.0,
+        "endY": 1450.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl469",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1785.0,
+        "startY": 1450.0,
+        "endX": 1770.0,
+        "endY": 1465.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl470",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1770.0,
+        "startY": 1465.0,
+        "endX": 1465.0,
+        "endY": 1465.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl471",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1465.0,
+        "startY": 1465.0,
+        "endX": 1370.0,
+        "endY": 1560.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl472",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1370.0,
+        "startY": 1560.0,
+        "endX": 1360.0,
+        "endY": 1550.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl473",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1360.0,
+        "startY": 1550.0,
+        "endX": 1315.0,
+        "endY": 1550.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl474",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1315.0,
+        "startY": 1550.0,
+        "endX": 1310.0,
+        "endY": 1545.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl475",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1310.0,
+        "startY": 1545.0,
+        "endX": 1310.0,
+        "endY": 1500.0,
+        "lineWidth": 7.5,
+        "net": "SOB_C"
+      }
+    },
+    {
+      "id": "dl476",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2627.6,
+        "startY": 330,
+        "endX": 2630.0,
+        "endY": 330.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl477",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2469.7,
+        "startY": 330,
+        "endX": 2470.0,
+        "endY": 330.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl478",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2630.0,
+        "startY": 330.0,
+        "endX": 2600.0,
+        "endY": 300.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl479",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2600.0,
+        "startY": 300.0,
+        "endX": 2500.0,
+        "endY": 300.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl480",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2500.0,
+        "startY": 300.0,
+        "endX": 2470.0,
+        "endY": 330.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl481",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2469.7,
+        "startY": 330,
+        "endX": 2470.0,
+        "endY": 330.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl482",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2470.0,
+        "startY": 330.0,
+        "endX": 2440.0,
+        "endY": 300.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl483",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2035.0,
+        "startY": 705.0,
+        "endX": 2035.0,
+        "endY": 760.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl484",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2035.0,
+        "startY": 760.0,
+        "endX": 1955.0,
+        "endY": 840.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl485",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1955.0,
+        "startY": 840.0,
+        "endX": 1955.0,
+        "endY": 1100.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl486",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1955.0,
+        "startY": 1100.0,
+        "endX": 1905.0,
+        "endY": 1150.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl487",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1905.0,
+        "startY": 1150.0,
+        "endX": 1760.0,
+        "endY": 1295.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl488",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1760.0,
+        "startY": 1295.0,
+        "endX": 1760.0,
+        "endY": 1310.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl489",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1760.0,
+        "startY": 1310.0,
+        "endX": 1665.0,
+        "endY": 1405.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl490",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1665.0,
+        "startY": 1405.0,
+        "endX": 1650.0,
+        "endY": 1405.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl491",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1650.0,
+        "startY": 1405.0,
+        "endX": 1635.0,
+        "endY": 1390.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl492",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1635.0,
+        "startY": 1390.0,
+        "endX": 1455.0,
+        "endY": 1390.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl493",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1455.0,
+        "startY": 1390.0,
+        "endX": 1445.0,
+        "endY": 1400.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl494",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1445.0,
+        "startY": 1400.0,
+        "endX": 1440.0,
+        "endY": 1405.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl495",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1440.0,
+        "startY": 1405.0,
+        "endX": 1440.0,
+        "endY": 1410.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl496",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1440.0,
+        "startY": 1410.0,
+        "endX": 1430.0,
+        "endY": 1420.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl497",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1430.0,
+        "startY": 1420.0,
+        "endX": 1430.0,
+        "endY": 1430.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl498",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1430.0,
+        "startY": 1430.0,
+        "endX": 1420.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl499",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1420.0,
+        "startY": 1440.0,
+        "endX": 1330.0,
+        "endY": 1440.0,
+        "lineWidth": 7.5,
+        "net": "SOC_C"
+      }
+    },
+    {
+      "id": "dl500",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3240,
+        "startY": 136.7,
+        "endX": 3240.0,
+        "endY": 135.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl501",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3235,
+        "startY": 212.4,
+        "endX": 3235.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl502",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3240.0,
+        "startY": 135.0,
+        "endX": 3235.0,
+        "endY": 140.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl503",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3235.0,
+        "startY": 140.0,
+        "endX": 3235.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl504",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3235,
+        "startY": 212.4,
+        "endX": 3235.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl505",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3520,
+        "startY": 500.3,
+        "endX": 3520.0,
+        "endY": 500.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl506",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3235.0,
+        "startY": 210.0,
+        "endX": 3285.0,
+        "endY": 260.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl507",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3285.0,
+        "startY": 260.0,
+        "endX": 3285.0,
+        "endY": 295.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl508",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3285.0,
+        "startY": 295.0,
+        "endX": 3315.0,
+        "endY": 295.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl509",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3315.0,
+        "startY": 295.0,
+        "endX": 3520.0,
+        "endY": 500.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl510",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3235,
+        "startY": 212.4,
+        "endX": 3235.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl511",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1705.1,
+        "startY": 1498.7,
+        "endX": 1705.0,
+        "endY": 1500.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl512",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3235.0,
+        "startY": 210.0,
+        "endX": 2995.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl513",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2995.0,
+        "startY": 210.0,
+        "endX": 2810.0,
+        "endY": 395.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl514",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2810.0,
+        "startY": 395.0,
+        "endX": 1810.0,
+        "endY": 1395.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl515",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1810.0,
+        "startY": 1395.0,
+        "endX": 1810.0,
+        "endY": 1495.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl516",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1810.0,
+        "startY": 1495.0,
+        "endX": 1760.0,
+        "endY": 1545.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl517",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1760.0,
+        "startY": 1545.0,
+        "endX": 1760.0,
+        "endY": 1550.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl518",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1760.0,
+        "startY": 1550.0,
+        "endX": 1710.0,
+        "endY": 1550.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl519",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1710.0,
+        "startY": 1550.0,
+        "endX": 1705.0,
+        "endY": 1545.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl520",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1705.0,
+        "startY": 1545.0,
+        "endX": 1705.0,
+        "endY": 1500.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_C"
+      }
+    },
+    {
+      "id": "dl521",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3397.4,
+        "startY": 136.7,
+        "endX": 3395.0,
+        "endY": 135.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl522",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3395,
+        "startY": 212.4,
+        "endX": 3395.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl523",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3395.0,
+        "startY": 135.0,
+        "endX": 3395.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl524",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3395,
+        "startY": 212.4,
+        "endX": 3395.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl525",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3605,
+        "startY": 640.3,
+        "endX": 3605.0,
+        "endY": 640.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl526",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3395.0,
+        "startY": 210.0,
+        "endX": 3605.0,
+        "endY": 420.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl527",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3605.0,
+        "startY": 420.0,
+        "endX": 3605.0,
+        "endY": 445.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl528",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3605.0,
+        "startY": 445.0,
+        "endX": 3575.0,
+        "endY": 475.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl529",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3575.0,
+        "startY": 475.0,
+        "endX": 3575.0,
+        "endY": 610.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl530",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3575.0,
+        "startY": 610.0,
+        "endX": 3605.0,
+        "endY": 640.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl531",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3395,
+        "startY": 212.4,
+        "endX": 3395.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl532",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3395.0,
+        "startY": 210.0,
+        "endX": 3365.0,
+        "endY": 240.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl533",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3365.0,
+        "startY": 240.0,
+        "endX": 3350.0,
+        "endY": 240.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl534",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3350.0,
+        "startY": 240.0,
+        "endX": 3235.0,
+        "endY": 355.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl535",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3235.0,
+        "startY": 355.0,
+        "endX": 2810.0,
+        "endY": 355.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl536",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2810.0,
+        "startY": 355.0,
+        "endX": 2050.0,
+        "endY": 1115.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl537",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2050.0,
+        "startY": 1115.0,
+        "endX": 2050.0,
+        "endY": 1190.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl538",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2050.0,
+        "startY": 1190.0,
+        "endX": 1850.0,
+        "endY": 1390.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl539",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1850.0,
+        "startY": 1390.0,
+        "endX": 1845.0,
+        "endY": 1390.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl540",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1845.0,
+        "startY": 1390.0,
+        "endX": 1825.0,
+        "endY": 1370.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl541",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1825.0,
+        "startY": 1370.0,
+        "endX": 1795.0,
+        "endY": 1370.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl542",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1795.0,
+        "startY": 1370.0,
+        "endX": 1770.0,
+        "endY": 1395.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl543",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1770.0,
+        "startY": 1395.0,
+        "endX": 1765.0,
+        "endY": 1395.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl544",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1765.0,
+        "startY": 1395.0,
+        "endX": 1745.0,
+        "endY": 1415.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl545",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1745.0,
+        "startY": 1415.0,
+        "endX": 1745.0,
+        "endY": 1420.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_C"
+      }
+    },
+    {
+      "id": "dl546",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3318.7,
+        "startY": 136.7,
+        "endX": 3320.0,
+        "endY": 135.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl547",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3315,
+        "startY": 212.4,
+        "endX": 3315.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl548",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3320.0,
+        "startY": 135.0,
+        "endX": 3315.0,
+        "endY": 140.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl549",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3315.0,
+        "startY": 140.0,
+        "endX": 3315.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl550",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3315,
+        "startY": 212.4,
+        "endX": 3315.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl551",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3605,
+        "startY": 500.3,
+        "endX": 3605.0,
+        "endY": 500.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl552",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3315.0,
+        "startY": 210.0,
+        "endX": 3355.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl553",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3355.0,
+        "startY": 210.0,
+        "endX": 3365.0,
+        "endY": 220.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl554",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3365.0,
+        "startY": 220.0,
+        "endX": 3370.0,
+        "endY": 220.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl555",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3370.0,
+        "startY": 220.0,
+        "endX": 3615.0,
+        "endY": 465.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl556",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3615.0,
+        "startY": 465.0,
+        "endX": 3620.0,
+        "endY": 465.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl557",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3620.0,
+        "startY": 465.0,
+        "endX": 3605.0,
+        "endY": 480.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl558",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3605.0,
+        "startY": 480.0,
+        "endX": 3605.0,
+        "endY": 500.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_C"
+      }
+    },
+    {
+      "id": "dl559",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2040,
+        "startY": 136.7,
+        "endX": 2040.0,
+        "endY": 135.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_A"
+      }
+    },
+    {
+      "id": "dl560",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2035,
+        "startY": 212.4,
+        "endX": 2035.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_A"
+      }
+    },
+    {
+      "id": "dl561",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2040.0,
+        "startY": 135.0,
+        "endX": 2035.0,
+        "endY": 140.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_A"
+      }
+    },
+    {
+      "id": "dl562",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2035.0,
+        "startY": 140.0,
+        "endX": 2035.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_A"
+      }
+    },
+    {
+      "id": "dl563",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2118.7,
+        "startY": 136.7,
+        "endX": 2120.0,
+        "endY": 135.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_A"
+      }
+    },
+    {
+      "id": "dl564",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2115,
+        "startY": 212.4,
+        "endX": 2115.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_A"
+      }
+    },
+    {
+      "id": "dl565",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2120.0,
+        "startY": 135.0,
+        "endX": 2115.0,
+        "endY": 140.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_A"
+      }
+    },
+    {
+      "id": "dl566",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2115.0,
+        "startY": 140.0,
+        "endX": 2115.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_A"
+      }
+    },
+    {
+      "id": "dl567",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2197.4,
+        "startY": 136.7,
+        "endX": 2195.0,
+        "endY": 135.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl568",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2195,
+        "startY": 212.4,
+        "endX": 2195.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl569",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2195.0,
+        "startY": 135.0,
+        "endX": 2195.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl570",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2195,
+        "startY": 212.4,
+        "endX": 2195.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl571",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1825.2,
+        "startY": 1756.6,
+        "endX": 1825.0,
+        "endY": 1755.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl572",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2195.0,
+        "startY": 210.0,
+        "endX": 2225.0,
+        "endY": 240.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl573",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2225.0,
+        "startY": 240.0,
+        "endX": 2225.0,
+        "endY": 270.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl574",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2225.0,
+        "startY": 270.0,
+        "endX": 2365.0,
+        "endY": 410.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl575",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2365.0,
+        "startY": 410.0,
+        "endX": 2365.0,
+        "endY": 775.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl576",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2365.0,
+        "startY": 775.0,
+        "endX": 2050.0,
+        "endY": 1090.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl577",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2050.0,
+        "startY": 1090.0,
+        "endX": 2030.0,
+        "endY": 1090.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl578",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2030.0,
+        "startY": 1090.0,
+        "endX": 2065.0,
+        "endY": 1090.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl579",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2065.0,
+        "startY": 1090.0,
+        "endX": 2075.0,
+        "endY": 1100.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl580",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2075.0,
+        "startY": 1100.0,
+        "endX": 2075.0,
+        "endY": 1170.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl581",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2075.0,
+        "startY": 1170.0,
+        "endX": 2075.0,
+        "endY": 1280.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl582",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2075.0,
+        "startY": 1280.0,
+        "endX": 2195.0,
+        "endY": 1400.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl583",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2195.0,
+        "startY": 1400.0,
+        "endX": 2195.0,
+        "endY": 1450.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl584",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2195.0,
+        "startY": 1450.0,
+        "endX": 2185.0,
+        "endY": 1460.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl585",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2185.0,
+        "startY": 1460.0,
+        "endX": 2160.0,
+        "endY": 1460.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl586",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2160.0,
+        "startY": 1460.0,
+        "endX": 2155.0,
+        "endY": 1465.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl587",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2155.0,
+        "startY": 1465.0,
+        "endX": 1935.0,
+        "endY": 1465.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl588",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1935.0,
+        "startY": 1465.0,
+        "endX": 1925.0,
+        "endY": 1455.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl589",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1925.0,
+        "startY": 1455.0,
+        "endX": 1890.0,
+        "endY": 1455.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl590",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1890.0,
+        "startY": 1455.0,
+        "endX": 1845.0,
+        "endY": 1500.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl591",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1845.0,
+        "startY": 1500.0,
+        "endX": 1820.0,
+        "endY": 1500.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl592",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1820.0,
+        "startY": 1500.0,
+        "endX": 1715.0,
+        "endY": 1605.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl593",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1715.0,
+        "startY": 1605.0,
+        "endX": 1725.0,
+        "endY": 1615.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl594",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1725.0,
+        "startY": 1615.0,
+        "endX": 1725.0,
+        "endY": 1660.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl595",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1725.0,
+        "startY": 1660.0,
+        "endX": 1745.0,
+        "endY": 1680.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl596",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1745.0,
+        "startY": 1680.0,
+        "endX": 1745.0,
+        "endY": 1735.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl597",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1745.0,
+        "startY": 1735.0,
+        "endX": 1765.0,
+        "endY": 1755.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl598",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1765.0,
+        "startY": 1755.0,
+        "endX": 1825.0,
+        "endY": 1755.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl599",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3605,
+        "startY": 2140.3,
+        "endX": 3605.0,
+        "endY": 2140.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl600",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1905.0,
+        "startY": 1755.0,
+        "endX": 1915.0,
+        "endY": 1765.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl601",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1915.0,
+        "startY": 1765.0,
+        "endX": 2350.0,
+        "endY": 1765.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl602",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2350.0,
+        "startY": 1765.0,
+        "endX": 2390.0,
+        "endY": 1805.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl603",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2390.0,
+        "startY": 1805.0,
+        "endX": 2390.0,
+        "endY": 1815.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl604",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2390.0,
+        "startY": 1815.0,
+        "endX": 2715.0,
+        "endY": 2140.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl605",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2715.0,
+        "startY": 2140.0,
+        "endX": 3015.0,
+        "endY": 2140.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl606",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3015.0,
+        "startY": 2140.0,
+        "endX": 3050.0,
+        "endY": 2105.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl607",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3050.0,
+        "startY": 2105.0,
+        "endX": 3050.0,
+        "endY": 2055.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl608",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3050.0,
+        "startY": 2055.0,
+        "endX": 3350.0,
+        "endY": 2055.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl609",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3350.0,
+        "startY": 2055.0,
+        "endX": 3385.0,
+        "endY": 2020.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl610",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3385.0,
+        "startY": 2020.0,
+        "endX": 3480.0,
+        "endY": 2020.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl611",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3480.0,
+        "startY": 2020.0,
+        "endX": 3485.0,
+        "endY": 2025.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl612",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3485.0,
+        "startY": 2025.0,
+        "endX": 3490.0,
+        "endY": 2025.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl613",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3490.0,
+        "startY": 2025.0,
+        "endX": 3495.0,
+        "endY": 2030.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl614",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3495.0,
+        "startY": 2030.0,
+        "endX": 3545.0,
+        "endY": 2030.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl615",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3545.0,
+        "startY": 2030.0,
+        "endX": 3575.0,
+        "endY": 2060.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl616",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3575.0,
+        "startY": 2060.0,
+        "endX": 3575.0,
+        "endY": 2110.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl617",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3575.0,
+        "startY": 2110.0,
+        "endX": 3605.0,
+        "endY": 2140.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_A"
+      }
+    },
+    {
+      "id": "dl618",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2640,
+        "startY": 136.7,
+        "endX": 2640.0,
+        "endY": 135.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl619",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2635,
+        "startY": 212.4,
+        "endX": 2635.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl620",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2640.0,
+        "startY": 135.0,
+        "endX": 2635.0,
+        "endY": 140.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl621",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2635.0,
+        "startY": 140.0,
+        "endX": 2635.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl622",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2635,
+        "startY": 212.4,
+        "endX": 2635.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl623",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3520,
+        "startY": 1250.3,
+        "endX": 3520.0,
+        "endY": 1250.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl624",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2635.0,
+        "startY": 210.0,
+        "endX": 2685.0,
+        "endY": 260.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl625",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2685.0,
+        "startY": 260.0,
+        "endX": 2685.0,
+        "endY": 350.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl626",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2685.0,
+        "startY": 350.0,
+        "endX": 2725.0,
+        "endY": 390.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl627",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2725.0,
+        "startY": 390.0,
+        "endX": 2725.0,
+        "endY": 405.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl628",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2725.0,
+        "startY": 405.0,
+        "endX": 2855.0,
+        "endY": 535.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl629",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2855.0,
+        "startY": 535.0,
+        "endX": 2855.0,
+        "endY": 550.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl630",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2855.0,
+        "startY": 550.0,
+        "endX": 2855.0,
+        "endY": 585.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl631",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2855.0,
+        "startY": 585.0,
+        "endX": 3035.0,
+        "endY": 765.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl632",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3035.0,
+        "startY": 765.0,
+        "endX": 3035.0,
+        "endY": 865.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl633",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3035.0,
+        "startY": 865.0,
+        "endX": 3135.0,
+        "endY": 865.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl634",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3135.0,
+        "startY": 865.0,
+        "endX": 3145.0,
+        "endY": 875.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl635",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3145.0,
+        "startY": 875.0,
+        "endX": 3490.0,
+        "endY": 1220.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl636",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3490.0,
+        "startY": 1220.0,
+        "endX": 3520.0,
+        "endY": 1250.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl637",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2635,
+        "startY": 212.4,
+        "endX": 2635.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl638",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2635.0,
+        "startY": 210.0,
+        "endX": 2500.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl639",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2500.0,
+        "startY": 210.0,
+        "endX": 2435.0,
+        "endY": 275.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl640",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2435.0,
+        "startY": 275.0,
+        "endX": 2425.0,
+        "endY": 275.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl641",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2425.0,
+        "startY": 275.0,
+        "endX": 2400.0,
+        "endY": 300.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl642",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2400.0,
+        "startY": 300.0,
+        "endX": 2385.0,
+        "endY": 300.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl643",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2385.0,
+        "startY": 300.0,
+        "endX": 2345.0,
+        "endY": 340.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl644",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2345.0,
+        "startY": 340.0,
+        "endX": 2345.0,
+        "endY": 355.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl645",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2345.0,
+        "startY": 355.0,
+        "endX": 2035.0,
+        "endY": 665.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl646",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2035.0,
+        "startY": 665.0,
+        "endX": 1990.0,
+        "endY": 665.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl647",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1990.0,
+        "startY": 665.0,
+        "endX": 1745.0,
+        "endY": 910.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl648",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1745.0,
+        "startY": 910.0,
+        "endX": 1735.0,
+        "endY": 910.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl649",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1735.0,
+        "startY": 910.0,
+        "endX": 1470.0,
+        "endY": 1175.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl650",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1470.0,
+        "startY": 1175.0,
+        "endX": 1400.0,
+        "endY": 1175.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl651",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1400.0,
+        "startY": 1175.0,
+        "endX": 1205.0,
+        "endY": 1370.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl652",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1205.0,
+        "startY": 1370.0,
+        "endX": 1200.0,
+        "endY": 1375.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl653",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1200.0,
+        "startY": 1375.0,
+        "endX": 1085.0,
+        "endY": 1375.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl654",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1085.0,
+        "startY": 1375.0,
+        "endX": 1075.0,
+        "endY": 1385.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl655",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1075.0,
+        "startY": 1385.0,
+        "endX": 1070.0,
+        "endY": 1385.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl656",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1070.0,
+        "startY": 1385.0,
+        "endX": 1035.0,
+        "endY": 1420.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl657",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1035.0,
+        "startY": 1420.0,
+        "endX": 1030.0,
+        "endY": 1420.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl658",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1030.0,
+        "startY": 1420.0,
+        "endX": 975.0,
+        "endY": 1475.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl659",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 975.0,
+        "startY": 1475.0,
+        "endX": 975.0,
+        "endY": 1505.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl660",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 975.0,
+        "startY": 1505.0,
+        "endX": 930.0,
+        "endY": 1550.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl661",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 930.0,
+        "startY": 1550.0,
+        "endX": 930.0,
+        "endY": 1700.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl662",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 930.0,
+        "startY": 1700.0,
+        "endX": 895.0,
+        "endY": 1735.0,
+        "lineWidth": 7.5,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "dl663",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2797.4,
+        "startY": 136.7,
+        "endX": 2795.0,
+        "endY": 135.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl664",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2795,
+        "startY": 212.4,
+        "endX": 2795.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl665",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2795.0,
+        "startY": 135.0,
+        "endX": 2795.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl666",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2795,
+        "startY": 212.4,
+        "endX": 2795.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl667",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3605,
+        "startY": 1390.3,
+        "endX": 3605.0,
+        "endY": 1390.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl668",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2795.0,
+        "startY": 210.0,
+        "endX": 2870.0,
+        "endY": 285.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl669",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2870.0,
+        "startY": 285.0,
+        "endX": 2870.0,
+        "endY": 300.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl670",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2870.0,
+        "startY": 300.0,
+        "endX": 2900.0,
+        "endY": 330.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl671",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2900.0,
+        "startY": 330.0,
+        "endX": 2910.0,
+        "endY": 330.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl672",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2910.0,
+        "startY": 330.0,
+        "endX": 2935.0,
+        "endY": 355.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl673",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2935.0,
+        "startY": 355.0,
+        "endX": 3015.0,
+        "endY": 355.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl674",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3015.0,
+        "startY": 355.0,
+        "endX": 3040.0,
+        "endY": 380.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl675",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3040.0,
+        "startY": 380.0,
+        "endX": 3040.0,
+        "endY": 735.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl676",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3040.0,
+        "startY": 735.0,
+        "endX": 3050.0,
+        "endY": 745.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl677",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3050.0,
+        "startY": 745.0,
+        "endX": 3190.0,
+        "endY": 745.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl678",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3190.0,
+        "startY": 745.0,
+        "endX": 3220.0,
+        "endY": 775.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl679",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3220.0,
+        "startY": 775.0,
+        "endX": 3220.0,
+        "endY": 925.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl680",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3220.0,
+        "startY": 925.0,
+        "endX": 3490.0,
+        "endY": 1195.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl681",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3490.0,
+        "startY": 1195.0,
+        "endX": 3505.0,
+        "endY": 1195.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl682",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3505.0,
+        "startY": 1195.0,
+        "endX": 3570.0,
+        "endY": 1260.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl683",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 3570.0,
+        "startY": 1260.0,
+        "endX": 3570.0,
+        "endY": 1275.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl684",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3570.0,
+        "startY": 1275.0,
+        "endX": 3575.0,
+        "endY": 1280.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl685",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3575.0,
+        "startY": 1280.0,
+        "endX": 3575.0,
+        "endY": 1360.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl686",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3575.0,
+        "startY": 1360.0,
+        "endX": 3605.0,
+        "endY": 1390.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl687",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2795,
+        "startY": 212.4,
+        "endX": 2795.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl688",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2795.0,
+        "startY": 210.0,
+        "endX": 2745.0,
+        "endY": 260.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl689",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2745.0,
+        "startY": 260.0,
+        "endX": 2745.0,
+        "endY": 295.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl690",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2745.0,
+        "startY": 295.0,
+        "endX": 2710.0,
+        "endY": 330.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl691",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2710.0,
+        "startY": 330.0,
+        "endX": 2700.0,
+        "endY": 330.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl692",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2700.0,
+        "startY": 330.0,
+        "endX": 2695.0,
+        "endY": 325.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl693",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2695.0,
+        "startY": 325.0,
+        "endX": 2505.0,
+        "endY": 325.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl694",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2505.0,
+        "startY": 325.0,
+        "endX": 2455.0,
+        "endY": 275.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl695",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2455.0,
+        "startY": 275.0,
+        "endX": 2380.0,
+        "endY": 275.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl696",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2380.0,
+        "startY": 275.0,
+        "endX": 2005.0,
+        "endY": 650.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl697",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2005.0,
+        "startY": 650.0,
+        "endX": 1980.0,
+        "endY": 650.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl698",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1980.0,
+        "startY": 650.0,
+        "endX": 1735.0,
+        "endY": 895.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl699",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1735.0,
+        "startY": 895.0,
+        "endX": 1725.0,
+        "endY": 895.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl700",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1725.0,
+        "startY": 895.0,
+        "endX": 1470.0,
+        "endY": 1150.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl701",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 1470.0,
+        "startY": 1150.0,
+        "endX": 1460.0,
+        "endY": 1150.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl702",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1460.0,
+        "startY": 1150.0,
+        "endX": 1420.0,
+        "endY": 1190.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl703",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1420.0,
+        "startY": 1190.0,
+        "endX": 1410.0,
+        "endY": 1190.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl704",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1410.0,
+        "startY": 1190.0,
+        "endX": 1390.0,
+        "endY": 1210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl705",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1390.0,
+        "startY": 1210.0,
+        "endX": 1315.0,
+        "endY": 1210.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl706",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1315.0,
+        "startY": 1210.0,
+        "endX": 1165.0,
+        "endY": 1360.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl707",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1165.0,
+        "startY": 1360.0,
+        "endX": 1075.0,
+        "endY": 1360.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl708",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1075.0,
+        "startY": 1360.0,
+        "endX": 1065.0,
+        "endY": 1370.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl709",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1065.0,
+        "startY": 1370.0,
+        "endX": 1060.0,
+        "endY": 1370.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl710",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1060.0,
+        "startY": 1370.0,
+        "endX": 1025.0,
+        "endY": 1405.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl711",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1025.0,
+        "startY": 1405.0,
+        "endX": 1020.0,
+        "endY": 1405.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl712",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 1020.0,
+        "startY": 1405.0,
+        "endX": 920.0,
+        "endY": 1505.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl713",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 920.0,
+        "startY": 1505.0,
+        "endX": 920.0,
+        "endY": 1515.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl714",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 920.0,
+        "startY": 1515.0,
+        "endX": 905.0,
+        "endY": 1530.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl715",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 905.0,
+        "startY": 1530.0,
+        "endX": 905.0,
+        "endY": 1660.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl716",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 905.0,
+        "startY": 1660.0,
+        "endX": 885.0,
+        "endY": 1680.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl717",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 885.0,
+        "startY": 1680.0,
+        "endX": 915.0,
+        "endY": 1680.0,
+        "lineWidth": 7.5,
+        "net": "HALL3_B"
+      }
+    },
+    {
+      "id": "dl718",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2718.7,
+        "startY": 136.7,
+        "endX": 2720.0,
+        "endY": 135.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl719",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2715,
+        "startY": 212.4,
+        "endX": 2715.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl720",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2720.0,
+        "startY": 135.0,
+        "endX": 2715.0,
+        "endY": 140.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl721",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2715.0,
+        "startY": 140.0,
+        "endX": 2715.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl722",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2715,
+        "startY": 212.4,
+        "endX": 2715.0,
+        "endY": 210.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl723",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3605,
+        "startY": 1250.3,
+        "endX": 3605.0,
+        "endY": 1250.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl724",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2715.0,
+        "startY": 210.0,
+        "endX": 2720.0,
+        "endY": 215.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl725",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2720.0,
+        "startY": 215.0,
+        "endX": 2755.0,
+        "endY": 215.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl726",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2755.0,
+        "startY": 215.0,
+        "endX": 2815.0,
+        "endY": 275.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl727",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2815.0,
+        "startY": 275.0,
+        "endX": 2885.0,
+        "endY": 275.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl728",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2885.0,
+        "startY": 275.0,
+        "endX": 2915.0,
+        "endY": 305.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl729",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2915.0,
+        "startY": 305.0,
+        "endX": 2925.0,
+        "endY": 305.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl730",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 2,
+        "startX": 2925.0,
+        "startY": 305.0,
+        "endX": 2950.0,
+        "endY": 330.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl731",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2950.0,
+        "startY": 330.0,
+        "endX": 2960.0,
+        "endY": 340.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl732",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 2960.0,
+        "startY": 340.0,
+        "endX": 3025.0,
+        "endY": 340.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl733",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3025.0,
+        "startY": 340.0,
+        "endX": 3040.0,
+        "endY": 355.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    },
+    {
+      "id": "dl734",
+      "action": "pcb.line.create",
+      "payload": {
+        "layer": 1,
+        "startX": 3040.0,
+        "startY": 355.0,
+        "endX": 3055.0,
+        "endY": 355.0,
+        "lineWidth": 7.5,
+        "net": "HALL2_B"
+      }
+    }
+  ]
+}

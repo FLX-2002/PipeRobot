@@ -1,0 +1,97 @@
+{
+  "lineIds": [
+    "45f548fb4a3cc725",
+    "47214a5974db6935",
+    "4bd3d0011feeb2c1",
+    "4f5f0b496f2a2a24",
+    "60a2aaada60d6711",
+    "90a3373562a22396",
+    "c235b8d9e5f86c2b",
+    "d080e274ae8bf3c7",
+    "e223165d68dbbe83",
+    "eb3ccca1d3c357ba",
+    "f3d742368814ba3f"
+  ],
+  "viaIds": [
+    "001ee161ed4f7be5",
+    "078b737beb88d26b",
+    "266c66827c4983bb",
+    "2eca2cb29129b012",
+    "2fc09558c094ae74",
+    "31e12f3f9b932039",
+    "3257aaa034480fe7",
+    "3420ab35a7d3a2b8",
+    "370da9a787d02640",
+    "3838e8914da3dc07",
+    "3a5b38150d3d6e0c",
+    "3b743837fe8386a3",
+    "49472d7ef9d78b5e",
+    "545f6f84d6408be6",
+    "57abf72f90578af5",
+    "5f89d6610d43682d",
+    "70ef97e98ffd1d25",
+    "864eff924ed7c111",
+    "8a58f77cb9c532ac",
+    "8fe79478fad26bd6",
+    "945e41e3578a6f5b",
+    "96b77548aff4fee7",
+    "9933d2e7dac583aa",
+    "a54ae30245d9430b",
+    "a99de42ae4064670",
+    "af63a308794d4712",
+    "b18bdea4d709e08d",
+    "b8d33e82d54fdc16",
+    "bf6198b7d7a5696c",
+    "c8aa6c4f2ebd2fbc",
+    "d3b3fe394bba133e",
+    "e7e0cc33e7d4d933",
+    "f54853e2a6f3d3e4",
+    "feb01f3369c101f3"
+  ],
+  "stillFailed": [
+    [
+      "HALL1_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "HALL2_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "HALL3_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_U_A",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_U_C",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_V_C",
+      "comp 1 unrouted"
+    ],
+    [
+      "SOB_DRV_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "+3V3",
+      "comp 6 unrouted"
+    ],
+    [
+      "AVDD_A",
+      "comp 2 unrouted"
+    ],
+    [
+      "AVDD_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "AVDD_B",
+      "comp 2 unrouted"
+    ]
+  ]
+}

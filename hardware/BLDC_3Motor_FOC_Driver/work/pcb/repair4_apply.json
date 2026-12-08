@@ -1,0 +1,1030 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "repair4_apply",
+    "doc": "bd72e44179f90a0c"
+  },
+  "defaults": {
+    "timeoutSec": 30,
+    "retry": 1
+  },
+  "steps": [
+    {
+      "id": "r4v0",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3005.0,
+        "y": 2320.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4v1",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2950.0,
+        "y": 1000.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4v2",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 2860.0,
+        "y": 910.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4v3",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3165.0,
+        "y": 2320.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4v4",
+      "action": "pcb.via.create",
+      "payload": {
+        "x": 3210.0,
+        "y": 805.0,
+        "holeDiameter": 12.0,
+        "diameter": 24.0,
+        "net": "DRVOFF_C"
+      }
+    },
+    {
+      "id": "r4t0",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3170.0,
+        "startY": 1510.0,
+        "endX": 3165.0,
+        "endY": 1515.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_U_B"
+      }
+    },
+    {
+      "id": "r4t1",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3165.0,
+        "startY": 1515.0,
+        "endX": 3165.0,
+        "endY": 1520.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_U_B"
+      }
+    },
+    {
+      "id": "r4t2",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3135.0,
+        "startY": 1550.0,
+        "endX": 3130.0,
+        "endY": 1550.0,
+        "layer": 2,
+        "lineWidth": 7.0,
+        "net": "PWM_U_B"
+      }
+    },
+    {
+      "id": "r4t3",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3130.0,
+        "startY": 2235.0,
+        "endX": 3130.0,
+        "endY": 2280.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t4",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3130.0,
+        "startY": 2280.0,
+        "endX": 3140.0,
+        "endY": 2290.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t5",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3140.0,
+        "startY": 2290.0,
+        "endX": 3140.0,
+        "endY": 2360.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t6",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3140.0,
+        "startY": 2360.0,
+        "endX": 3105.0,
+        "endY": 2395.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t7",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3105.0,
+        "startY": 2395.0,
+        "endX": 3035.0,
+        "endY": 2395.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t8",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3035.0,
+        "startY": 2395.0,
+        "endX": 3030.0,
+        "endY": 2390.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t9",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3030.0,
+        "startY": 2390.0,
+        "endX": 3030.0,
+        "endY": 2385.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t10",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3030.0,
+        "startY": 2385.0,
+        "endX": 3025.0,
+        "endY": 2385.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t11",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3025.0,
+        "startY": 2385.0,
+        "endX": 3005.0,
+        "endY": 2365.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t12",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3005.0,
+        "startY": 2365.0,
+        "endX": 3005.0,
+        "endY": 2320.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t13",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3005.0,
+        "startY": 2320.0,
+        "endX": 3045.0,
+        "endY": 2320.0,
+        "layer": 2,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t14",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3045.0,
+        "startY": 2320.0,
+        "endX": 3055.0,
+        "endY": 2330.0,
+        "layer": 2,
+        "lineWidth": 7.0,
+        "net": "PWM_V_A"
+      }
+    },
+    {
+      "id": "r4t15",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3130.0,
+        "startY": 1510.0,
+        "endX": 3125.0,
+        "endY": 1515.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "r4t16",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3125.0,
+        "startY": 1515.0,
+        "endX": 3125.0,
+        "endY": 1520.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "r4t17",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3125.0,
+        "startY": 1520.0,
+        "endX": 3100.0,
+        "endY": 1545.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "r4t18",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3100.0,
+        "startY": 1545.0,
+        "endX": 3075.0,
+        "endY": 1545.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "r4t19",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3075.0,
+        "startY": 1545.0,
+        "endX": 3070.0,
+        "endY": 1550.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "r4t20",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3070.0,
+        "startY": 1550.0,
+        "endX": 3070.0,
+        "endY": 1555.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_B"
+      }
+    },
+    {
+      "id": "r4t21",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3130.0,
+        "startY": 830.0,
+        "endX": 3140.0,
+        "endY": 840.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t22",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3140.0,
+        "startY": 840.0,
+        "endX": 3140.0,
+        "endY": 870.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t23",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3140.0,
+        "startY": 870.0,
+        "endX": 3105.0,
+        "endY": 905.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t24",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3105.0,
+        "startY": 905.0,
+        "endX": 3095.0,
+        "endY": 905.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t25",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3095.0,
+        "startY": 905.0,
+        "endX": 3090.0,
+        "endY": 910.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t26",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3090.0,
+        "startY": 910.0,
+        "endX": 3090.0,
+        "endY": 985.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t27",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3090.0,
+        "startY": 985.0,
+        "endX": 3050.0,
+        "endY": 1025.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t28",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3050.0,
+        "startY": 1025.0,
+        "endX": 2975.0,
+        "endY": 1025.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t29",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 2975.0,
+        "startY": 1025.0,
+        "endX": 2950.0,
+        "endY": 1000.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t30",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 2950.0,
+        "startY": 1000.0,
+        "endX": 2885.0,
+        "endY": 1000.0,
+        "layer": 2,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t31",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 2885.0,
+        "startY": 1000.0,
+        "endX": 2860.0,
+        "endY": 975.0,
+        "layer": 2,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t32",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 2860.0,
+        "startY": 975.0,
+        "endX": 2860.0,
+        "endY": 910.0,
+        "layer": 2,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t33",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 2860.0,
+        "startY": 910.0,
+        "endX": 2860.0,
+        "endY": 915.0,
+        "layer": 16,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t34",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 2860.0,
+        "startY": 915.0,
+        "endX": 2855.0,
+        "endY": 920.0,
+        "layer": 16,
+        "lineWidth": 7.0,
+        "net": "PWM_V_C"
+      }
+    },
+    {
+      "id": "r4t35",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3090.0,
+        "startY": 2270.0,
+        "endX": 3070.0,
+        "endY": 2290.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_W_A"
+      }
+    },
+    {
+      "id": "r4t36",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3070.0,
+        "startY": 2290.0,
+        "endX": 3070.0,
+        "endY": 2300.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_W_A"
+      }
+    },
+    {
+      "id": "r4t37",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3075.0,
+        "startY": 1530.0,
+        "endX": 3065.0,
+        "endY": 1530.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "r4t38",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3065.0,
+        "startY": 1530.0,
+        "endX": 3055.0,
+        "endY": 1540.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "r4t39",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3055.0,
+        "startY": 1540.0,
+        "endX": 3055.0,
+        "endY": 1545.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_W_B"
+      }
+    },
+    {
+      "id": "r4t40",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3090.0,
+        "startY": 760.0,
+        "endX": 3085.0,
+        "endY": 765.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_W_C"
+      }
+    },
+    {
+      "id": "r4t41",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3085.0,
+        "startY": 765.0,
+        "endX": 3085.0,
+        "endY": 770.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_W_C"
+      }
+    },
+    {
+      "id": "r4t42",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3085.0,
+        "startY": 770.0,
+        "endX": 3065.0,
+        "endY": 790.0,
+        "layer": 1,
+        "lineWidth": 7.0,
+        "net": "PWM_W_C"
+      }
+    },
+    {
+      "id": "r4t43",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3150.0,
+        "startY": 2260.0,
+        "endX": 3150.0,
+        "endY": 2275.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t44",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3150.0,
+        "startY": 2275.0,
+        "endX": 3155.0,
+        "endY": 2280.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t45",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3155.0,
+        "startY": 2280.0,
+        "endX": 3155.0,
+        "endY": 2310.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t46",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3155.0,
+        "startY": 2310.0,
+        "endX": 3165.0,
+        "endY": 2320.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t47",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3165.0,
+        "startY": 2320.0,
+        "endX": 3140.0,
+        "endY": 2320.0,
+        "layer": 16,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t48",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3140.0,
+        "startY": 2320.0,
+        "endX": 3115.0,
+        "endY": 2345.0,
+        "layer": 16,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t49",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3070.0,
+        "startY": 2260.0,
+        "endX": 3050.0,
+        "endY": 2280.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t50",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3110.0,
+        "startY": 2260.0,
+        "endX": 3110.0,
+        "endY": 2285.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t51",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3110.0,
+        "startY": 2285.0,
+        "endX": 3125.0,
+        "endY": 2300.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t52",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3210.0,
+        "startY": 2260.0,
+        "endX": 3200.0,
+        "endY": 2270.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t53",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3200.0,
+        "startY": 2270.0,
+        "endX": 3200.0,
+        "endY": 2280.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t54",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3200.0,
+        "startY": 2280.0,
+        "endX": 3190.0,
+        "endY": 2290.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t55",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3190.0,
+        "startY": 2290.0,
+        "endX": 3155.0,
+        "endY": 2290.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_A"
+      }
+    },
+    {
+      "id": "r4t56",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3110.0,
+        "startY": 1510.0,
+        "endX": 3070.0,
+        "endY": 1510.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "r4t57",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3150.0,
+        "startY": 1510.0,
+        "endX": 3145.0,
+        "endY": 1515.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "r4t58",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3145.0,
+        "startY": 1515.0,
+        "endX": 3145.0,
+        "endY": 1530.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "r4t59",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3145.0,
+        "startY": 1530.0,
+        "endX": 3100.0,
+        "endY": 1575.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "r4t60",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3210.0,
+        "startY": 1510.0,
+        "endX": 3200.0,
+        "endY": 1510.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "r4t61",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3200.0,
+        "startY": 1510.0,
+        "endX": 3175.0,
+        "endY": 1535.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "r4t62",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3175.0,
+        "startY": 1535.0,
+        "endX": 3150.0,
+        "endY": 1535.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "r4t63",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3150.0,
+        "startY": 1535.0,
+        "endX": 3145.0,
+        "endY": 1530.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_B"
+      }
+    },
+    {
+      "id": "r4t64",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3110.0,
+        "startY": 735.0,
+        "endX": 3110.0,
+        "endY": 785.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "r4t65",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3150.0,
+        "startY": 735.0,
+        "endX": 3150.0,
+        "endY": 765.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "r4t66",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3150.0,
+        "startY": 765.0,
+        "endX": 3140.0,
+        "endY": 775.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "r4t67",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3140.0,
+        "startY": 775.0,
+        "endX": 3110.0,
+        "endY": 775.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "r4t68",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3210.0,
+        "startY": 760.0,
+        "endX": 3195.0,
+        "endY": 760.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "r4t69",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3195.0,
+        "startY": 760.0,
+        "endX": 3180.0,
+        "endY": 775.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "r4t70",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3180.0,
+        "startY": 775.0,
+        "endX": 3160.0,
+        "endY": 775.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "r4t71",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3160.0,
+        "startY": 775.0,
+        "endX": 3150.0,
+        "endY": 765.0,
+        "layer": 1,
+        "lineWidth": 8.0,
+        "net": "AVDD_C"
+      }
+    },
+    {
+      "id": "r4t72",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3135.0,
+        "startY": 820.0,
+        "endX": 3135.0,
+        "endY": 805.0,
+        "layer": 16,
+        "lineWidth": 7.0,
+        "net": "HALL1_B"
+      }
+    },
+    {
+      "id": "r4t73",
+      "action": "pcb.line.create",
+      "payload": {
+        "startX": 3135.0,
+        "startY": 805.0,
+        "endX": 3185.0,
+        "endY": 755.0,
+        "layer": 16,
+        "lineWidth": 7.0,
+        "net": "HALL1_B"
+      }
+    }
+  ]
+}

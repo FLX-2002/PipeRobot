@@ -1,0 +1,4767 @@
+﻿{
+  "id": "req_4391",
+  "type": "response",
+  "version": "v1",
+  "windowId": "da7a9551-7c40-48a1-b6e4-0e15e6dbc3c8",
+  "createdAt": "2026-12-01T12:55:48.076251Z",
+  "ok": true,
+  "result": {
+    "components": [
+      {
+        "bbox": {
+          "maxX": 315.5,
+          "maxY": 810.5,
+          "minX": 224.5,
+          "minY": 79.5
+        },
+        "componentType": "part",
+        "designator": "U1",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE2",
+            "pinNumber": "1",
+            "primitiveId": "75e685cf46c7b9d5-e5",
+            "rotation": 180,
+            "x": 215,
+            "y": 800
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE3",
+            "pinNumber": "2",
+            "primitiveId": "75e685cf46c7b9d5-e9",
+            "rotation": 180,
+            "x": 215,
+            "y": 790
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE4",
+            "pinNumber": "3",
+            "primitiveId": "75e685cf46c7b9d5-e13",
+            "rotation": 180,
+            "x": 215,
+            "y": 780
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE5",
+            "pinNumber": "4",
+            "primitiveId": "75e685cf46c7b9d5-e17",
+            "rotation": 180,
+            "x": 215,
+            "y": 770
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE6",
+            "pinNumber": "5",
+            "primitiveId": "75e685cf46c7b9d5-e21",
+            "rotation": 180,
+            "x": 215,
+            "y": 760
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VBAT",
+            "pinNumber": "6",
+            "primitiveId": "75e685cf46c7b9d5-e25",
+            "rotation": 180,
+            "x": 215,
+            "y": 750
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PC13",
+            "pinNumber": "7",
+            "primitiveId": "75e685cf46c7b9d5-e29",
+            "rotation": 180,
+            "x": 215,
+            "y": 740
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PC14",
+            "pinNumber": "8",
+            "primitiveId": "75e685cf46c7b9d5-e33",
+            "rotation": 180,
+            "x": 215,
+            "y": 730
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PC15",
+            "pinNumber": "9",
+            "primitiveId": "75e685cf46c7b9d5-e37",
+            "rotation": 180,
+            "x": 215,
+            "y": 720
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF0",
+            "pinNumber": "10",
+            "primitiveId": "75e685cf46c7b9d5-e41",
+            "rotation": 180,
+            "x": 215,
+            "y": 710
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF1",
+            "pinNumber": "11",
+            "primitiveId": "75e685cf46c7b9d5-e45",
+            "rotation": 180,
+            "x": 215,
+            "y": 700
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF2",
+            "pinNumber": "12",
+            "primitiveId": "75e685cf46c7b9d5-e49",
+            "rotation": 180,
+            "x": 215,
+            "y": 690
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF3",
+            "pinNumber": "13",
+            "primitiveId": "75e685cf46c7b9d5-e53",
+            "rotation": 180,
+            "x": 215,
+            "y": 680
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF4",
+            "pinNumber": "14",
+            "primitiveId": "75e685cf46c7b9d5-e57",
+            "rotation": 180,
+            "x": 215,
+            "y": 670
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PF5",
+            "pinNumber": "15",
+            "primitiveId": "75e685cf46c7b9d5-e61",
+            "rotation": 180,
+            "x": 215,
+            "y": 660
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "16",
+            "primitiveId": "75e685cf46c7b9d5-e65",
+            "rotation": 180,
+            "x": 215,
+            "y": 650
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "17",
+            "primitiveId": "75e685cf46c7b9d5-e69",
+            "rotation": 180,
+            "x": 215,
+            "y": 640
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF6",
+            "pinNumber": "18",
+            "primitiveId": "75e685cf46c7b9d5-e73",
+            "rotation": 180,
+            "x": 215,
+            "y": 630
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF7",
+            "pinNumber": "19",
+            "primitiveId": "75e685cf46c7b9d5-e77",
+            "rotation": 180,
+            "x": 215,
+            "y": 620
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF8",
+            "pinNumber": "20",
+            "primitiveId": "75e685cf46c7b9d5-e81",
+            "rotation": 180,
+            "x": 215,
+            "y": 610
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF9",
+            "pinNumber": "21",
+            "primitiveId": "75e685cf46c7b9d5-e85",
+            "rotation": 180,
+            "x": 215,
+            "y": 600
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF10",
+            "pinNumber": "22",
+            "primitiveId": "75e685cf46c7b9d5-e89",
+            "rotation": 180,
+            "x": 215,
+            "y": 590
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PH0",
+            "pinNumber": "23",
+            "primitiveId": "75e685cf46c7b9d5-e93",
+            "rotation": 180,
+            "x": 215,
+            "y": 580
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PH1",
+            "pinNumber": "24",
+            "primitiveId": "75e685cf46c7b9d5-e97",
+            "rotation": 180,
+            "x": 215,
+            "y": 570
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "NRST",
+            "pinNumber": "25",
+            "primitiveId": "75e685cf46c7b9d5-e101",
+            "rotation": 180,
+            "x": 215,
+            "y": 560
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC0",
+            "pinNumber": "26",
+            "primitiveId": "75e685cf46c7b9d5-e105",
+            "rotation": 180,
+            "x": 215,
+            "y": 550
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC1",
+            "pinNumber": "27",
+            "primitiveId": "75e685cf46c7b9d5-e109",
+            "rotation": 180,
+            "x": 215,
+            "y": 540
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC2",
+            "pinNumber": "28",
+            "primitiveId": "75e685cf46c7b9d5-e113",
+            "rotation": 180,
+            "x": 215,
+            "y": 530
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC3",
+            "pinNumber": "29",
+            "primitiveId": "75e685cf46c7b9d5-e117",
+            "rotation": 180,
+            "x": 215,
+            "y": 520
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "30",
+            "primitiveId": "75e685cf46c7b9d5-e121",
+            "rotation": 180,
+            "x": 215,
+            "y": 510
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSSA",
+            "pinNumber": "31",
+            "primitiveId": "75e685cf46c7b9d5-e125",
+            "rotation": 180,
+            "x": 215,
+            "y": 500
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VREF+",
+            "pinNumber": "32",
+            "primitiveId": "75e685cf46c7b9d5-e129",
+            "rotation": 180,
+            "x": 215,
+            "y": 490
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDDA",
+            "pinNumber": "33",
+            "primitiveId": "75e685cf46c7b9d5-e133",
+            "rotation": 180,
+            "x": 215,
+            "y": 480
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA0",
+            "pinNumber": "34",
+            "primitiveId": "75e685cf46c7b9d5-e137",
+            "rotation": 180,
+            "x": 215,
+            "y": 470
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA1",
+            "pinNumber": "35",
+            "primitiveId": "75e685cf46c7b9d5-e141",
+            "rotation": 180,
+            "x": 215,
+            "y": 460
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA2",
+            "pinNumber": "36",
+            "primitiveId": "75e685cf46c7b9d5-e145",
+            "rotation": 180,
+            "x": 215,
+            "y": 450
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA3",
+            "pinNumber": "37",
+            "primitiveId": "75e685cf46c7b9d5-e149",
+            "rotation": 180,
+            "x": 215,
+            "y": 440
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "38",
+            "primitiveId": "75e685cf46c7b9d5-e153",
+            "rotation": 180,
+            "x": 215,
+            "y": 430
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "39",
+            "primitiveId": "75e685cf46c7b9d5-e157",
+            "rotation": 180,
+            "x": 215,
+            "y": 420
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PA4",
+            "pinNumber": "40",
+            "primitiveId": "75e685cf46c7b9d5-e161",
+            "rotation": 180,
+            "x": 215,
+            "y": 410
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA5",
+            "pinNumber": "41",
+            "primitiveId": "75e685cf46c7b9d5-e165",
+            "rotation": 180,
+            "x": 215,
+            "y": 400
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA6",
+            "pinNumber": "42",
+            "primitiveId": "75e685cf46c7b9d5-e169",
+            "rotation": 180,
+            "x": 215,
+            "y": 390
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA7",
+            "pinNumber": "43",
+            "primitiveId": "75e685cf46c7b9d5-e173",
+            "rotation": 180,
+            "x": 215,
+            "y": 380
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC4",
+            "pinNumber": "44",
+            "primitiveId": "75e685cf46c7b9d5-e177",
+            "rotation": 180,
+            "x": 215,
+            "y": 370
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC5",
+            "pinNumber": "45",
+            "primitiveId": "75e685cf46c7b9d5-e181",
+            "rotation": 180,
+            "x": 215,
+            "y": 360
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB0",
+            "pinNumber": "46",
+            "primitiveId": "75e685cf46c7b9d5-e185",
+            "rotation": 180,
+            "x": 215,
+            "y": 350
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB1",
+            "pinNumber": "47",
+            "primitiveId": "75e685cf46c7b9d5-e189",
+            "rotation": 180,
+            "x": 215,
+            "y": 340
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB2",
+            "pinNumber": "48",
+            "primitiveId": "75e685cf46c7b9d5-e193",
+            "rotation": 180,
+            "x": 215,
+            "y": 330
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF11",
+            "pinNumber": "49",
+            "primitiveId": "75e685cf46c7b9d5-e197",
+            "rotation": 180,
+            "x": 215,
+            "y": 320
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF12",
+            "pinNumber": "50",
+            "primitiveId": "75e685cf46c7b9d5-e201",
+            "rotation": 180,
+            "x": 215,
+            "y": 310
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "51",
+            "primitiveId": "75e685cf46c7b9d5-e205",
+            "rotation": 180,
+            "x": 215,
+            "y": 300
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "52",
+            "primitiveId": "75e685cf46c7b9d5-e209",
+            "rotation": 180,
+            "x": 215,
+            "y": 290
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF13",
+            "pinNumber": "53",
+            "primitiveId": "75e685cf46c7b9d5-e213",
+            "rotation": 180,
+            "x": 215,
+            "y": 280
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF14",
+            "pinNumber": "54",
+            "primitiveId": "75e685cf46c7b9d5-e217",
+            "rotation": 180,
+            "x": 215,
+            "y": 270
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PF15",
+            "pinNumber": "55",
+            "primitiveId": "75e685cf46c7b9d5-e221",
+            "rotation": 180,
+            "x": 215,
+            "y": 260
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG0",
+            "pinNumber": "56",
+            "primitiveId": "75e685cf46c7b9d5-e225",
+            "rotation": 180,
+            "x": 215,
+            "y": 250
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG1",
+            "pinNumber": "57",
+            "primitiveId": "75e685cf46c7b9d5-e229",
+            "rotation": 180,
+            "x": 215,
+            "y": 240
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE7",
+            "pinNumber": "58",
+            "primitiveId": "75e685cf46c7b9d5-e233",
+            "rotation": 180,
+            "x": 215,
+            "y": 230
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE8",
+            "pinNumber": "59",
+            "primitiveId": "75e685cf46c7b9d5-e237",
+            "rotation": 180,
+            "x": 215,
+            "y": 220
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE9",
+            "pinNumber": "60",
+            "primitiveId": "75e685cf46c7b9d5-e241",
+            "rotation": 180,
+            "x": 215,
+            "y": 210
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "61",
+            "primitiveId": "75e685cf46c7b9d5-e245",
+            "rotation": 180,
+            "x": 215,
+            "y": 200
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "62",
+            "primitiveId": "75e685cf46c7b9d5-e249",
+            "rotation": 180,
+            "x": 215,
+            "y": 190
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE10",
+            "pinNumber": "63",
+            "primitiveId": "75e685cf46c7b9d5-e253",
+            "rotation": 180,
+            "x": 215,
+            "y": 180
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE11",
+            "pinNumber": "64",
+            "primitiveId": "75e685cf46c7b9d5-e257",
+            "rotation": 180,
+            "x": 215,
+            "y": 170
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE12",
+            "pinNumber": "65",
+            "primitiveId": "75e685cf46c7b9d5-e261",
+            "rotation": 180,
+            "x": 215,
+            "y": 160
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE13",
+            "pinNumber": "66",
+            "primitiveId": "75e685cf46c7b9d5-e265",
+            "rotation": 180,
+            "x": 215,
+            "y": 150
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE14",
+            "pinNumber": "67",
+            "primitiveId": "75e685cf46c7b9d5-e269",
+            "rotation": 180,
+            "x": 215,
+            "y": 140
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PE15",
+            "pinNumber": "68",
+            "primitiveId": "75e685cf46c7b9d5-e273",
+            "rotation": 180,
+            "x": 215,
+            "y": 130
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB10",
+            "pinNumber": "69",
+            "primitiveId": "75e685cf46c7b9d5-e277",
+            "rotation": 180,
+            "x": 215,
+            "y": 120
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB11",
+            "pinNumber": "70",
+            "primitiveId": "75e685cf46c7b9d5-e281",
+            "rotation": 180,
+            "x": 215,
+            "y": 110
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VCAP_1",
+            "pinNumber": "71",
+            "primitiveId": "75e685cf46c7b9d5-e285",
+            "rotation": 180,
+            "x": 215,
+            "y": 100
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "72",
+            "primitiveId": "75e685cf46c7b9d5-e289",
+            "rotation": 180,
+            "x": 215,
+            "y": 90
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB12",
+            "pinNumber": "73",
+            "primitiveId": "75e685cf46c7b9d5-e293",
+            "rotation": 0,
+            "x": 325,
+            "y": 90
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB13",
+            "pinNumber": "74",
+            "primitiveId": "75e685cf46c7b9d5-e297",
+            "rotation": 0,
+            "x": 325,
+            "y": 100
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB14",
+            "pinNumber": "75",
+            "primitiveId": "75e685cf46c7b9d5-e301",
+            "rotation": 0,
+            "x": 325,
+            "y": 110
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB15",
+            "pinNumber": "76",
+            "primitiveId": "75e685cf46c7b9d5-e305",
+            "rotation": 0,
+            "x": 325,
+            "y": 120
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD8",
+            "pinNumber": "77",
+            "primitiveId": "75e685cf46c7b9d5-e309",
+            "rotation": 0,
+            "x": 325,
+            "y": 130
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD9",
+            "pinNumber": "78",
+            "primitiveId": "75e685cf46c7b9d5-e313",
+            "rotation": 0,
+            "x": 325,
+            "y": 140
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD10",
+            "pinNumber": "79",
+            "primitiveId": "75e685cf46c7b9d5-e317",
+            "rotation": 0,
+            "x": 325,
+            "y": 150
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD11",
+            "pinNumber": "80",
+            "primitiveId": "75e685cf46c7b9d5-e321",
+            "rotation": 0,
+            "x": 325,
+            "y": 160
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD12",
+            "pinNumber": "81",
+            "primitiveId": "75e685cf46c7b9d5-e325",
+            "rotation": 0,
+            "x": 325,
+            "y": 170
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD13",
+            "pinNumber": "82",
+            "primitiveId": "75e685cf46c7b9d5-e329",
+            "rotation": 0,
+            "x": 325,
+            "y": 180
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "83",
+            "primitiveId": "75e685cf46c7b9d5-e333",
+            "rotation": 0,
+            "x": 325,
+            "y": 190
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "84",
+            "primitiveId": "75e685cf46c7b9d5-e337",
+            "rotation": 0,
+            "x": 325,
+            "y": 200
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD14",
+            "pinNumber": "85",
+            "primitiveId": "75e685cf46c7b9d5-e341",
+            "rotation": 0,
+            "x": 325,
+            "y": 210
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD15",
+            "pinNumber": "86",
+            "primitiveId": "75e685cf46c7b9d5-e345",
+            "rotation": 0,
+            "x": 325,
+            "y": 220
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG2",
+            "pinNumber": "87",
+            "primitiveId": "75e685cf46c7b9d5-e349",
+            "rotation": 0,
+            "x": 325,
+            "y": 230
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG3",
+            "pinNumber": "88",
+            "primitiveId": "75e685cf46c7b9d5-e353",
+            "rotation": 0,
+            "x": 325,
+            "y": 240
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG4",
+            "pinNumber": "89",
+            "primitiveId": "75e685cf46c7b9d5-e357",
+            "rotation": 0,
+            "x": 325,
+            "y": 250
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG5",
+            "pinNumber": "90",
+            "primitiveId": "75e685cf46c7b9d5-e361",
+            "rotation": 0,
+            "x": 325,
+            "y": 260
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG6",
+            "pinNumber": "91",
+            "primitiveId": "75e685cf46c7b9d5-e365",
+            "rotation": 0,
+            "x": 325,
+            "y": 270
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG7",
+            "pinNumber": "92",
+            "primitiveId": "75e685cf46c7b9d5-e369",
+            "rotation": 0,
+            "x": 325,
+            "y": 280
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG8",
+            "pinNumber": "93",
+            "primitiveId": "75e685cf46c7b9d5-e373",
+            "rotation": 0,
+            "x": 325,
+            "y": 290
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "94",
+            "primitiveId": "75e685cf46c7b9d5-e377",
+            "rotation": 0,
+            "x": 325,
+            "y": 300
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "95",
+            "primitiveId": "75e685cf46c7b9d5-e381",
+            "rotation": 0,
+            "x": 325,
+            "y": 310
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC6",
+            "pinNumber": "96",
+            "primitiveId": "75e685cf46c7b9d5-e385",
+            "rotation": 0,
+            "x": 325,
+            "y": 320
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC7",
+            "pinNumber": "97",
+            "primitiveId": "75e685cf46c7b9d5-e389",
+            "rotation": 0,
+            "x": 325,
+            "y": 330
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PC8",
+            "pinNumber": "98",
+            "primitiveId": "75e685cf46c7b9d5-e393",
+            "rotation": 0,
+            "x": 325,
+            "y": 340
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PC9",
+            "pinNumber": "99",
+            "primitiveId": "75e685cf46c7b9d5-e397",
+            "rotation": 0,
+            "x": 325,
+            "y": 350
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA8",
+            "pinNumber": "100",
+            "primitiveId": "75e685cf46c7b9d5-e401",
+            "rotation": 0,
+            "x": 325,
+            "y": 360
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA9",
+            "pinNumber": "101",
+            "primitiveId": "75e685cf46c7b9d5-e405",
+            "rotation": 0,
+            "x": 325,
+            "y": 370
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA10",
+            "pinNumber": "102",
+            "primitiveId": "75e685cf46c7b9d5-e409",
+            "rotation": 0,
+            "x": 325,
+            "y": 380
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PA11",
+            "pinNumber": "103",
+            "primitiveId": "75e685cf46c7b9d5-e413",
+            "rotation": 0,
+            "x": 325,
+            "y": 390
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PA12",
+            "pinNumber": "104",
+            "primitiveId": "75e685cf46c7b9d5-e417",
+            "rotation": 0,
+            "x": 325,
+            "y": 400
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA13",
+            "pinNumber": "105",
+            "primitiveId": "75e685cf46c7b9d5-e421",
+            "rotation": 0,
+            "x": 325,
+            "y": 410
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VCAP_2",
+            "pinNumber": "106",
+            "primitiveId": "75e685cf46c7b9d5-e425",
+            "rotation": 0,
+            "x": 325,
+            "y": 420
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "107",
+            "primitiveId": "75e685cf46c7b9d5-e429",
+            "rotation": 0,
+            "x": 325,
+            "y": 430
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "108",
+            "primitiveId": "75e685cf46c7b9d5-e433",
+            "rotation": 0,
+            "x": 325,
+            "y": 440
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PA14",
+            "pinNumber": "109",
+            "primitiveId": "75e685cf46c7b9d5-e437",
+            "rotation": 0,
+            "x": 325,
+            "y": 450
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PA15",
+            "pinNumber": "110",
+            "primitiveId": "75e685cf46c7b9d5-e441",
+            "rotation": 0,
+            "x": 325,
+            "y": 460
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PC10",
+            "pinNumber": "111",
+            "primitiveId": "75e685cf46c7b9d5-e445",
+            "rotation": 0,
+            "x": 325,
+            "y": 470
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PC11",
+            "pinNumber": "112",
+            "primitiveId": "75e685cf46c7b9d5-e449",
+            "rotation": 0,
+            "x": 325,
+            "y": 480
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PC12",
+            "pinNumber": "113",
+            "primitiveId": "75e685cf46c7b9d5-e453",
+            "rotation": 0,
+            "x": 325,
+            "y": 490
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD0",
+            "pinNumber": "114",
+            "primitiveId": "75e685cf46c7b9d5-e457",
+            "rotation": 0,
+            "x": 325,
+            "y": 500
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PD1",
+            "pinNumber": "115",
+            "primitiveId": "75e685cf46c7b9d5-e461",
+            "rotation": 0,
+            "x": 325,
+            "y": 510
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD2",
+            "pinNumber": "116",
+            "primitiveId": "75e685cf46c7b9d5-e465",
+            "rotation": 0,
+            "x": 325,
+            "y": 520
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD3",
+            "pinNumber": "117",
+            "primitiveId": "75e685cf46c7b9d5-e469",
+            "rotation": 0,
+            "x": 325,
+            "y": 530
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD4",
+            "pinNumber": "118",
+            "primitiveId": "75e685cf46c7b9d5-e473",
+            "rotation": 0,
+            "x": 325,
+            "y": 540
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD5",
+            "pinNumber": "119",
+            "primitiveId": "75e685cf46c7b9d5-e477",
+            "rotation": 0,
+            "x": 325,
+            "y": 550
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "120",
+            "primitiveId": "75e685cf46c7b9d5-e481",
+            "rotation": 0,
+            "x": 325,
+            "y": 560
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "121",
+            "primitiveId": "75e685cf46c7b9d5-e485",
+            "rotation": 0,
+            "x": 325,
+            "y": 570
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD6",
+            "pinNumber": "122",
+            "primitiveId": "75e685cf46c7b9d5-e489",
+            "rotation": 0,
+            "x": 325,
+            "y": 580
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PD7",
+            "pinNumber": "123",
+            "primitiveId": "75e685cf46c7b9d5-e493",
+            "rotation": 0,
+            "x": 325,
+            "y": 590
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG9",
+            "pinNumber": "124",
+            "primitiveId": "75e685cf46c7b9d5-e497",
+            "rotation": 0,
+            "x": 325,
+            "y": 600
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG10",
+            "pinNumber": "125",
+            "primitiveId": "75e685cf46c7b9d5-e501",
+            "rotation": 0,
+            "x": 325,
+            "y": 610
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG11",
+            "pinNumber": "126",
+            "primitiveId": "75e685cf46c7b9d5-e505",
+            "rotation": 0,
+            "x": 325,
+            "y": 620
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG12",
+            "pinNumber": "127",
+            "primitiveId": "75e685cf46c7b9d5-e509",
+            "rotation": 0,
+            "x": 325,
+            "y": 630
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG13",
+            "pinNumber": "128",
+            "primitiveId": "75e685cf46c7b9d5-e513",
+            "rotation": 0,
+            "x": 325,
+            "y": 640
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PG14",
+            "pinNumber": "129",
+            "primitiveId": "75e685cf46c7b9d5-e517",
+            "rotation": 0,
+            "x": 325,
+            "y": 650
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VSS",
+            "pinNumber": "130",
+            "primitiveId": "75e685cf46c7b9d5-e521",
+            "rotation": 0,
+            "x": 325,
+            "y": 660
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "131",
+            "primitiveId": "75e685cf46c7b9d5-e525",
+            "rotation": 0,
+            "x": 325,
+            "y": 670
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PG15",
+            "pinNumber": "132",
+            "primitiveId": "75e685cf46c7b9d5-e529",
+            "rotation": 0,
+            "x": 325,
+            "y": 680
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB3",
+            "pinNumber": "133",
+            "primitiveId": "75e685cf46c7b9d5-e533",
+            "rotation": 0,
+            "x": 325,
+            "y": 690
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB4",
+            "pinNumber": "134",
+            "primitiveId": "75e685cf46c7b9d5-e537",
+            "rotation": 0,
+            "x": 325,
+            "y": 700
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB5",
+            "pinNumber": "135",
+            "primitiveId": "75e685cf46c7b9d5-e541",
+            "rotation": 0,
+            "x": 325,
+            "y": 710
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB6",
+            "pinNumber": "136",
+            "primitiveId": "75e685cf46c7b9d5-e545",
+            "rotation": 0,
+            "x": 325,
+            "y": 720
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB7",
+            "pinNumber": "137",
+            "primitiveId": "75e685cf46c7b9d5-e549",
+            "rotation": 0,
+            "x": 325,
+            "y": 730
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "BOOT0",
+            "pinNumber": "138",
+            "primitiveId": "75e685cf46c7b9d5-e553",
+            "rotation": 0,
+            "x": 325,
+            "y": 740
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PB8",
+            "pinNumber": "139",
+            "primitiveId": "75e685cf46c7b9d5-e557",
+            "rotation": 0,
+            "x": 325,
+            "y": 750
+          },
+          {
+            "net": null,
+            "noConnected": true,
+            "otherProperty": {},
+            "pinName": "PB9",
+            "pinNumber": "140",
+            "primitiveId": "75e685cf46c7b9d5-e561",
+            "rotation": 0,
+            "x": 325,
+            "y": 760
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE0",
+            "pinNumber": "141",
+            "primitiveId": "75e685cf46c7b9d5-e565",
+            "rotation": 0,
+            "x": 325,
+            "y": 770
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PE1",
+            "pinNumber": "142",
+            "primitiveId": "75e685cf46c7b9d5-e569",
+            "rotation": 0,
+            "x": 325,
+            "y": 780
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "PDR_ON",
+            "pinNumber": "143",
+            "primitiveId": "75e685cf46c7b9d5-e573",
+            "rotation": 0,
+            "x": 325,
+            "y": 790
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "VDD",
+            "pinNumber": "144",
+            "primitiveId": "75e685cf46c7b9d5-e577",
+            "rotation": 0,
+            "x": 325,
+            "y": 800
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "75e685cf46c7b9d5"
+      },
+      {
+        "bbox": {
+          "maxX": 600.5,
+          "maxY": 760.5,
+          "minX": 559.5,
+          "minY": 719.5
+        },
+        "componentType": "part",
+        "designator": "Y1",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "b7abcff1c04a7e52-e3",
+            "rotation": 180,
+            "x": 550,
+            "y": 730
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "b7abcff1c04a7e52-e7",
+            "rotation": 0,
+            "x": 610,
+            "y": 750
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "GND",
+            "pinNumber": "4",
+            "primitiveId": "b7abcff1c04a7e52-e11",
+            "rotation": 180,
+            "x": 550,
+            "y": 750
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "GND",
+            "pinNumber": "2",
+            "primitiveId": "b7abcff1c04a7e52-e15",
+            "rotation": 0,
+            "x": 610,
+            "y": 730
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "b7abcff1c04a7e52"
+      },
+      {
+        "bbox": {
+          "maxX": 548.5,
+          "maxY": 635.4999999999999,
+          "minX": 531.5,
+          "minY": 624.4999999999999
+        },
+        "componentType": "part",
+        "designator": "C1",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "4628611954a66fcf-e5",
+            "rotation": 90,
+            "x": 540,
+            "y": 644.9999999999999
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "4628611954a66fcf-e9",
+            "rotation": 270,
+            "x": 540,
+            "y": 614.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4628611954a66fcf"
+      },
+      {
+        "bbox": {
+          "maxX": 648.5,
+          "maxY": 635.4999999999999,
+          "minX": 631.5,
+          "minY": 624.4999999999999
+        },
+        "componentType": "part",
+        "designator": "C2",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "fb771169d55825eb-e5",
+            "rotation": 90,
+            "x": 640,
+            "y": 644.9999999999999
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "fb771169d55825eb-e9",
+            "rotation": 270,
+            "x": 640,
+            "y": 614.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "fb771169d55825eb"
+      },
+      {
+        "bbox": {
+          "maxX": 630.5,
+          "maxY": 517.5,
+          "minX": 589.5,
+          "minY": 507.5
+        },
+        "componentType": "part",
+        "designator": "SW1",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "028f3bb75916f4cb-e3",
+            "rotation": 0,
+            "x": 640,
+            "y": 510
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "028f3bb75916f4cb-e7",
+            "rotation": 180,
+            "x": 580,
+            "y": 510
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "028f3bb75916f4cb"
+      },
+      {
+        "bbox": {
+          "maxX": 524.5,
+          "maxY": 520.4999999999999,
+          "minX": 515.5,
+          "minY": 499.4999999999999
+        },
+        "componentType": "part",
+        "designator": "R1",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "02a8d7603dc953bb-e3",
+            "rotation": 270,
+            "x": 520,
+            "y": 489.9999999999999
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "02a8d7603dc953bb-e7",
+            "rotation": 90,
+            "x": 520,
+            "y": 529.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "02a8d7603dc953bb"
+      },
+      {
+        "bbox": {
+          "maxX": 1044.5,
+          "maxY": 700.5,
+          "minX": 1035.5,
+          "minY": 679.5
+        },
+        "componentType": "part",
+        "designator": "R2",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "f8528415b5713b2e-e3",
+            "rotation": 270,
+            "x": 1040,
+            "y": 670
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "f8528415b5713b2e-e7",
+            "rotation": 90,
+            "x": 1040,
+            "y": 710
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "f8528415b5713b2e"
+      },
+      {
+        "bbox": {
+          "maxX": 708.5,
+          "maxY": 520.4999999999999,
+          "minX": 691.5,
+          "minY": 499.4999999999999
+        },
+        "componentType": "part",
+        "designator": "C3",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "4db32cd1def6c677-e1",
+            "rotation": 90,
+            "x": 700,
+            "y": 529.9999999999999
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "4db32cd1def6c677-e7",
+            "rotation": 270,
+            "x": 700,
+            "y": 489.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "4db32cd1def6c677"
+      },
+      {
+        "bbox": {
+          "maxX": 648.5,
+          "maxY": 290.5,
+          "minX": 631.5,
+          "minY": 269.5
+        },
+        "componentType": "part",
+        "designator": "C15",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "21807dea4585f73b-e1",
+            "rotation": 90,
+            "x": 640,
+            "y": 300
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "21807dea4585f73b-e7",
+            "rotation": 270,
+            "x": 640,
+            "y": 260
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "21807dea4585f73b"
+      },
+      {
+        "bbox": {
+          "maxX": 808.5,
+          "maxY": 450.4999999999999,
+          "minX": 791.5,
+          "minY": 429.4999999999999
+        },
+        "componentType": "part",
+        "designator": "C6",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "114c6c74a70689d9-e1",
+            "rotation": 90,
+            "x": 800,
+            "y": 459.9999999999999
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "114c6c74a70689d9-e7",
+            "rotation": 270,
+            "x": 800,
+            "y": 419.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "114c6c74a70689d9"
+      },
+      {
+        "bbox": {
+          "maxX": 888.5,
+          "maxY": 450.4999999999999,
+          "minX": 871.5,
+          "minY": 429.4999999999999
+        },
+        "componentType": "part",
+        "designator": "C7",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "c840b37b9c7dbdbe-e1",
+            "rotation": 90,
+            "x": 880,
+            "y": 459.9999999999999
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "c840b37b9c7dbdbe-e7",
+            "rotation": 270,
+            "x": 880,
+            "y": 419.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c840b37b9c7dbdbe"
+      },
+      {
+        "bbox": {
+          "maxX": 968.5,
+          "maxY": 450.4999999999999,
+          "minX": 951.5,
+          "minY": 429.4999999999999
+        },
+        "componentType": "part",
+        "designator": "C8",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "ae2b187bc634e71d-e1",
+            "rotation": 90,
+            "x": 960,
+            "y": 459.9999999999999
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "ae2b187bc634e71d-e7",
+            "rotation": 270,
+            "x": 960,
+            "y": 419.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ae2b187bc634e71d"
+      },
+      {
+        "bbox": {
+          "maxX": 1048.5,
+          "maxY": 450.5,
+          "minX": 1031.5,
+          "minY": 429.5
+        },
+        "componentType": "part",
+        "designator": "C9",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "20af81e5c8c6c704-e1",
+            "rotation": 90,
+            "x": 1040,
+            "y": 460
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "20af81e5c8c6c704-e7",
+            "rotation": 270,
+            "x": 1040,
+            "y": 420
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "20af81e5c8c6c704"
+      },
+      {
+        "bbox": {
+          "maxX": 1118.5,
+          "maxY": 450.5,
+          "minX": 1101.5,
+          "minY": 429.5
+        },
+        "componentType": "part",
+        "designator": "C10",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "3ccf87a68e299a39-e1",
+            "rotation": 90,
+            "x": 1110,
+            "y": 460
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "3ccf87a68e299a39-e7",
+            "rotation": 270,
+            "x": 1110,
+            "y": 420
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "3ccf87a68e299a39"
+      },
+      {
+        "bbox": {
+          "maxX": 808.5,
+          "maxY": 310.5,
+          "minX": 791.5,
+          "minY": 289.5
+        },
+        "componentType": "part",
+        "designator": "C11",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "fddf8b4b5f487c10-e1",
+            "rotation": 90,
+            "x": 800,
+            "y": 320
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "fddf8b4b5f487c10-e7",
+            "rotation": 270,
+            "x": 800,
+            "y": 280
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "fddf8b4b5f487c10"
+      },
+      {
+        "bbox": {
+          "maxX": 888.5,
+          "maxY": 310.5,
+          "minX": 871.5,
+          "minY": 289.5
+        },
+        "componentType": "part",
+        "designator": "C12",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "14e6a13be7b4cac1-e1",
+            "rotation": 90,
+            "x": 880,
+            "y": 320
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "14e6a13be7b4cac1-e7",
+            "rotation": 270,
+            "x": 880,
+            "y": 280
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "14e6a13be7b4cac1"
+      },
+      {
+        "bbox": {
+          "maxX": 968.5,
+          "maxY": 310.5,
+          "minX": 951.5,
+          "minY": 289.5
+        },
+        "componentType": "part",
+        "designator": "C13",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "8ce93e3135180ae4-e1",
+            "rotation": 90,
+            "x": 960,
+            "y": 320
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "8ce93e3135180ae4-e7",
+            "rotation": 270,
+            "x": 960,
+            "y": 280
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "8ce93e3135180ae4"
+      },
+      {
+        "bbox": {
+          "maxX": 567.16408,
+          "maxY": 284.8329,
+          "minX": 532.61789,
+          "minY": 279.55468
+        },
+        "componentType": "part",
+        "designator": "FB1",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "8fb61d928daf4335-e3",
+            "rotation": 0,
+            "x": 570,
+            "y": 280
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "8fb61d928daf4335-e7",
+            "rotation": 180,
+            "x": 530,
+            "y": 280
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "8fb61d928daf4335"
+      },
+      {
+        "bbox": {
+          "maxX": 728.5,
+          "maxY": 290.5,
+          "minX": 711.5,
+          "minY": 269.5
+        },
+        "componentType": "part",
+        "designator": "C16",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "9fc9cdbd7c4cd917-e4",
+            "rotation": 270,
+            "x": 720,
+            "y": 260
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "9fc9cdbd7c4cd917-e10",
+            "rotation": 90,
+            "x": 720,
+            "y": 300
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9fc9cdbd7c4cd917"
+      },
+      {
+        "bbox": {
+          "maxX": 548.5,
+          "maxY": 395.5,
+          "minX": 531.5,
+          "minY": 384.5
+        },
+        "componentType": "part",
+        "designator": "C4",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "ffcf3acc7bb32ecb-e5",
+            "rotation": 90,
+            "x": 540,
+            "y": 405
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "ffcf3acc7bb32ecb-e9",
+            "rotation": 270,
+            "x": 540,
+            "y": 375
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ffcf3acc7bb32ecb"
+      },
+      {
+        "bbox": {
+          "maxX": 648.5,
+          "maxY": 395.4999999999999,
+          "minX": 631.5,
+          "minY": 384.4999999999999
+        },
+        "componentType": "part",
+        "designator": "C5",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "27537bb19d4fc25c-e5",
+            "rotation": 90,
+            "x": 640,
+            "y": 404.9999999999999
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "27537bb19d4fc25c-e9",
+            "rotation": 270,
+            "x": 640,
+            "y": 374.9999999999999
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "27537bb19d4fc25c"
+      },
+      {
+        "bbox": {
+          "maxX": 810.5,
+          "maxY": 715.5,
+          "minX": 789.5,
+          "minY": 664.5
+        },
+        "componentType": "part",
+        "designator": "J2",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "c963a614920d50c2-e5",
+            "rotation": 180,
+            "x": 780,
+            "y": 705
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "c963a614920d50c2-e9",
+            "rotation": 180,
+            "x": 780,
+            "y": 695
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "3",
+            "pinNumber": "3",
+            "primitiveId": "c963a614920d50c2-e13",
+            "rotation": 180,
+            "x": 780,
+            "y": 685
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "4",
+            "pinNumber": "4",
+            "primitiveId": "c963a614920d50c2-e17",
+            "rotation": 180,
+            "x": 780,
+            "y": 675
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "c963a614920d50c2"
+      },
+      {
+        "bbox": {
+          "maxX": 940.5,
+          "maxY": 705.5,
+          "minX": 919.5,
+          "minY": 674.5
+        },
+        "componentType": "part",
+        "designator": "J1",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "57b7f1b81efadc09-e5",
+            "rotation": 180,
+            "x": 910,
+            "y": 695
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "57b7f1b81efadc09-e9",
+            "rotation": 180,
+            "x": 910,
+            "y": 685
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "57b7f1b81efadc09"
+      },
+      {
+        "bbox": {
+          "maxX": 830.5,
+          "maxY": 614.5,
+          "minX": 809.5,
+          "minY": 605.5
+        },
+        "componentType": "part",
+        "designator": "R3",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "99e30c53ae2e3635-e3",
+            "rotation": 0,
+            "x": 840,
+            "y": 610
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "99e30c53ae2e3635-e7",
+            "rotation": 180,
+            "x": 800,
+            "y": 610
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "99e30c53ae2e3635"
+      },
+      {
+        "bbox": {
+          "maxX": 830.5,
+          "maxY": 544.5,
+          "minX": 809.5,
+          "minY": 535.5
+        },
+        "componentType": "part",
+        "designator": "R4",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "9d4338457c7e8550-e3",
+            "rotation": 0,
+            "x": 840,
+            "y": 540
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "9d4338457c7e8550-e7",
+            "rotation": 180,
+            "x": 800,
+            "y": 540
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "9d4338457c7e8550"
+      },
+      {
+        "bbox": {
+          "maxX": 975.4999999999999,
+          "maxY": 618.5000000000001,
+          "minX": 954.4999999999999,
+          "minY": 592.5000000000001
+        },
+        "componentType": "part",
+        "designator": "D1",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "K",
+            "pinNumber": "2",
+            "primitiveId": "ea23b874f819c1f4-e5",
+            "rotation": 0,
+            "x": 979.9999999999999,
+            "y": 610.0000000000001
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "A",
+            "pinNumber": "1",
+            "primitiveId": "ea23b874f819c1f4-e11",
+            "rotation": 180,
+            "x": 939.9999999999999,
+            "y": 610.0000000000001
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "ea23b874f819c1f4"
+      },
+      {
+        "bbox": {
+          "maxX": 975.4999999999999,
+          "maxY": 548.5000000000001,
+          "minX": 954.4999999999999,
+          "minY": 522.5000000000001
+        },
+        "componentType": "part",
+        "designator": "D2",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "K",
+            "pinNumber": "2",
+            "primitiveId": "5fcb70a095ecb724-e5",
+            "rotation": 0,
+            "x": 979.9999999999999,
+            "y": 540.0000000000001
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "A",
+            "pinNumber": "1",
+            "primitiveId": "5fcb70a095ecb724-e11",
+            "rotation": 180,
+            "x": 939.9999999999999,
+            "y": 540.0000000000001
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "5fcb70a095ecb724"
+      },
+      {
+        "bbox": {
+          "maxX": 1048.5,
+          "maxY": 310.5,
+          "minX": 1031.5,
+          "minY": 289.5
+        },
+        "componentType": "part",
+        "designator": "C14",
+        "pins": [
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "1",
+            "pinNumber": "1",
+            "primitiveId": "105e42a18d8aade4-e4",
+            "rotation": 90,
+            "x": 1040,
+            "y": 320
+          },
+          {
+            "net": null,
+            "noConnected": false,
+            "otherProperty": {},
+            "pinName": "2",
+            "pinNumber": "2",
+            "primitiveId": "105e42a18d8aade4-e10",
+            "rotation": 270,
+            "x": 1040,
+            "y": 280
+          }
+        ],
+        "pinsAvailable": true,
+        "primitiveId": "105e42a18d8aade4"
+      }
+    ],
+    "count": 28,
+    "scope": "active-page-part-geometry",
+    "wires": [
+      {
+        "net": "NSLEEP_C",
+        "primitiveId": "2401203a973d255d",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          165,
+          800,
+          215,
+          800
+        ],
+        "segmentIndex": 0,
+        "x0": 165,
+        "x1": 215,
+        "y0": 800,
+        "y1": 800
+      },
+      {
+        "net": "NFAULT_A",
+        "primitiveId": "5f0396c1cdbd7aaf",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          165,
+          790,
+          215,
+          790
+        ],
+        "segmentIndex": 0,
+        "x0": 165,
+        "x1": 215,
+        "y0": 790,
+        "y1": 790
+      },
+      {
+        "net": "NFAULT_B",
+        "primitiveId": "b42cab811eaba584",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          165,
+          780,
+          215,
+          780
+        ],
+        "segmentIndex": 0,
+        "x0": 165,
+        "x1": 215,
+        "y0": 780,
+        "y1": 780
+      },
+      {
+        "net": "NFAULT_C",
+        "primitiveId": "dbf2a40c450c2a2d",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          165,
+          770,
+          215,
+          770
+        ],
+        "segmentIndex": 0,
+        "x0": 165,
+        "x1": 215,
+        "y0": 770,
+        "y1": 770
+      },
+      {
+        "net": "SOA_C",
+        "primitiveId": "0866a1d36b678db5",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          680,
+          215,
+          680
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 680,
+        "y1": 680
+      },
+      {
+        "net": "SOB_C",
+        "primitiveId": "ebb888885edfbaab",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          670,
+          215,
+          670
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 670,
+        "y1": 670
+      },
+      {
+        "net": "SOC_C",
+        "primitiveId": "1049bd523720aa93",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          660,
+          215,
+          660
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 660,
+        "y1": 660
+      },
+      {
+        "net": "HSE_IN",
+        "primitiveId": "1d301948b4a24363",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          580,
+          215,
+          580
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 580,
+        "y1": 580
+      },
+      {
+        "net": "HSE_OUT",
+        "primitiveId": "97cabae99395370c",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          170,
+          570,
+          215,
+          570
+        ],
+        "segmentIndex": 0,
+        "x0": 170,
+        "x1": 215,
+        "y0": 570,
+        "y1": 570
+      },
+      {
+        "net": "NRST",
+        "primitiveId": "3e441c9f7339d243",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          560,
+          215,
+          560
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 560,
+        "y1": 560
+      },
+      {
+        "net": "SOA_A",
+        "primitiveId": "34dde816f7180cfd",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          550,
+          215,
+          550
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 550,
+        "y1": 550
+      },
+      {
+        "net": "SOB_A",
+        "primitiveId": "03098f79acec6e6a",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          540,
+          215,
+          540
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 540,
+        "y1": 540
+      },
+      {
+        "net": "SOC_A",
+        "primitiveId": "640e5ab4865855b0",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          530,
+          215,
+          530
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 530,
+        "y1": 530
+      },
+      {
+        "net": "SOA_B",
+        "primitiveId": "68343da19fa598f1",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          520,
+          215,
+          520
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 520,
+        "y1": 520
+      },
+      {
+        "net": "HALL1_C",
+        "primitiveId": "c18b2a55c964eb2e",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          170,
+          470,
+          215,
+          470
+        ],
+        "segmentIndex": 0,
+        "x0": 170,
+        "x1": 215,
+        "y0": 470,
+        "y1": 470
+      },
+      {
+        "net": "HALL2_C",
+        "primitiveId": "72e8d6bb6c876206",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          170,
+          460,
+          215,
+          460
+        ],
+        "segmentIndex": 0,
+        "x0": 170,
+        "x1": 215,
+        "y0": 460,
+        "y1": 460
+      },
+      {
+        "net": "HALL3_C",
+        "primitiveId": "99bc54a17935a6e0",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          170,
+          450,
+          215,
+          450
+        ],
+        "segmentIndex": 0,
+        "x0": 170,
+        "x1": 215,
+        "y0": 450,
+        "y1": 450
+      },
+      {
+        "net": "VBUS_ADC",
+        "primitiveId": "dc7d68b4c3cf70b7",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          165,
+          440,
+          215,
+          440
+        ],
+        "segmentIndex": 0,
+        "x0": 165,
+        "x1": 215,
+        "y0": 440,
+        "y1": 440
+      },
+      {
+        "net": "PWM_U_C",
+        "primitiveId": "da89062d289f70f1",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          170,
+          400,
+          215,
+          400
+        ],
+        "segmentIndex": 0,
+        "x0": 170,
+        "x1": 215,
+        "y0": 400,
+        "y1": 400
+      },
+      {
+        "net": "HALL1_A",
+        "primitiveId": "95950f119b45c85a",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          170,
+          390,
+          215,
+          390
+        ],
+        "segmentIndex": 0,
+        "x0": 170,
+        "x1": 215,
+        "y0": 390,
+        "y1": 390
+      },
+      {
+        "net": "HALL2_A",
+        "primitiveId": "29211fd938f36673",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          170,
+          380,
+          215,
+          380
+        ],
+        "segmentIndex": 0,
+        "x0": 170,
+        "x1": 215,
+        "y0": 380,
+        "y1": 380
+      },
+      {
+        "net": "SOB_B",
+        "primitiveId": "687b70c6779f479a",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          370,
+          215,
+          370
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 370,
+        "y1": 370
+      },
+      {
+        "net": "SOC_B",
+        "primitiveId": "a53f2112409f0390",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          360,
+          215,
+          360
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 360,
+        "y1": 360
+      },
+      {
+        "net": "HALL3_A",
+        "primitiveId": "fd156816b0f0c60d",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          170,
+          350,
+          215,
+          350
+        ],
+        "segmentIndex": 0,
+        "x0": 170,
+        "x1": 215,
+        "y0": 350,
+        "y1": 350
+      },
+      {
+        "net": "PWM_W_C",
+        "primitiveId": "860e6e69c399101f",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          170,
+          120,
+          215,
+          120
+        ],
+        "segmentIndex": 0,
+        "x0": 170,
+        "x1": 215,
+        "y0": 120,
+        "y1": 120
+      },
+      {
+        "net": "VCAP1",
+        "primitiveId": "bd5878bc03851cbd",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          175,
+          100,
+          215,
+          100
+        ],
+        "segmentIndex": 0,
+        "x0": 175,
+        "x1": 215,
+        "y0": 100,
+        "y1": 100
+      },
+      {
+        "net": "LED0_NET",
+        "primitiveId": "01f7feed251a0187",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          375,
+          170,
+          325,
+          170
+        ],
+        "segmentIndex": 0,
+        "x0": 375,
+        "x1": 325,
+        "y0": 170,
+        "y1": 170
+      },
+      {
+        "net": "LED1_NET",
+        "primitiveId": "63611399416d2597",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          375,
+          180,
+          325,
+          180
+        ],
+        "segmentIndex": 0,
+        "x0": 375,
+        "x1": 325,
+        "y0": 180,
+        "y1": 180
+      },
+      {
+        "net": "PWM_U_B",
+        "primitiveId": "c330b0e0cd4426e4",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          320,
+          325,
+          320
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 320,
+        "y1": 320
+      },
+      {
+        "net": "PWM_V_B",
+        "primitiveId": "14094a6c973b2867",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          330,
+          325,
+          330
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 330,
+        "y1": 330
+      },
+      {
+        "net": "PWM_W_B",
+        "primitiveId": "ce4129e941101f90",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          340,
+          325,
+          340
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 340,
+        "y1": 340
+      },
+      {
+        "net": "PWM_U_A",
+        "primitiveId": "4592f2c9200efb88",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          360,
+          325,
+          360
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 360,
+        "y1": 360
+      },
+      {
+        "net": "PWM_V_A",
+        "primitiveId": "bffe337897285842",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          370,
+          325,
+          370
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 370,
+        "y1": 370
+      },
+      {
+        "net": "PWM_W_A",
+        "primitiveId": "254663f3857c7dd4",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          380,
+          325,
+          380
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 380,
+        "y1": 380
+      },
+      {
+        "net": "SWDIO",
+        "primitiveId": "efcabf56b265667b",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          365,
+          410,
+          325,
+          410
+        ],
+        "segmentIndex": 0,
+        "x0": 365,
+        "x1": 325,
+        "y0": 410,
+        "y1": 410
+      },
+      {
+        "net": "VCAP2",
+        "primitiveId": "f2c9cc8faf51413a",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          365,
+          420,
+          325,
+          420
+        ],
+        "segmentIndex": 0,
+        "x0": 365,
+        "x1": 325,
+        "y0": 420,
+        "y1": 420
+      },
+      {
+        "net": "SWCLK",
+        "primitiveId": "9acc18b8cd67c2d4",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          365,
+          450,
+          325,
+          450
+        ],
+        "segmentIndex": 0,
+        "x0": 365,
+        "x1": 325,
+        "y0": 450,
+        "y1": 450
+      },
+      {
+        "net": "CAN1_RX",
+        "primitiveId": "b886a037fa56070c",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          500,
+          325,
+          500
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 500,
+        "y1": 500
+      },
+      {
+        "net": "CAN1_TX",
+        "primitiveId": "cdce0ac95c917f2a",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          510,
+          325,
+          510
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 510,
+        "y1": 510
+      },
+      {
+        "net": "PWM_V_C",
+        "primitiveId": "2c6535958b4a4278",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          690,
+          325,
+          690
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 690,
+        "y1": 690
+      },
+      {
+        "net": "HALL1_B",
+        "primitiveId": "09ef1ce33f262670",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          720,
+          325,
+          720
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 720,
+        "y1": 720
+      },
+      {
+        "net": "HALL2_B",
+        "primitiveId": "d51da015f74b26a1",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          730,
+          325,
+          730
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 730,
+        "y1": 730
+      },
+      {
+        "net": "BOOT0_NET",
+        "primitiveId": "a5eace46b2e594d9",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          380,
+          740,
+          325,
+          740
+        ],
+        "segmentIndex": 0,
+        "x0": 380,
+        "x1": 325,
+        "y0": 740,
+        "y1": 740
+      },
+      {
+        "net": "HALL3_B",
+        "primitiveId": "fa52810c51b9bd68",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          370,
+          750,
+          325,
+          750
+        ],
+        "segmentIndex": 0,
+        "x0": 370,
+        "x1": 325,
+        "y0": 750,
+        "y1": 750
+      },
+      {
+        "net": "NSLEEP_A",
+        "primitiveId": "99f3ef6028a12c25",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          375,
+          770,
+          325,
+          770
+        ],
+        "segmentIndex": 0,
+        "x0": 375,
+        "x1": 325,
+        "y0": 770,
+        "y1": 770
+      },
+      {
+        "net": "NSLEEP_B",
+        "primitiveId": "1a03429afe80d196",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          375,
+          780,
+          325,
+          780
+        ],
+        "segmentIndex": 0,
+        "x0": 375,
+        "x1": 325,
+        "y0": 780,
+        "y1": 780
+      },
+      {
+        "net": "HSE_IN",
+        "primitiveId": "a5d522f02ff67e4e",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          510,
+          730,
+          550,
+          730
+        ],
+        "segmentIndex": 0,
+        "x0": 510,
+        "x1": 550,
+        "y0": 730,
+        "y1": 730
+      },
+      {
+        "net": "HSE_OUT",
+        "primitiveId": "b761d9c5ef735b75",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          655,
+          750,
+          610,
+          750
+        ],
+        "segmentIndex": 0,
+        "x0": 655,
+        "x1": 610,
+        "y0": 750,
+        "y1": 750
+      },
+      {
+        "net": "HSE_IN",
+        "primitiveId": "0a2eb42f1e24aae0",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          540,
+          685,
+          540,
+          645
+        ],
+        "segmentIndex": 0,
+        "x0": 540,
+        "x1": 540,
+        "y0": 685,
+        "y1": 645
+      },
+      {
+        "net": "HSE_OUT",
+        "primitiveId": "8ea928618c3da35a",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          640,
+          690,
+          640,
+          645
+        ],
+        "segmentIndex": 0,
+        "x0": 640,
+        "x1": 640,
+        "y0": 690,
+        "y1": 645
+      },
+      {
+        "net": "NRST",
+        "primitiveId": "75f9149bc4108a5d",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          520,
+          450,
+          520,
+          490
+        ],
+        "segmentIndex": 0,
+        "x0": 520,
+        "x1": 520,
+        "y0": 450,
+        "y1": 490
+      },
+      {
+        "net": "NRST",
+        "primitiveId": "4f9712e16f85818e",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          540,
+          510,
+          580,
+          510
+        ],
+        "segmentIndex": 0,
+        "x0": 540,
+        "x1": 580,
+        "y0": 510,
+        "y1": 510
+      },
+      {
+        "net": "NRST",
+        "primitiveId": "d86cc74997be20b0",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          700,
+          570,
+          700,
+          530
+        ],
+        "segmentIndex": 0,
+        "x0": 700,
+        "x1": 700,
+        "y0": 570,
+        "y1": 530
+      },
+      {
+        "net": "SWDIO",
+        "primitiveId": "3f4a0a1be805153e",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          740,
+          695,
+          780,
+          695
+        ],
+        "segmentIndex": 0,
+        "x0": 740,
+        "x1": 780,
+        "y0": 695,
+        "y1": 695
+      },
+      {
+        "net": "SWCLK",
+        "primitiveId": "e7600e39c1832157",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          740,
+          685,
+          780,
+          685
+        ],
+        "segmentIndex": 0,
+        "x0": 740,
+        "x1": 780,
+        "y0": 685,
+        "y1": 685
+      },
+      {
+        "net": "BOOT0_NET",
+        "primitiveId": "2e280caa43520dd5",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          855,
+          685,
+          910,
+          685
+        ],
+        "segmentIndex": 0,
+        "x0": 855,
+        "x1": 910,
+        "y0": 685,
+        "y1": 685
+      },
+      {
+        "net": "BOOT0_NET",
+        "primitiveId": "83b94b789ca83d00",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1040,
+          765,
+          1040,
+          710
+        ],
+        "segmentIndex": 0,
+        "x0": 1040,
+        "x1": 1040,
+        "y0": 765,
+        "y1": 710
+      },
+      {
+        "net": "LED0_NET",
+        "primitiveId": "99aa42094cbfe71a",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          750,
+          610,
+          800,
+          610
+        ],
+        "segmentIndex": 0,
+        "x0": 750,
+        "x1": 800,
+        "y0": 610,
+        "y1": 610
+      },
+      {
+        "net": "LED0_A",
+        "primitiveId": "5dfcf73a7bd30f09",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          880,
+          610,
+          840,
+          610
+        ],
+        "segmentIndex": 0,
+        "x0": 880,
+        "x1": 840,
+        "y0": 610,
+        "y1": 610
+      },
+      {
+        "net": "LED0_A",
+        "primitiveId": "d15a6e798116e6c3",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          900,
+          610,
+          940,
+          610
+        ],
+        "segmentIndex": 0,
+        "x0": 900,
+        "x1": 940,
+        "y0": 610,
+        "y1": 610
+      },
+      {
+        "net": "LED1_NET",
+        "primitiveId": "1e89de479fedae0d",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          750,
+          540,
+          800,
+          540
+        ],
+        "segmentIndex": 0,
+        "x0": 750,
+        "x1": 800,
+        "y0": 540,
+        "y1": 540
+      },
+      {
+        "net": "LED1_A",
+        "primitiveId": "ba39765e2d1c0f0c",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          880,
+          540,
+          840,
+          540
+        ],
+        "segmentIndex": 0,
+        "x0": 880,
+        "x1": 840,
+        "y0": 540,
+        "y1": 540
+      },
+      {
+        "net": "LED1_A",
+        "primitiveId": "b826160f63f69ce4",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          900,
+          540,
+          940,
+          540
+        ],
+        "segmentIndex": 0,
+        "x0": 900,
+        "x1": 940,
+        "y0": 540,
+        "y1": 540
+      },
+      {
+        "net": "",
+        "primitiveId": "70feecd2281fdfde",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          160,
+          750,
+          215,
+          750
+        ],
+        "segmentIndex": 0,
+        "x0": 160,
+        "x1": 215,
+        "y0": 750,
+        "y1": 750
+      },
+      {
+        "net": "",
+        "primitiveId": "4ec85f848649c8a2",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          160,
+          640,
+          215,
+          640
+        ],
+        "segmentIndex": 0,
+        "x0": 160,
+        "x1": 215,
+        "y0": 640,
+        "y1": 640
+      },
+      {
+        "net": "",
+        "primitiveId": "071dba0dfd18d95f",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          150,
+          510,
+          215,
+          510
+        ],
+        "segmentIndex": 0,
+        "x0": 150,
+        "x1": 215,
+        "y0": 510,
+        "y1": 510
+      },
+      {
+        "net": "",
+        "primitiveId": "235752e6508f3af2",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          145,
+          490,
+          215,
+          490
+        ],
+        "segmentIndex": 0,
+        "x0": 145,
+        "x1": 215,
+        "y0": 490,
+        "y1": 490
+      },
+      {
+        "net": "",
+        "primitiveId": "4fa86f7177e8f9a4",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          95,
+          480,
+          215,
+          480
+        ],
+        "segmentIndex": 0,
+        "x0": 95,
+        "x1": 215,
+        "y0": 480,
+        "y1": 480
+      },
+      {
+        "net": "",
+        "primitiveId": "fdaeca3ea95b95ab",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          160,
+          420,
+          215,
+          420
+        ],
+        "segmentIndex": 0,
+        "x0": 160,
+        "x1": 215,
+        "y0": 420,
+        "y1": 420
+      },
+      {
+        "net": "",
+        "primitiveId": "dc3e0c3bcf6d1600",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          160,
+          290,
+          215,
+          290
+        ],
+        "segmentIndex": 0,
+        "x0": 160,
+        "x1": 215,
+        "y0": 290,
+        "y1": 290
+      },
+      {
+        "net": "",
+        "primitiveId": "19de0c5ada3ee422",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          160,
+          190,
+          215,
+          190
+        ],
+        "segmentIndex": 0,
+        "x0": 160,
+        "x1": 215,
+        "y0": 190,
+        "y1": 190
+      },
+      {
+        "net": "",
+        "primitiveId": "393ede93eec573c8",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          150,
+          90,
+          215,
+          90
+        ],
+        "segmentIndex": 0,
+        "x0": 150,
+        "x1": 215,
+        "y0": 90,
+        "y1": 90
+      },
+      {
+        "net": "",
+        "primitiveId": "3bb8f9129a27f6a8",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          380,
+          200,
+          325,
+          200
+        ],
+        "segmentIndex": 0,
+        "x0": 380,
+        "x1": 325,
+        "y0": 200,
+        "y1": 200
+      },
+      {
+        "net": "",
+        "primitiveId": "456876c3c8141122",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          395,
+          310,
+          325,
+          310
+        ],
+        "segmentIndex": 0,
+        "x0": 395,
+        "x1": 325,
+        "y0": 310,
+        "y1": 310
+      },
+      {
+        "net": "",
+        "primitiveId": "98a9c283fa8a3775",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          390,
+          440,
+          325,
+          440
+        ],
+        "segmentIndex": 0,
+        "x0": 390,
+        "x1": 325,
+        "y0": 440,
+        "y1": 440
+      },
+      {
+        "net": "",
+        "primitiveId": "9108b760441bf80c",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          380,
+          570,
+          325,
+          570
+        ],
+        "segmentIndex": 0,
+        "x0": 380,
+        "x1": 325,
+        "y0": 570,
+        "y1": 570
+      },
+      {
+        "net": "",
+        "primitiveId": "e3d1c85979803ee3",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          380,
+          670,
+          325,
+          670
+        ],
+        "segmentIndex": 0,
+        "x0": 380,
+        "x1": 325,
+        "y0": 670,
+        "y1": 670
+      },
+      {
+        "net": "",
+        "primitiveId": "aebcb7017426beb5",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          380,
+          790,
+          325,
+          790
+        ],
+        "segmentIndex": 0,
+        "x0": 380,
+        "x1": 325,
+        "y0": 790,
+        "y1": 790
+      },
+      {
+        "net": "",
+        "primitiveId": "8e726b660c1634ee",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          345,
+          800,
+          325,
+          800
+        ],
+        "segmentIndex": 0,
+        "x0": 345,
+        "x1": 325,
+        "y0": 800,
+        "y1": 800
+      },
+      {
+        "net": "",
+        "primitiveId": "8b6f0682eeb2abb4",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          520,
+          550,
+          520,
+          530
+        ],
+        "segmentIndex": 0,
+        "x0": 520,
+        "x1": 520,
+        "y0": 550,
+        "y1": 530
+      },
+      {
+        "net": "",
+        "primitiveId": "63b6244307b0add7",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          505,
+          280,
+          530,
+          280
+        ],
+        "segmentIndex": 0,
+        "x0": 505,
+        "x1": 530,
+        "y0": 280,
+        "y1": 280
+      },
+      {
+        "net": "",
+        "primitiveId": "a4bf0cd73d689390",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          605,
+          280,
+          570,
+          280
+        ],
+        "segmentIndex": 0,
+        "x0": 605,
+        "x1": 570,
+        "y0": 280,
+        "y1": 280
+      },
+      {
+        "net": "",
+        "primitiveId": "3cbc0e331dfca708",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          720,
+          320,
+          720,
+          300
+        ],
+        "segmentIndex": 0,
+        "x0": 720,
+        "x1": 720,
+        "y0": 320,
+        "y1": 300
+      },
+      {
+        "net": "",
+        "primitiveId": "85bcdc797797b9bb",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          890,
+          695,
+          910,
+          695
+        ],
+        "segmentIndex": 0,
+        "x0": 890,
+        "x1": 910,
+        "y0": 695,
+        "y1": 695
+      },
+      {
+        "net": "",
+        "primitiveId": "929f65bbc507be46",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          800,
+          480,
+          800,
+          460
+        ],
+        "segmentIndex": 0,
+        "x0": 800,
+        "x1": 800,
+        "y0": 480,
+        "y1": 460
+      },
+      {
+        "net": "",
+        "primitiveId": "01e008f039d265e4",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          880,
+          480,
+          880,
+          460
+        ],
+        "segmentIndex": 0,
+        "x0": 880,
+        "x1": 880,
+        "y0": 480,
+        "y1": 460
+      },
+      {
+        "net": "",
+        "primitiveId": "15cb85cbff4f8a27",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          960,
+          480,
+          960,
+          460
+        ],
+        "segmentIndex": 0,
+        "x0": 960,
+        "x1": 960,
+        "y0": 480,
+        "y1": 460
+      },
+      {
+        "net": "",
+        "primitiveId": "f7a3dfa4975a629e",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1040,
+          480,
+          1040,
+          460
+        ],
+        "segmentIndex": 0,
+        "x0": 1040,
+        "x1": 1040,
+        "y0": 480,
+        "y1": 460
+      },
+      {
+        "net": "",
+        "primitiveId": "5d744cc09a2647ca",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1110,
+          480,
+          1110,
+          460
+        ],
+        "segmentIndex": 0,
+        "x0": 1110,
+        "x1": 1110,
+        "y0": 480,
+        "y1": 460
+      },
+      {
+        "net": "",
+        "primitiveId": "c92d504cc2b8ad2d",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          800,
+          340,
+          800,
+          320
+        ],
+        "segmentIndex": 0,
+        "x0": 800,
+        "x1": 800,
+        "y0": 340,
+        "y1": 320
+      },
+      {
+        "net": "",
+        "primitiveId": "df9a027d78dedb28",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          880,
+          340,
+          880,
+          320
+        ],
+        "segmentIndex": 0,
+        "x0": 880,
+        "x1": 880,
+        "y0": 340,
+        "y1": 320
+      },
+      {
+        "net": "",
+        "primitiveId": "52f0154eab4e3e49",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          960,
+          340,
+          960,
+          320
+        ],
+        "segmentIndex": 0,
+        "x0": 960,
+        "x1": 960,
+        "y0": 340,
+        "y1": 320
+      },
+      {
+        "net": "",
+        "primitiveId": "f8855fb6f8b33ebf",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1040,
+          340,
+          1040,
+          320
+        ],
+        "segmentIndex": 0,
+        "x0": 1040,
+        "x1": 1040,
+        "y0": 340,
+        "y1": 320
+      },
+      {
+        "net": "",
+        "primitiveId": "ccf1f554f8e20dd3",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          130,
+          650,
+          215,
+          650
+        ],
+        "segmentIndex": 0,
+        "x0": 130,
+        "x1": 215,
+        "y0": 650,
+        "y1": 650
+      },
+      {
+        "net": "",
+        "primitiveId": "0a4f551de258a5a6",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          65,
+          500,
+          215,
+          500
+        ],
+        "segmentIndex": 0,
+        "x0": 65,
+        "x1": 215,
+        "y0": 500,
+        "y1": 500
+      },
+      {
+        "net": "",
+        "primitiveId": "c27de1da94d6ef1b",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          130,
+          430,
+          215,
+          430
+        ],
+        "segmentIndex": 0,
+        "x0": 130,
+        "x1": 215,
+        "y0": 430,
+        "y1": 430
+      },
+      {
+        "net": "",
+        "primitiveId": "3b534f1fdbd7ae6f",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          130,
+          300,
+          215,
+          300
+        ],
+        "segmentIndex": 0,
+        "x0": 130,
+        "x1": 215,
+        "y0": 300,
+        "y1": 300
+      },
+      {
+        "net": "",
+        "primitiveId": "b6886fb3d1be7f68",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          130,
+          200,
+          215,
+          200
+        ],
+        "segmentIndex": 0,
+        "x0": 130,
+        "x1": 215,
+        "y0": 200,
+        "y1": 200
+      },
+      {
+        "net": "",
+        "primitiveId": "67900b99b1cab025",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          410,
+          190,
+          325,
+          190
+        ],
+        "segmentIndex": 0,
+        "x0": 410,
+        "x1": 325,
+        "y0": 190,
+        "y1": 190
+      },
+      {
+        "net": "",
+        "primitiveId": "e088dd9fce8ced60",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          425,
+          300,
+          325,
+          300
+        ],
+        "segmentIndex": 0,
+        "x0": 425,
+        "x1": 325,
+        "y0": 300,
+        "y1": 300
+      },
+      {
+        "net": "",
+        "primitiveId": "5f4e0412bf634508",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          425,
+          430,
+          325,
+          430
+        ],
+        "segmentIndex": 0,
+        "x0": 425,
+        "x1": 325,
+        "y0": 430,
+        "y1": 430
+      },
+      {
+        "net": "",
+        "primitiveId": "87cdcc8fe9d93cfd",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          410,
+          560,
+          325,
+          560
+        ],
+        "segmentIndex": 0,
+        "x0": 410,
+        "x1": 325,
+        "y0": 560,
+        "y1": 560
+      },
+      {
+        "net": "",
+        "primitiveId": "c01af34c2f560ba7",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          410,
+          660,
+          325,
+          660
+        ],
+        "segmentIndex": 0,
+        "x0": 410,
+        "x1": 325,
+        "y0": 660,
+        "y1": 660
+      },
+      {
+        "net": "",
+        "primitiveId": "306994d5eda0350e",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          630,
+          730,
+          610,
+          730
+        ],
+        "segmentIndex": 0,
+        "x0": 630,
+        "x1": 610,
+        "y0": 730,
+        "y1": 730
+      },
+      {
+        "net": "",
+        "primitiveId": "43ee3edeb460fc07",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          530,
+          750,
+          550,
+          750
+        ],
+        "segmentIndex": 0,
+        "x0": 530,
+        "x1": 550,
+        "y0": 750,
+        "y1": 750
+      },
+      {
+        "net": "",
+        "primitiveId": "62c7386405a1dd26",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          540,
+          560,
+          540,
+          615
+        ],
+        "segmentIndex": 0,
+        "x0": 540,
+        "x1": 540,
+        "y0": 560,
+        "y1": 615
+      },
+      {
+        "net": "",
+        "primitiveId": "9074f35fb645c4f6",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          640,
+          595,
+          640,
+          615
+        ],
+        "segmentIndex": 0,
+        "x0": 640,
+        "x1": 640,
+        "y0": 595,
+        "y1": 615
+      },
+      {
+        "net": "",
+        "primitiveId": "4e6daa8cab2ce466",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          660,
+          510,
+          640,
+          510
+        ],
+        "segmentIndex": 0,
+        "x0": 660,
+        "x1": 640,
+        "y0": 510,
+        "y1": 510
+      },
+      {
+        "net": "",
+        "primitiveId": "b84b11dd27d278b2",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          640,
+          240,
+          640,
+          260
+        ],
+        "segmentIndex": 0,
+        "x0": 640,
+        "x1": 640,
+        "y0": 240,
+        "y1": 260
+      },
+      {
+        "net": "",
+        "primitiveId": "67b446c5139e4a93",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          720,
+          240,
+          720,
+          260
+        ],
+        "segmentIndex": 0,
+        "x0": 720,
+        "x1": 720,
+        "y0": 240,
+        "y1": 260
+      },
+      {
+        "net": "",
+        "primitiveId": "6ebe8f1a47c04783",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          540,
+          355,
+          540,
+          375
+        ],
+        "segmentIndex": 0,
+        "x0": 540,
+        "x1": 540,
+        "y0": 355,
+        "y1": 375
+      },
+      {
+        "net": "",
+        "primitiveId": "b17e5d061972ab24",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1040,
+          650,
+          1040,
+          670
+        ],
+        "segmentIndex": 0,
+        "x0": 1040,
+        "x1": 1040,
+        "y0": 650,
+        "y1": 670
+      },
+      {
+        "net": "",
+        "primitiveId": "ab479644e07d8cf4",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1000,
+          610,
+          980,
+          610
+        ],
+        "segmentIndex": 0,
+        "x0": 1000,
+        "x1": 980,
+        "y0": 610,
+        "y1": 610
+      },
+      {
+        "net": "",
+        "primitiveId": "20af5927fcfb2353",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1000,
+          540,
+          980,
+          540
+        ],
+        "segmentIndex": 0,
+        "x0": 1000,
+        "x1": 980,
+        "y0": 540,
+        "y1": 540
+      },
+      {
+        "net": "",
+        "primitiveId": "787dad4575432403",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          800,
+          400,
+          800,
+          420
+        ],
+        "segmentIndex": 0,
+        "x0": 800,
+        "x1": 800,
+        "y0": 400,
+        "y1": 420
+      },
+      {
+        "net": "",
+        "primitiveId": "7a6e7c519fc0d15e",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          880,
+          400,
+          880,
+          420
+        ],
+        "segmentIndex": 0,
+        "x0": 880,
+        "x1": 880,
+        "y0": 400,
+        "y1": 420
+      },
+      {
+        "net": "",
+        "primitiveId": "73cc1db64d31433a",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          960,
+          400,
+          960,
+          420
+        ],
+        "segmentIndex": 0,
+        "x0": 960,
+        "x1": 960,
+        "y0": 400,
+        "y1": 420
+      },
+      {
+        "net": "",
+        "primitiveId": "efbc06569174d065",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1040,
+          400,
+          1040,
+          420
+        ],
+        "segmentIndex": 0,
+        "x0": 1040,
+        "x1": 1040,
+        "y0": 400,
+        "y1": 420
+      },
+      {
+        "net": "",
+        "primitiveId": "9d9eb7f13cf77600",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1110,
+          400,
+          1110,
+          420
+        ],
+        "segmentIndex": 0,
+        "x0": 1110,
+        "x1": 1110,
+        "y0": 400,
+        "y1": 420
+      },
+      {
+        "net": "",
+        "primitiveId": "aaa052a5de5e8931",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          800,
+          260,
+          800,
+          280
+        ],
+        "segmentIndex": 0,
+        "x0": 800,
+        "x1": 800,
+        "y0": 260,
+        "y1": 280
+      },
+      {
+        "net": "",
+        "primitiveId": "16fce354de4f5224",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          880,
+          260,
+          880,
+          280
+        ],
+        "segmentIndex": 0,
+        "x0": 880,
+        "x1": 880,
+        "y0": 260,
+        "y1": 280
+      },
+      {
+        "net": "",
+        "primitiveId": "9dd3668c5802fcb3",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          960,
+          260,
+          960,
+          280
+        ],
+        "segmentIndex": 0,
+        "x0": 960,
+        "x1": 960,
+        "y0": 260,
+        "y1": 280
+      },
+      {
+        "net": "",
+        "primitiveId": "a85a1297b513ac0b",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          1040,
+          260,
+          1040,
+          280
+        ],
+        "segmentIndex": 0,
+        "x0": 1040,
+        "x1": 1040,
+        "y0": 260,
+        "y1": 280
+      },
+      {
+        "net": "UART6_RX",
+        "primitiveId": "7fc7db579dfaeca3",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          365,
+          600,
+          325,
+          600
+        ],
+        "segmentIndex": 0,
+        "x0": 365,
+        "x1": 325,
+        "y0": 600,
+        "y1": 600
+      },
+      {
+        "net": "UART6_TX",
+        "primitiveId": "cbb16d0f636e0e14",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          365,
+          650,
+          325,
+          650
+        ],
+        "segmentIndex": 0,
+        "x0": 365,
+        "x1": 325,
+        "y0": 650,
+        "y1": 650
+      },
+      {
+        "net": "",
+        "primitiveId": "ea141ec1385791c7",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          640,
+          310,
+          640,
+          300
+        ],
+        "segmentIndex": 0,
+        "x0": 640,
+        "x1": 640,
+        "y0": 310,
+        "y1": 300
+      },
+      {
+        "net": "",
+        "primitiveId": "87a53408062ba733",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          640,
+          365,
+          640,
+          375
+        ],
+        "segmentIndex": 0,
+        "x0": 640,
+        "x1": 640,
+        "y0": 365,
+        "y1": 375
+      },
+      {
+        "net": "",
+        "primitiveId": "7912da4be229cc59",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          765,
+          705,
+          780,
+          705
+        ],
+        "segmentIndex": 0,
+        "x0": 765,
+        "x1": 780,
+        "y0": 705,
+        "y1": 705
+      },
+      {
+        "net": "",
+        "primitiveId": "8d7da44bec91f088",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          765,
+          675,
+          780,
+          675
+        ],
+        "segmentIndex": 0,
+        "x0": 765,
+        "x1": 780,
+        "y0": 675,
+        "y1": 675
+      },
+      {
+        "net": "",
+        "primitiveId": "ec5b09c958dbb566",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          700,
+          480,
+          700,
+          490
+        ],
+        "segmentIndex": 0,
+        "x0": 700,
+        "x1": 700,
+        "y0": 480,
+        "y1": 490
+      },
+      {
+        "net": "VCAP1",
+        "primitiveId": "c3b83d8f74f06ff3",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          540,
+          425,
+          540,
+          405
+        ],
+        "segmentIndex": 0,
+        "x0": 540,
+        "x1": 540,
+        "y0": 425,
+        "y1": 405
+      },
+      {
+        "net": "VCAP2",
+        "primitiveId": "65df7ef4eec908ee",
+        "rawEncoding": "flat-segments",
+        "rawLine": [
+          640,
+          425,
+          640,
+          405
+        ],
+        "segmentIndex": 0,
+        "x0": 640,
+        "x1": 640,
+        "y0": 425,
+        "y1": 405
+      }
+    ],
+    "wiresAvailable": true
+  },
+  "context": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "hidden"
+  },
+  "mutationContext": {
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "8601d4107250d68b",
+    "documentType": "schematic",
+    "tabId": "8601d4107250d68b@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "pageVisibility": "hidden"
+  },
+  "mutationContextAvailable": true,
+  "seq": 13498,
+  "seqAbandoned": 3,
+  "abandonedIds": [
+    "req_14119",
+    "req_14161",
+    "req_14173"
+  ]
+}

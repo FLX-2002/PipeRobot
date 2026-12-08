@@ -1,0 +1,27 @@
+{
+  "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+  "documentUuid": "689fe382153e54f6",
+  "ownerType": "sheet",
+  "primitiveId": "7aa6af08e30cf282",
+  "x": 464,
+  "y": 16,
+  "expected": {
+    "AlignMode": null,
+    "Bold": null,
+    "Color": null,
+    "FillColor": null,
+    "FontName": null,
+    "FontSize": null,
+    "Italic": null,
+    "Key": "Description",
+    "KeyVisible": false,
+    "ParentPrimitiveId": "cc6ce6ac592a62a2",
+    "Rotation": null,
+    "UnderLine": null,
+    "Value": "XT30/PMOS/TVS, TPS54360B, AMS1117, CAN/UART",
+    "ValueVisible": true,
+    "X": 468,
+    "Y": 16,
+    "primitiveId": "7aa6af08e30cf282"
+  }
+}

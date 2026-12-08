@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "meta": {
+    "name": "nudge_pass2",
+    "doc": "bd72e44179f90a0c"
+  },
+  "steps": [
+    {
+      "id": "mv_r01",
+      "action": "pcb.components.move",
+      "payload": {
+        "primitiveIds": [
+          "d9db647c864f6f33",
+          "b8dd3ee1db32bb29",
+          "365b0c4eee239fa5"
+        ],
+        "dx": -10.0,
+        "dy": 0.0
+      }
+    },
+    {
+      "id": "mv_c09",
+      "action": "pcb.components.move",
+      "payload": {
+        "primitiveIds": [
+          "a770214c5e3a4756",
+          "0d39e6e82515ff4f",
+          "c0cc56ac11de021a"
+        ],
+        "dx": -15.0,
+        "dy": 0.0
+      }
+    },
+    {
+      "id": "mv_c06",
+      "action": "pcb.components.move",
+      "payload": {
+        "primitiveIds": [
+          "0b233639c87dd1c3",
+          "23a10b29f3ea931f",
+          "6518de4dfd8093f2"
+        ],
+        "dx": 0.0,
+        "dy": -4.0
+      }
+    }
+  ]
+}

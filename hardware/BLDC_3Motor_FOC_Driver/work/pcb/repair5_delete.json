@@ -1,0 +1,57 @@
+{
+  "lineIds": [
+    "211861f3afe49843",
+    "248cb3572e6ef496",
+    "24a269371e4b0860",
+    "2575ca6f0b53a13a",
+    "2ef73c19b6126537",
+    "38b34b64df9cdddb",
+    "3b6086501effbbb4",
+    "40434e74c2e13835",
+    "46762b89cb5305f1",
+    "46bc55ed22e227fb",
+    "65cdfd385e05b9b9",
+    "6a297244ea1fd5ff",
+    "6bbfb5982f000f07",
+    "6d7b6bf828b97f15",
+    "72cccd015cd173de",
+    "809a566ee26be389",
+    "81046b2877f3dc92",
+    "88938f00b54cf682",
+    "975abdbeb96a082c",
+    "9cd89bcb1152958c",
+    "a5b3eeca16dc5256",
+    "c5eae991b844a1f4",
+    "c8512f7215ed5a82",
+    "d2fb0e1e2cda29df",
+    "d4010dded3ef68f4",
+    "d7cd05e0dba9dff1",
+    "dfb2c8bfb62e2b2c",
+    "edef4c6e62581835",
+    "f36e7bc3ca7066c1",
+    "f4516ba537046422"
+  ],
+  "viaIds": [],
+  "stillFailed": [
+    [
+      "HALL3_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_W_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_V_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_U_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_U_C",
+      "comp 1 unrouted"
+    ]
+  ]
+}

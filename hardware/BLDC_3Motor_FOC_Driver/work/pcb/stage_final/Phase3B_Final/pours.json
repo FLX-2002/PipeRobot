@@ -1,0 +1,77 @@
+{
+  "count": 3,
+  "pours": [
+    {
+      "fillMethod": "solid",
+      "geometryAvailable": true,
+      "layer": 15,
+      "lineWidth": 0.2,
+      "locked": false,
+      "net": "GND",
+      "pourName": "POUR1",
+      "primitiveId": "43dd9fa166bcd2f3",
+      "priority": 1,
+      "source": [
+        15,
+        15,
+        "L",
+        15,
+        2745,
+        3925,
+        2745,
+        3925,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "fillMethod": "solid",
+      "geometryAvailable": true,
+      "layer": 1,
+      "lineWidth": 0.2,
+      "locked": false,
+      "net": "GND",
+      "pourName": "POUR2",
+      "primitiveId": "f68c386346cdc224",
+      "priority": 1,
+      "source": [
+        15,
+        15,
+        "L",
+        15,
+        2745,
+        3925,
+        2745,
+        3925,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "fillMethod": "solid",
+      "geometryAvailable": true,
+      "layer": 2,
+      "lineWidth": 0.2,
+      "locked": false,
+      "net": "GND",
+      "pourName": "POUR3",
+      "primitiveId": "a5bf69fd5b4cf5a4",
+      "priority": 1,
+      "source": [
+        15,
+        15,
+        "L",
+        15,
+        2745,
+        3925,
+        2745,
+        3925,
+        15,
+        15,
+        15
+      ]
+    }
+  ]
+}

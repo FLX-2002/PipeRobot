@@ -1,0 +1,68 @@
+{
+ "defaults": {
+  "timeoutSec": 90
+ },
+ "meta": {
+  "doc": "bd72e44179f90a0c",
+  "name": "silk-plan",
+  "project": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+ },
+ "requireFullExecution": true,
+ "steps": [
+  {
+   "action": "pcb.silk.set",
+   "id": "silk-0-C201",
+   "payload": {
+    "primitiveIds": [
+     "1ef8cbfefa4702e5e22"
+    ],
+    "rotation": 0,
+    "x": 2108.23,
+    "y": 1476.25
+   }
+  },
+  {
+   "action": "pcb.silk.set",
+   "id": "silk-1-C301",
+   "payload": {
+    "primitiveIds": [
+     "2a40e2b96d2f2298e22"
+    ],
+    "rotation": 0,
+    "x": 2108.23,
+    "y": 716.25
+   }
+  },
+  {
+   "action": "pcb.silk.set",
+   "id": "silk-2-D8",
+   "payload": {
+    "primitiveIds": [
+     "6ffd2bb0250093a0e19"
+    ],
+    "rotation": 0,
+    "x": 549.02,
+    "y": 2448.91
+   }
+  },
+  {
+   "action": "pcb.silk.set",
+   "id": "silk-3-R13",
+   "payload": {
+    "primitiveIds": [
+     "d4bbbc29de735086e16"
+    ],
+    "rotation": 0,
+    "x": 941.57,
+    "y": 294.01
+   }
+  },
+  {
+   "action": "pcb.save",
+   "checkpoint": true,
+   "id": "save"
+  }
+ ],
+ "vars": {},
+ "version": 1
+}

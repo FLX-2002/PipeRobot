@@ -1,0 +1,3076 @@
+{
+  "report": {
+    "ok": true,
+    "incomplete": false,
+    "coverage": {
+      "complete": true,
+      "componentsInventoryKnown": true,
+      "padsInventoryKnown": true,
+      "componentCount": 150,
+      "totalPads": 597,
+      "knownGeometryPads": 597,
+      "unsupportedGeometryPads": 0,
+      "exactClearancePads": 0,
+      "unknownGeometryPads": 0,
+      "legacyGeometryPads": 0
+    },
+    "score": 0,
+    "verdict": "very-hard",
+    "componentCount": 150,
+    "minGapMil": 5.98,
+    "overlaps": null,
+    "outsideOutline": null,
+    "tightSpacing": null,
+    "sides": {
+      "top": 150
+    },
+    "signalNets": 107,
+    "ratsnestLenMil": 113144.29,
+    "crossingCount": 507,
+    "crossings": [
+      {
+        "netA": "BOOT0_NET",
+        "netB": "HALL1_B",
+        "x": 997.07,
+        "y": 1715.5
+      },
+      {
+        "netA": "BOOT0_NET",
+        "netB": "HALL2_B",
+        "x": 986.26,
+        "y": 1706.81
+      },
+      {
+        "netA": "BOOT0_NET",
+        "netB": "PWM_U_A",
+        "x": 1747.17,
+        "y": 2318.48
+      },
+      {
+        "netA": "BOOT0_NET",
+        "netB": "PWM_U_B",
+        "x": 1605.88,
+        "y": 2204.9
+      },
+      {
+        "netA": "BOOT0_NET",
+        "netB": "PWM_V_A",
+        "x": 1745.48,
+        "y": 2317.12
+      },
+      {
+        "netA": "BOOT0_NET",
+        "netB": "PWM_V_B",
+        "x": 1597.49,
+        "y": 2198.16
+      },
+      {
+        "netA": "BOOT0_NET",
+        "netB": "PWM_V_C",
+        "x": 1050.78,
+        "y": 1758.68
+      },
+      {
+        "netA": "BOOT0_NET",
+        "netB": "PWM_W_A",
+        "x": 1743.77,
+        "y": 2315.74
+      },
+      {
+        "netA": "BOOT0_NET",
+        "netB": "PWM_W_B",
+        "x": 1588.96,
+        "y": 2191.3
+      },
+      {
+        "netA": "BUCK_COMP",
+        "netB": "BUCK_COMP_RC",
+        "x": 974.63,
+        "y": 173.2
+      },
+      {
+        "netA": "BUCK_COMP",
+        "netB": "BUCK_SW",
+        "x": 865.18,
+        "y": 584.1
+      },
+      {
+        "netA": "BUCK_SW",
+        "netB": "VM_18V",
+        "x": 716.81,
+        "y": 499.82
+      },
+      {
+        "netA": "CAN1_RX",
+        "netB": "CANH",
+        "x": 742.22,
+        "y": 2210.03
+      },
+      {
+        "netA": "CAN1_RX",
+        "netB": "CAN_TERM",
+        "x": 810.03,
+        "y": 2198.36
+      },
+      {
+        "netA": "CAN1_TX",
+        "netB": "CANH",
+        "x": 762.37,
+        "y": 2183.97
+      },
+      {
+        "netA": "CAN1_TX",
+        "netB": "CAN_TERM",
+        "x": 804.9,
+        "y": 2177.23
+      },
+      {
+        "netA": "CANH",
+        "netB": "CANL",
+        "x": 653.57,
+        "y": 2502.5
+      },
+      {
+        "netA": "CPH_A",
+        "netB": "CP_A",
+        "x": 3222.26,
+        "y": 2031.64
+      },
+      {
+        "netA": "CPH_A",
+        "netB": "HALL1_A",
+        "x": 3349.57,
+        "y": 1967.88
+      },
+      {
+        "netA": "CPH_A",
+        "netB": "HALL2_A",
+        "x": 3365.99,
+        "y": 1959.65
+      },
+      {
+        "netA": "CPH_A",
+        "netB": "VM_18V",
+        "x": 3222.26,
+        "y": 2031.64
+      },
+      {
+        "netA": "CPH_B",
+        "netB": "CP_B",
+        "x": 3222.26,
+        "y": 1281.64
+      },
+      {
+        "netA": "CPH_B",
+        "netB": "VM_18V",
+        "x": 3222.26,
+        "y": 1281.64
+      },
+      {
+        "netA": "CPH_C",
+        "netB": "CP_C",
+        "x": 3222.26,
+        "y": 531.64
+      },
+      {
+        "netA": "CPH_C",
+        "netB": "VM_18V",
+        "x": 3222.26,
+        "y": 531.64
+      },
+      {
+        "netA": "CPL_A",
+        "netB": "CP_A",
+        "x": 3254.85,
+        "y": 1990.12
+      },
+      {
+        "netA": "CPL_A",
+        "netB": "HALL1_A",
+        "x": 3300.98,
+        "y": 1958.64
+      },
+      {
+        "netA": "CPL_A",
+        "netB": "HALL2_A",
+        "x": 3312.76,
+        "y": 1950.6
+      },
+      {
+        "netA": "CPL_A",
+        "netB": "HALL3_A",
+        "x": 3171.69,
+        "y": 2046.88
+      },
+      {
+        "netA": "CPL_A",
+        "netB": "VM_18V",
+        "x": 3215.89,
+        "y": 2016.71
+      },
+      {
+        "netA": "CPL_B",
+        "netB": "CP_B",
+        "x": 3254.85,
+        "y": 1240.12
+      },
+      {
+        "netA": "CPL_B",
+        "netB": "VM_18V",
+        "x": 3215.89,
+        "y": 1266.71
+      },
+      {
+        "netA": "CPL_C",
+        "netB": "CP_C",
+        "x": 3254.85,
+        "y": 490.12
+      },
+      {
+        "netA": "CPL_C",
+        "netB": "VM_18V",
+        "x": 3215.89,
+        "y": 516.71
+      },
+      {
+        "netA": "CP_A",
+        "netB": "HALL1_A",
+        "x": 3282.35,
+        "y": 1955.09
+      },
+      {
+        "netA": "CP_A",
+        "netB": "HALL2_A",
+        "x": 3289.04,
+        "y": 1946.56
+      },
+      {
+        "netA": "CP_A",
+        "netB": "VM_18V",
+        "x": 3222.26,
+        "y": 2031.64
+      },
+      {
+        "netA": "CP_B",
+        "netB": "VM_18V",
+        "x": 3222.26,
+        "y": 1281.64
+      },
+      {
+        "netA": "CP_C",
+        "netB": "VM_18V",
+        "x": 3222.26,
+        "y": 531.64
+      },
+      {
+        "netA": "DRVOFF_A",
+        "netB": "FB_BK_A",
+        "x": 3262.92,
+        "y": 2266.72
+      },
+      {
+        "netA": "DRVOFF_A",
+        "netB": "NFAULT_A",
+        "x": 3274.48,
+        "y": 2253.14
+      },
+      {
+        "netA": "DRVOFF_A",
+        "netB": "NSLEEP_A",
+        "x": 3251.27,
+        "y": 2280.41
+      },
+      {
+        "netA": "DRVOFF_B",
+        "netB": "FB_BK_B",
+        "x": 3262.92,
+        "y": 1516.72
+      },
+      {
+        "netA": "DRVOFF_B",
+        "netB": "NFAULT_B",
+        "x": 3274.48,
+        "y": 1503.14
+      },
+      {
+        "netA": "DRVOFF_B",
+        "netB": "NSLEEP_B",
+        "x": 3251.27,
+        "y": 1530.41
+      },
+      {
+        "netA": "DRVOFF_B",
+        "netB": "VM_18V",
+        "x": 3279.41,
+        "y": 1497.35
+      },
+      {
+        "netA": "DRVOFF_C",
+        "netB": "FB_BK_C",
+        "x": 3262.92,
+        "y": 766.72
+      },
+      {
+        "netA": "DRVOFF_C",
+        "netB": "HALL1_B",
+        "x": 3198.07,
+        "y": 842.91
+      },
+      {
+        "netA": "DRVOFF_C",
+        "netB": "HALL2_B",
+        "x": 3240.81,
+        "y": 792.7
+      },
+      {
+        "netA": "DRVOFF_C",
+        "netB": "HALL3_B",
+        "x": 3228.97,
+        "y": 806.61
+      },
+      {
+        "netA": "DRVOFF_C",
+        "netB": "HALL3_C",
+        "x": 3218.91,
+        "y": 818.44
+      },
+      {
+        "netA": "DRVOFF_C",
+        "netB": "NFAULT_C",
+        "x": 3274.48,
+        "y": 753.14
+      },
+      {
+        "netA": "DRVOFF_C",
+        "netB": "NSLEEP_C",
+        "x": 3251.27,
+        "y": 780.41
+      },
+      {
+        "netA": "DRVOFF_C",
+        "netB": "VM_18V",
+        "x": 3279.41,
+        "y": 747.35
+      },
+      {
+        "netA": "FB_BK_A",
+        "netB": "NFAULT_A",
+        "x": 3297.35,
+        "y": 2316.34
+      },
+      {
+        "netA": "FB_BK_A",
+        "netB": "NFAULT_A",
+        "x": 3234.2,
+        "y": 2225.32
+      },
+      {
+        "netA": "FB_BK_A",
+        "netB": "NSLEEP_A",
+        "x": 3249.47,
+        "y": 2247.33
+      },
+      {
+        "netA": "FB_BK_A",
+        "netB": "NSLEEP_A",
+        "x": 3240.75,
+        "y": 2234.75
+      },
+      {
+        "netA": "FB_BK_A",
+        "netB": "SW_BK_A",
+        "x": 3352.89,
+        "y": 2312.98
+      },
+      {
+        "netA": "FB_BK_B",
+        "netB": "NFAULT_B",
+        "x": 3297.35,
+        "y": 1566.34
+      },
+      {
+        "netA": "FB_BK_B",
+        "netB": "NFAULT_B",
+        "x": 3242.33,
+        "y": 1487.04
+      },
+      {
+        "netA": "FB_BK_B",
+        "netB": "NSLEEP_B",
+        "x": 3249.47,
+        "y": 1497.33
+      },
+      {
+        "netA": "FB_BK_B",
+        "netB": "NSLEEP_B",
+        "x": 3242.49,
+        "y": 1487.27
+      },
+      {
+        "netA": "FB_BK_B",
+        "netB": "SW_BK_B",
+        "x": 3352.89,
+        "y": 1562.98
+      },
+      {
+        "netA": "FB_BK_B",
+        "netB": "VM_18V",
+        "x": 3281.94,
+        "y": 1544.13
+      },
+      {
+        "netA": "FB_BK_C",
+        "netB": "HALL3_C",
+        "x": 3279.43,
+        "y": 790.51
+      },
+      {
+        "netA": "FB_BK_C",
+        "netB": "NFAULT_C",
+        "x": 3297.35,
+        "y": 816.34
+      },
+      {
+        "netA": "FB_BK_C",
+        "netB": "NFAULT_C",
+        "x": 3247.43,
+        "y": 744.39
+      },
+      {
+        "netA": "FB_BK_C",
+        "netB": "NSLEEP_C",
+        "x": 3249.47,
+        "y": 747.33
+      },
+      {
+        "netA": "FB_BK_C",
+        "netB": "SW_BK_C",
+        "x": 3352.89,
+        "y": 812.98
+      },
+      {
+        "netA": "FB_BK_C",
+        "netB": "VM_18V",
+        "x": 3281.94,
+        "y": 794.13
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "HALL1_B",
+        "x": 1947.21,
+        "y": 802.44
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "HALL1_C",
+        "x": 1870.65,
+        "y": 1351.8
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "HALL2_A",
+        "x": 1828.78,
+        "y": 1678.58
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "HALL2_A",
+        "x": 2802.69,
+        "y": 1863.85
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "HALL2_B",
+        "x": 1941.88,
+        "y": 840.74
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "HALL2_C",
+        "x": 1867.13,
+        "y": 1377.08
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "HALL3_A",
+        "x": 1842.53,
+        "y": 1681.2
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "HALL3_B",
+        "x": 1938.81,
+        "y": 862.73
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "HALL3_C",
+        "x": 1857.44,
+        "y": 1446.59
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "NFAULT_B",
+        "x": 1850.75,
+        "y": 1494.6
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "NFAULT_C",
+        "x": 1888.31,
+        "y": 1225.06
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "NSLEEP_B",
+        "x": 1840.43,
+        "y": 1568.59
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "NSLEEP_C",
+        "x": 1879.55,
+        "y": 1287.96
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "PWM_U_B",
+        "x": 2481.89,
+        "y": 1802.82
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "PWM_U_C",
+        "x": 1828.24,
+        "y": 1656.12
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "PWM_V_B",
+        "x": 2459.1,
+        "y": 1798.49
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "PWM_V_C",
+        "x": 1870.03,
+        "y": 1356.23
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "PWM_W_B",
+        "x": 2436.13,
+        "y": 1794.12
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "PWM_W_C",
+        "x": 2217.99,
+        "y": 1752.62
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOA_A",
+        "x": 1829.06,
+        "y": 1650.19
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOA_A",
+        "x": 1910.8,
+        "y": 1694.18
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOA_B",
+        "x": 1860.58,
+        "y": 1424.07
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOA_C",
+        "x": 1925.43,
+        "y": 958.74
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOB_A",
+        "x": 1833.47,
+        "y": 1618.54
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOB_A",
+        "x": 2067.81,
+        "y": 1724.05
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOB_B",
+        "x": 1862.19,
+        "y": 1684.94
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOB_C",
+        "x": 1931.82,
+        "y": 912.88
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOC_A",
+        "x": 1837.66,
+        "y": 1588.52
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOC_A",
+        "x": 2545.91,
+        "y": 1815
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOC_A",
+        "x": 2383.46,
+        "y": 1784.1
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOC_B",
+        "x": 1873.06,
+        "y": 1687
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "SOC_C",
+        "x": 1938.13,
+        "y": 867.63
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "VBUS_ADC",
+        "x": 1911.63,
+        "y": 1057.76
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "VM_18V",
+        "x": 1913.75,
+        "y": 1042.55
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "VM_18V",
+        "x": 3169.53,
+        "y": 1933.63
+      },
+      {
+        "netA": "HALL1_A",
+        "netB": "VM_18V",
+        "x": 3181.4,
+        "y": 1935.89
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL1_C",
+        "x": 2887.31,
+        "y": 449.66
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL2_A",
+        "x": 2003.73,
+        "y": 748.13
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL2_B",
+        "x": 2672.84,
+        "y": 178.26
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL2_B",
+        "x": 1335.19,
+        "y": 1390.58
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL2_C",
+        "x": 2913.57,
+        "y": 482.89
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL3_A",
+        "x": 2071.98,
+        "y": 682.55
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL3_B",
+        "x": 1486.24,
+        "y": 1245.42
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL3_B",
+        "x": 3491.9,
+        "y": 1214.74
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL3_B",
+        "x": 2703.05,
+        "y": 216.48
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HALL3_C",
+        "x": 3189.46,
+        "y": 832.02
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "HSE_IN",
+        "x": 1460.42,
+        "y": 1270.23
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "LED_3V3_A",
+        "x": 1720.82,
+        "y": 1020
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "NFAULT_A",
+        "x": 1184.42,
+        "y": 1535.46
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "NFAULT_B",
+        "x": 1223.4,
+        "y": 1498
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "NFAULT_C",
+        "x": 3148,
+        "y": 779.55
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "NFAULT_C",
+        "x": 1285.61,
+        "y": 1438.22
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "NSLEEP_A",
+        "x": 1055.19,
+        "y": 1659.65
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "NSLEEP_B",
+        "x": 1105.59,
+        "y": 1611.21
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "NSLEEP_C",
+        "x": 1283.3,
+        "y": 1440.44
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "NSLEEP_C",
+        "x": 3258.87,
+        "y": 919.86
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "PWM_U_C",
+        "x": 3133.93,
+        "y": 761.74
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "PWM_V_C",
+        "x": 3118.91,
+        "y": 742.74
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "SOA_DRV_C",
+        "x": 2978.59,
+        "y": 565.16
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "SOB_DRV_C",
+        "x": 2986.89,
+        "y": 575.67
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "SOC_DRV_C",
+        "x": 2998.79,
+        "y": 590.73
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "SOC_DRV_C",
+        "x": 2439.98,
+        "y": 328.91
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "VBUS_ADC",
+        "x": 1968.37,
+        "y": 782.12
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "VM_18V",
+        "x": 3290.95,
+        "y": 960.45
+      },
+      {
+        "netA": "HALL1_B",
+        "netB": "VM_18V",
+        "x": 1750.39,
+        "y": 991.59
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "HALL2_A",
+        "x": 1894.14,
+        "y": 1330.95
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "HALL2_B",
+        "x": 2934.47,
+        "y": 407.81
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "HALL2_C",
+        "x": 3271.23,
+        "y": 177.26
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "HALL3_A",
+        "x": 1930.39,
+        "y": 1298.79
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "HALL3_B",
+        "x": 2958.39,
+        "y": 386.59
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "NFAULT_B",
+        "x": 1708.86,
+        "y": 1495.37
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "NFAULT_C",
+        "x": 2096.42,
+        "y": 1151.46
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "NSLEEP_C",
+        "x": 1968.12,
+        "y": 1265.31
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "PWM_V_C",
+        "x": 1860.22,
+        "y": 1361.05
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "SOA_B",
+        "x": 1753.85,
+        "y": 1455.44
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "SOA_DRV_C",
+        "x": 2784.19,
+        "y": 541.16
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "SOB_DRV_C",
+        "x": 2805.73,
+        "y": 522.05
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "SOC_DRV_C",
+        "x": 2821.79,
+        "y": 507.8
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "VBUS_ADC",
+        "x": 1861.1,
+        "y": 1360.27
+      },
+      {
+        "netA": "HALL1_C",
+        "netB": "VM_18V",
+        "x": 2070.04,
+        "y": 1174.87
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "HALL2_B",
+        "x": 1995.45,
+        "y": 792.19
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "HALL2_C",
+        "x": 1888.98,
+        "y": 1358.41
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "HALL3_A",
+        "x": 1838.25,
+        "y": 1699.82
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "HALL3_B",
+        "x": 1990.38,
+        "y": 819.12
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "HALL3_C",
+        "x": 1873.82,
+        "y": 1439.03
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "NFAULT_B",
+        "x": 1863.38,
+        "y": 1494.53
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "NFAULT_C",
+        "x": 1915.89,
+        "y": 1215.31
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "NSLEEP_B",
+        "x": 1849.56,
+        "y": 1568.06
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "NSLEEP_C",
+        "x": 1903.37,
+        "y": 1281.87
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "PWM_U_B",
+        "x": 2471.61,
+        "y": 1807.54
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "PWM_U_C",
+        "x": 1833.7,
+        "y": 1652.38
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "PWM_V_B",
+        "x": 2448.17,
+        "y": 1803.55
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "PWM_V_C",
+        "x": 1891.36,
+        "y": 1345.76
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "PWM_W_B",
+        "x": 2424.57,
+        "y": 1799.54
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "PWM_W_C",
+        "x": 2209.14,
+        "y": 1762.9
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOA_A",
+        "x": 1959.62,
+        "y": 1720.46
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOA_A",
+        "x": 1833.65,
+        "y": 1652.66
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOA_B",
+        "x": 1877.57,
+        "y": 1419.07
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOA_C",
+        "x": 1971.51,
+        "y": 919.47
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOB_A",
+        "x": 2120.67,
+        "y": 1747.85
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOB_A",
+        "x": 1839.55,
+        "y": 1621.28
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOB_B",
+        "x": 1844,
+        "y": 1700.8
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOB_C",
+        "x": 1981.59,
+        "y": 865.89
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOC_A",
+        "x": 1845.2,
+        "y": 1591.22
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOC_A",
+        "x": 2515.48,
+        "y": 1815
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOC_A",
+        "x": 2428.34,
+        "y": 1800.18
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOC_B",
+        "x": 1857.61,
+        "y": 1703.11
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "SOC_C",
+        "x": 1991.74,
+        "y": 811.89
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "VBUS_ADC",
+        "x": 1961.2,
+        "y": 974.3
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "VBUS_ADC",
+        "x": 1969.48,
+        "y": 930.3
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "VM_18V",
+        "x": 3187.27,
+        "y": 1929.25
+      },
+      {
+        "netA": "HALL2_A",
+        "netB": "VM_18V",
+        "x": 1946.45,
+        "y": 1052.75
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "HALL2_C",
+        "x": 2961.58,
+        "y": 441.86
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "HALL3_A",
+        "x": 2060.29,
+        "y": 733.41
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "HALL3_B",
+        "x": 3131.7,
+        "y": 655.62
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "HALL3_B",
+        "x": 2750.36,
+        "y": 176.48
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "HALL3_B",
+        "x": 1622.28,
+        "y": 1130.39
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "HALL3_C",
+        "x": 3249.9,
+        "y": 804.14
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "HSE_IN",
+        "x": 1461.18,
+        "y": 1276.39
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "LED_3V3_A",
+        "x": 1744.08,
+        "y": 1020
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NFAULT_A",
+        "x": 1177.79,
+        "y": 1533.23
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NFAULT_B",
+        "x": 1216.62,
+        "y": 1498.04
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NFAULT_C",
+        "x": 1280.71,
+        "y": 1439.95
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NFAULT_C",
+        "x": 3212.25,
+        "y": 756.83
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NFAULT_C",
+        "x": 3328.83,
+        "y": 903.3
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NFAULT_C",
+        "x": 3349.34,
+        "y": 929.07
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NSLEEP_A",
+        "x": 1042.1,
+        "y": 1656.21
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NSLEEP_B",
+        "x": 1090.8,
+        "y": 1612.07
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NSLEEP_C",
+        "x": 3252.76,
+        "y": 807.73
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "NSLEEP_C",
+        "x": 1278.94,
+        "y": 1441.56
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "SOB_DRV_C",
+        "x": 2419.62,
+        "y": 407.76
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "SOC_C",
+        "x": 2521.97,
+        "y": 315
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "SOC_C",
+        "x": 2114.36,
+        "y": 684.41
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "SOC_DRV_C",
+        "x": 2483.91,
+        "y": 349.49
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "VBUS_ADC",
+        "x": 1968.62,
+        "y": 816.5
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "VM_18V",
+        "x": 1769.02,
+        "y": 997.4
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "VM_18V",
+        "x": 2963.59,
+        "y": 444.4
+      },
+      {
+        "netA": "HALL2_B",
+        "netB": "VM_18V",
+        "x": 3284.86,
+        "y": 848.06
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "HALL3_A",
+        "x": 1923.46,
+        "y": 1328.94
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "HALL3_B",
+        "x": 2982.48,
+        "y": 424
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "HALL3_C",
+        "x": 3483.87,
+        "y": 346.47
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "NFAULT_B",
+        "x": 1728.83,
+        "y": 1495.26
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "NFAULT_C",
+        "x": 2155.69,
+        "y": 1130.5
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "NSLEEP_C",
+        "x": 2010.66,
+        "y": 1254.43
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "PWM_V_C",
+        "x": 1920.59,
+        "y": 1331.4
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "SOA_B",
+        "x": 1786.74,
+        "y": 1445.77
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "SOA_DRV_C",
+        "x": 2837.65,
+        "y": 547.76
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "SOB_DRV_C",
+        "x": 2851.79,
+        "y": 535.68
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "SOC_DRV_C",
+        "x": 2862.24,
+        "y": 526.75
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "VBUS_ADC",
+        "x": 1856.92,
+        "y": 1385.8
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "VM_18V",
+        "x": 2084.46,
+        "y": 1191.37
+      },
+      {
+        "netA": "HALL2_C",
+        "netB": "VM_18V",
+        "x": 2958.61,
+        "y": 444.4
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "HALL3_B",
+        "x": 2052.71,
+        "y": 766.41
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "HALL3_C",
+        "x": 1901.05,
+        "y": 1426.47
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "MOT_U_A",
+        "x": 3313.9,
+        "y": 2077.54
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "MOT_V_A",
+        "x": 3560.69,
+        "y": 2130.75
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "MOT_W_A",
+        "x": 3517.24,
+        "y": 2121.38
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "NFAULT_A",
+        "x": 1826.37,
+        "y": 1751.51
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "NFAULT_A",
+        "x": 1870.53,
+        "y": 1766.37
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "NFAULT_B",
+        "x": 1885.44,
+        "y": 1494.41
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "NFAULT_C",
+        "x": 1952.55,
+        "y": 1202.34
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "NSLEEP_B",
+        "x": 1868.78,
+        "y": 1566.95
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "NSLEEP_C",
+        "x": 1936.21,
+        "y": 1273.47
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "PWM_U_B",
+        "x": 2340.54,
+        "y": 1867.7
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "PWM_U_C",
+        "x": 1852.03,
+        "y": 1639.82
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "PWM_V_B",
+        "x": 2319.61,
+        "y": 1863.19
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "PWM_V_C",
+        "x": 1923.19,
+        "y": 1330.12
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "PWM_W_B",
+        "x": 2298.51,
+        "y": 1858.64
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "PWM_W_C",
+        "x": 2153.67,
+        "y": 1827.41
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOA_A",
+        "x": 2161.45,
+        "y": 1829.09
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOA_A",
+        "x": 1847.38,
+        "y": 1660.05
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOA_B",
+        "x": 1904.58,
+        "y": 1411.13
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOA_C",
+        "x": 2028.75,
+        "y": 870.71
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOB_A",
+        "x": 2513.56,
+        "y": 1905
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOB_A",
+        "x": 1854.72,
+        "y": 1628.11
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOB_A",
+        "x": 2429.41,
+        "y": 1886.86
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOB_B",
+        "x": 1836.52,
+        "y": 1707.32
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOB_C",
+        "x": 2043.23,
+        "y": 807.69
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOC_A",
+        "x": 1861.83,
+        "y": 1597.18
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOC_B",
+        "x": 1831.15,
+        "y": 1730.69
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOC_C",
+        "x": 2058.12,
+        "y": 742.88
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "SOC_DRV_A",
+        "x": 2678.09,
+        "y": 1940.47
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "VM_18V",
+        "x": 1982.02,
+        "y": 1074.1
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "VM_18V",
+        "x": 1988.56,
+        "y": 1045.6
+      },
+      {
+        "netA": "HALL3_A",
+        "netB": "VM_18V",
+        "x": 2871.09,
+        "y": 1982.08
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "HALL3_C",
+        "x": 3232.54,
+        "y": 812.15
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "HSE_IN",
+        "x": 1460.09,
+        "y": 1267.54
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "LED_3V3_A",
+        "x": 1752.82,
+        "y": 1020
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "MOT_V_B",
+        "x": 3598.66,
+        "y": 1380.46
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "MOT_W_B",
+        "x": 3579.06,
+        "y": 1350.03
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "NFAULT_A",
+        "x": 1154.97,
+        "y": 1525.55
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "NFAULT_B",
+        "x": 1187.31,
+        "y": 1498.2
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "NFAULT_C",
+        "x": 3199.75,
+        "y": 761.25
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "NFAULT_C",
+        "x": 1238.57,
+        "y": 1454.86
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "NSLEEP_A",
+        "x": 1010.34,
+        "y": 1647.85
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "NSLEEP_B",
+        "x": 1049.84,
+        "y": 1614.45
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "NSLEEP_C",
+        "x": 3254.89,
+        "y": 846.85
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "NSLEEP_C",
+        "x": 1243.61,
+        "y": 1450.59
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "SOB_C",
+        "x": 2380.42,
+        "y": 489.3
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "SOB_C",
+        "x": 2480.11,
+        "y": 405
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "SOB_DRV_C",
+        "x": 2462.01,
+        "y": 420.31
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "SOC_C",
+        "x": 2586.55,
+        "y": 315
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "SOC_C",
+        "x": 1960.41,
+        "y": 844.46
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "SOC_DRV_C",
+        "x": 2523.71,
+        "y": 368.14
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "VBUS_ADC",
+        "x": 1968.78,
+        "y": 837.39
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "VM_18V",
+        "x": 3287.54,
+        "y": 897.53
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "VM_18V",
+        "x": 2995.63,
+        "y": 444.4
+      },
+      {
+        "netA": "HALL3_B",
+        "netB": "VM_18V",
+        "x": 1776.71,
+        "y": 999.8
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "MOT_U_C",
+        "x": 3555.95,
+        "y": 662.93
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "MOT_V_C",
+        "x": 3600.94,
+        "y": 630.45
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "MOT_W_C",
+        "x": 3587.23,
+        "y": 597.21
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "NFAULT_B",
+        "x": 1752.23,
+        "y": 1495.13
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "NFAULT_C",
+        "x": 3286.78,
+        "y": 787.12
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "NSLEEP_C",
+        "x": 2601.35,
+        "y": 1103.37
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "NSLEEP_C",
+        "x": 3252.5,
+        "y": 802.94
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "PWM_U_C",
+        "x": 2705.05,
+        "y": 1055.52
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "PWM_W_C",
+        "x": 2891.32,
+        "y": 969.58
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "SOA_B",
+        "x": 1986.48,
+        "y": 1387.05
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "SOB_B",
+        "x": 2489.44,
+        "y": 1155
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "SOB_B",
+        "x": 2447.54,
+        "y": 1174.33
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "SOB_DRV_B",
+        "x": 2458.51,
+        "y": 1169.27
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "SOC_B",
+        "x": 2299.16,
+        "y": 1242.79
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "SOC_DRV_B",
+        "x": 2546.35,
+        "y": 1128.74
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "SW_BK_C",
+        "x": 3321.07,
+        "y": 771.3
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "VBUS_ADC",
+        "x": 1846.1,
+        "y": 1451.82
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "VM_18V",
+        "x": 2178.15,
+        "y": 1298.62
+      },
+      {
+        "netA": "HALL3_C",
+        "netB": "VM_18V",
+        "x": 3281.69,
+        "y": 789.47
+      },
+      {
+        "netA": "HSE_IN",
+        "netB": "NFAULT_B",
+        "x": 1488.34,
+        "y": 1496.56
+      },
+      {
+        "netA": "HSE_IN",
+        "netB": "NFAULT_C",
+        "x": 1472.97,
+        "y": 1371.96
+      },
+      {
+        "netA": "HSE_IN",
+        "netB": "NSLEEP_C",
+        "x": 1475.36,
+        "y": 1391.33
+      },
+      {
+        "netA": "HSE_IN",
+        "netB": "SOA_C",
+        "x": 1469.88,
+        "y": 1346.89
+      },
+      {
+        "netA": "HSE_IN",
+        "netB": "SOB_C",
+        "x": 1470.12,
+        "y": 1348.84
+      },
+      {
+        "netA": "HSE_IN",
+        "netB": "SOC_C",
+        "x": 1470.7,
+        "y": 1353.57
+      },
+      {
+        "netA": "HSE_OUT",
+        "netB": "NFAULT_B",
+        "x": 1508.7,
+        "y": 1496.45
+      },
+      {
+        "netA": "HSE_OUT",
+        "netB": "NFAULT_C",
+        "x": 1534.48,
+        "y": 1350.2
+      },
+      {
+        "netA": "HSE_OUT",
+        "netB": "NSLEEP_C",
+        "x": 1529.68,
+        "y": 1377.43
+      },
+      {
+        "netA": "LED_3V3_A",
+        "netB": "SOC_C",
+        "x": 1791.56,
+        "y": 1020
+      },
+      {
+        "netA": "MODE_A",
+        "netB": "PWM_U_A",
+        "x": 3027.09,
+        "y": 2245.1
+      },
+      {
+        "netA": "MODE_A",
+        "netB": "PWM_V_A",
+        "x": 3028.37,
+        "y": 2242.83
+      },
+      {
+        "netA": "MODE_A",
+        "netB": "PWM_W_A",
+        "x": 3029.67,
+        "y": 2240.51
+      },
+      {
+        "netA": "MODE_B",
+        "netB": "NFAULT_B",
+        "x": 3030.98,
+        "y": 1488.19
+      },
+      {
+        "netA": "MODE_B",
+        "netB": "NSLEEP_B",
+        "x": 3024.38,
+        "y": 1499.92
+      },
+      {
+        "netA": "MODE_B",
+        "netB": "PWM_U_B",
+        "x": 2983.52,
+        "y": 1572.58
+      },
+      {
+        "netA": "MODE_B",
+        "netB": "PWM_V_B",
+        "x": 2996.73,
+        "y": 1549.09
+      },
+      {
+        "netA": "MODE_B",
+        "netB": "PWM_W_B",
+        "x": 3010.33,
+        "y": 1524.91
+      },
+      {
+        "netA": "MODE_C",
+        "netB": "NFAULT_C",
+        "x": 2972.89,
+        "y": 841.48
+      },
+      {
+        "netA": "MODE_C",
+        "netB": "PWM_U_C",
+        "x": 2944.93,
+        "y": 891.21
+      },
+      {
+        "netA": "MODE_C",
+        "netB": "PWM_V_C",
+        "x": 2993.88,
+        "y": 804.16
+      },
+      {
+        "netA": "MOT_U_A",
+        "netB": "MOT_V_A",
+        "x": 3447.2,
+        "y": 2131.6
+      },
+      {
+        "netA": "MOT_U_A",
+        "netB": "MOT_W_A",
+        "x": 3469.25,
+        "y": 2137.95
+      },
+      {
+        "netA": "MOT_U_B",
+        "netB": "MOT_V_B",
+        "x": 3447.2,
+        "y": 1381.6
+      },
+      {
+        "netA": "MOT_U_B",
+        "netB": "MOT_W_B",
+        "x": 3469.25,
+        "y": 1387.95
+      },
+      {
+        "netA": "MOT_U_C",
+        "netB": "MOT_V_C",
+        "x": 3447.2,
+        "y": 631.6
+      },
+      {
+        "netA": "MOT_U_C",
+        "netB": "MOT_W_C",
+        "x": 3469.25,
+        "y": 637.95
+      },
+      {
+        "netA": "MOT_V_A",
+        "netB": "MOT_W_A",
+        "x": 3488.54,
+        "y": 2131.29
+      },
+      {
+        "netA": "MOT_V_B",
+        "netB": "MOT_W_B",
+        "x": 3488.54,
+        "y": 1381.29
+      },
+      {
+        "netA": "MOT_V_C",
+        "netB": "MOT_W_C",
+        "x": 3488.54,
+        "y": 631.29
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "NRST",
+        "x": 1691.16,
+        "y": 1706.01
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "NSLEEP_B",
+        "x": 1364.83,
+        "y": 1596.18
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "PWM_U_B",
+        "x": 2269.07,
+        "y": 1900.5
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "PWM_V_B",
+        "x": 2251.74,
+        "y": 1894.67
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "PWM_V_C",
+        "x": 1374.77,
+        "y": 1599.52
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "PWM_W_B",
+        "x": 2234.23,
+        "y": 1888.78
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "PWM_W_C",
+        "x": 2130.83,
+        "y": 1853.98
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "SOA_A",
+        "x": 2549.85,
+        "y": 1995
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "SOA_A",
+        "x": 2335.95,
+        "y": 1923.01
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "SOA_DRV_A",
+        "x": 2630.7,
+        "y": 2022.21
+      },
+      {
+        "netA": "NFAULT_A",
+        "netB": "VM_18V",
+        "x": 2734.07,
+        "y": 2057
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "NFAULT_C",
+        "x": 1114.91,
+        "y": 1498.59
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "NSLEEP_B",
+        "x": 3246.87,
+        "y": 1487.02
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "NSLEEP_B",
+        "x": 3248.91,
+        "y": 1487.01
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "PWM_U_B",
+        "x": 3169.02,
+        "y": 1487.44
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "PWM_U_C",
+        "x": 2065.75,
+        "y": 1493.43
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "PWM_V_B",
+        "x": 3129.17,
+        "y": 1487.66
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "PWM_V_C",
+        "x": 1585.43,
+        "y": 1496.04
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "PWM_W_B",
+        "x": 3089.32,
+        "y": 1487.87
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "PWM_W_C",
+        "x": 2442.62,
+        "y": 1491.38
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "SOA_B",
+        "x": 1616.33,
+        "y": 1495.87
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "SOA_C",
+        "x": 1292.96,
+        "y": 1497.62
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "SOB_B",
+        "x": 2081.83,
+        "y": 1493.34
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "SOB_C",
+        "x": 1312.65,
+        "y": 1497.52
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "SOC_B",
+        "x": 2058.7,
+        "y": 1493.47
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "SOC_C",
+        "x": 1332.34,
+        "y": 1497.41
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "VBUS_ADC",
+        "x": 1839.08,
+        "y": 1494.66
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "VM_18V",
+        "x": 2396.39,
+        "y": 1491.63
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "VM_18V",
+        "x": 3280.64,
+        "y": 1520.18
+      },
+      {
+        "netA": "NFAULT_B",
+        "netB": "VM_18V",
+        "x": 2346.99,
+        "y": 1491.9
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "NSLEEP_C",
+        "x": 3249.27,
+        "y": 743.74
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "NSLEEP_C",
+        "x": 1268.94,
+        "y": 1444.12
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "PWM_U_C",
+        "x": 3065.16,
+        "y": 808.85
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "PWM_V_C",
+        "x": 2776.53,
+        "y": 910.93
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "PWM_W_C",
+        "x": 3013.96,
+        "y": 826.96
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "SOA_C",
+        "x": 1417.38,
+        "y": 1391.62
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "SOB_C",
+        "x": 1429.26,
+        "y": 1387.42
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "SOC_C",
+        "x": 1442.73,
+        "y": 1382.65
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "VBUS_ADC",
+        "x": 1882.94,
+        "y": 1226.96
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "VM_18V",
+        "x": 3280.64,
+        "y": 770.18
+      },
+      {
+        "netA": "NFAULT_C",
+        "netB": "VM_18V",
+        "x": 2060.65,
+        "y": 1164.11
+      },
+      {
+        "netA": "NRST",
+        "netB": "NSLEEP_A",
+        "x": 1811.27,
+        "y": 1858.61
+      },
+      {
+        "netA": "NRST",
+        "netB": "NSLEEP_B",
+        "x": 1594.25,
+        "y": 1582.87
+      },
+      {
+        "netA": "NRST",
+        "netB": "PWM_U_A",
+        "x": 2154.82,
+        "y": 2295.11
+      },
+      {
+        "netA": "NRST",
+        "netB": "PWM_U_B",
+        "x": 1956.99,
+        "y": 2043.74
+      },
+      {
+        "netA": "NRST",
+        "netB": "PWM_V_A",
+        "x": 2153.55,
+        "y": 2293.49
+      },
+      {
+        "netA": "NRST",
+        "netB": "PWM_V_B",
+        "x": 1949.87,
+        "y": 2034.7
+      },
+      {
+        "netA": "NRST",
+        "netB": "PWM_V_C",
+        "x": 1542.5,
+        "y": 1517.13
+      },
+      {
+        "netA": "NRST",
+        "netB": "PWM_W_A",
+        "x": 2152.26,
+        "y": 2291.84
+      },
+      {
+        "netA": "NRST",
+        "netB": "PWM_W_B",
+        "x": 1942.62,
+        "y": 2025.5
+      },
+      {
+        "netA": "NRST",
+        "netB": "PWM_W_C",
+        "x": 1962.08,
+        "y": 2050.22
+      },
+      {
+        "netA": "NSLEEP_A",
+        "netB": "PWM_U_B",
+        "x": 2160.27,
+        "y": 1950.44
+      },
+      {
+        "netA": "NSLEEP_A",
+        "netB": "PWM_V_B",
+        "x": 2141.92,
+        "y": 1945.61
+      },
+      {
+        "netA": "NSLEEP_A",
+        "netB": "PWM_V_C",
+        "x": 1183.58,
+        "y": 1693.44
+      },
+      {
+        "netA": "NSLEEP_A",
+        "netB": "PWM_W_B",
+        "x": 2123.4,
+        "y": 1940.74
+      },
+      {
+        "netA": "NSLEEP_A",
+        "netB": "PWM_W_C",
+        "x": 2068.62,
+        "y": 1926.32
+      },
+      {
+        "netA": "NSLEEP_A",
+        "netB": "VM_18V",
+        "x": 2679.21,
+        "y": 2086.99
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "PWM_U_B",
+        "x": 3158.82,
+        "y": 1492.12
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "PWM_U_C",
+        "x": 1966.71,
+        "y": 1561.27
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "PWM_V_B",
+        "x": 3113.92,
+        "y": 1494.73
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "PWM_V_C",
+        "x": 1383.82,
+        "y": 1595.08
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "PWM_W_B",
+        "x": 3069.16,
+        "y": 1497.32
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "PWM_W_C",
+        "x": 2404.35,
+        "y": 1535.88
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "SOA_A",
+        "x": 1693.31,
+        "y": 1577.13
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "SOB_A",
+        "x": 1735.99,
+        "y": 1574.65
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "SOB_B",
+        "x": 2006.61,
+        "y": 1558.95
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "SOC_A",
+        "x": 1790.18,
+        "y": 1571.51
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "SOC_B",
+        "x": 1995.26,
+        "y": 1559.61
+      },
+      {
+        "netA": "NSLEEP_B",
+        "netB": "VBUS_ADC",
+        "x": 1826.84,
+        "y": 1569.38
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "PWM_U_C",
+        "x": 2655.37,
+        "y": 1089.55
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "PWM_V_C",
+        "x": 2149.61,
+        "y": 1218.89
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "PWM_W_C",
+        "x": 2825.59,
+        "y": 1046.02
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "SOA_C",
+        "x": 1393,
+        "y": 1412.39
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "SOB_C",
+        "x": 1406.45,
+        "y": 1408.95
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "SOC_B",
+        "x": 2378.14,
+        "y": 1160.45
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "SOC_C",
+        "x": 1421.01,
+        "y": 1405.22
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "SOC_DRV_B",
+        "x": 2530.73,
+        "y": 1121.43
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "VBUS_ADC",
+        "x": 1872.66,
+        "y": 1289.72
+      },
+      {
+        "netA": "NSLEEP_C",
+        "netB": "VM_18V",
+        "x": 2116.01,
+        "y": 1227.49
+      },
+      {
+        "netA": "PWM_U_A",
+        "netB": "PWM_U_B",
+        "x": 1302.93,
+        "y": 2343.94
+      },
+      {
+        "netA": "PWM_U_A",
+        "netB": "PWM_V_B",
+        "x": 1280.43,
+        "y": 2345.23
+      },
+      {
+        "netA": "PWM_U_A",
+        "netB": "PWM_W_B",
+        "x": 1257.89,
+        "y": 2346.53
+      },
+      {
+        "netA": "PWM_U_B",
+        "netB": "PWM_V_A",
+        "x": 1305.91,
+        "y": 2342.58
+      },
+      {
+        "netA": "PWM_U_B",
+        "netB": "PWM_W_A",
+        "x": 1308.95,
+        "y": 2341.18
+      },
+      {
+        "netA": "PWM_U_B",
+        "netB": "PWM_W_C",
+        "x": 1974.6,
+        "y": 2035.66
+      },
+      {
+        "netA": "PWM_U_B",
+        "netB": "SOA_A",
+        "x": 2282.6,
+        "y": 1894.3
+      },
+      {
+        "netA": "PWM_U_B",
+        "netB": "SOB_A",
+        "x": 2363.48,
+        "y": 1857.17
+      },
+      {
+        "netA": "PWM_U_B",
+        "netB": "SOC_A",
+        "x": 2461.65,
+        "y": 1812.11
+      },
+      {
+        "netA": "PWM_U_B",
+        "netB": "SOC_DRV_A",
+        "x": 2432.6,
+        "y": 1825.45
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "PWM_W_C",
+        "x": 2978.47,
+        "y": 868.23
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOA_A",
+        "x": 1833.45,
+        "y": 1652.55
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOA_B",
+        "x": 2397.4,
+        "y": 1266.25
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOA_DRV_B",
+        "x": 2425.66,
+        "y": 1246.9
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOB_A",
+        "x": 1863.41,
+        "y": 1632.02
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOB_B",
+        "x": 2559.82,
+        "y": 1155
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOB_B",
+        "x": 2140.16,
+        "y": 1442.46
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOB_DRV_B",
+        "x": 2514.7,
+        "y": 1185.9
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOC_A",
+        "x": 1896.27,
+        "y": 1609.52
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOC_B",
+        "x": 2045.32,
+        "y": 1507.42
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "SOC_DRV_B",
+        "x": 2577.11,
+        "y": 1143.16
+      },
+      {
+        "netA": "PWM_U_C",
+        "netB": "VM_18V",
+        "x": 2242.54,
+        "y": 1372.33
+      },
+      {
+        "netA": "PWM_V_A",
+        "netB": "PWM_V_B",
+        "x": 1283.34,
+        "y": 2343.89
+      },
+      {
+        "netA": "PWM_V_A",
+        "netB": "PWM_W_B",
+        "x": 1260.73,
+        "y": 2345.2
+      },
+      {
+        "netA": "PWM_V_B",
+        "netB": "PWM_W_A",
+        "x": 1286.32,
+        "y": 2342.51
+      },
+      {
+        "netA": "PWM_V_B",
+        "netB": "PWM_W_C",
+        "x": 1992.38,
+        "y": 2014.98
+      },
+      {
+        "netA": "PWM_V_B",
+        "netB": "SOA_A",
+        "x": 2268.69,
+        "y": 1886.81
+      },
+      {
+        "netA": "PWM_V_B",
+        "netB": "SOB_A",
+        "x": 2347.8,
+        "y": 1850.11
+      },
+      {
+        "netA": "PWM_V_B",
+        "netB": "SOC_A",
+        "x": 2443.63,
+        "y": 1805.66
+      },
+      {
+        "netA": "PWM_V_B",
+        "netB": "SOC_DRV_A",
+        "x": 2416.86,
+        "y": 1818.08
+      },
+      {
+        "netA": "PWM_V_C",
+        "netB": "PWM_W_C",
+        "x": 3062.59,
+        "y": 770.41
+      },
+      {
+        "netA": "PWM_V_C",
+        "netB": "SOA_A",
+        "x": 1563.07,
+        "y": 1507.02
+      },
+      {
+        "netA": "PWM_V_C",
+        "netB": "SOB_A",
+        "x": 1573.93,
+        "y": 1501.69
+      },
+      {
+        "netA": "PWM_V_C",
+        "netB": "SOC_DRV_B",
+        "x": 2437.22,
+        "y": 1077.61
+      },
+      {
+        "netA": "PWM_V_C",
+        "netB": "VBUS_ADC",
+        "x": 1861.04,
+        "y": 1360.65
+      },
+      {
+        "netA": "PWM_V_C",
+        "netB": "VM_18V",
+        "x": 2120.85,
+        "y": 1233.02
+      },
+      {
+        "netA": "PWM_W_A",
+        "netB": "PWM_W_B",
+        "x": 1263.64,
+        "y": 2343.83
+      },
+      {
+        "netA": "PWM_W_B",
+        "netB": "PWM_W_C",
+        "x": 2010.84,
+        "y": 1993.51
+      },
+      {
+        "netA": "PWM_W_B",
+        "netB": "SOA_A",
+        "x": 2254.6,
+        "y": 1879.23
+      },
+      {
+        "netA": "PWM_W_B",
+        "netB": "SOB_A",
+        "x": 2331.93,
+        "y": 1842.97
+      },
+      {
+        "netA": "PWM_W_B",
+        "netB": "SOC_A",
+        "x": 2425.43,
+        "y": 1799.14
+      },
+      {
+        "netA": "PWM_W_C",
+        "netB": "SOA_A",
+        "x": 2155.14,
+        "y": 1825.7
+      },
+      {
+        "netA": "PWM_W_C",
+        "netB": "SOA_DRV_B",
+        "x": 2631.05,
+        "y": 1272.26
+      },
+      {
+        "netA": "PWM_W_C",
+        "netB": "SOB_A",
+        "x": 2193.78,
+        "y": 1780.77
+      },
+      {
+        "netA": "PWM_W_C",
+        "netB": "SOB_DRV_B",
+        "x": 2666.63,
+        "y": 1230.88
+      },
+      {
+        "netA": "PWM_W_C",
+        "netB": "SOC_A",
+        "x": 2236.27,
+        "y": 1731.35
+      },
+      {
+        "netA": "PWM_W_C",
+        "netB": "SOC_DRV_B",
+        "x": 2694.69,
+        "y": 1198.25
+      },
+      {
+        "netA": "PWM_W_C",
+        "netB": "VM_18V",
+        "x": 2483.24,
+        "y": 1444.15
+      },
+      {
+        "netA": "SOA_A",
+        "netB": "SOB_B",
+        "x": 1874.18,
+        "y": 1674.47
+      },
+      {
+        "netA": "SOA_A",
+        "netB": "SOC_B",
+        "x": 1881.37,
+        "y": 1678.34
+      },
+      {
+        "netA": "SOA_B",
+        "netB": "SOA_DRV_B",
+        "x": 2452.13,
+        "y": 1250.16
+      },
+      {
+        "netA": "SOA_B",
+        "netB": "SOB_B",
+        "x": 2314.08,
+        "y": 1290.75
+      },
+      {
+        "netA": "SOA_B",
+        "netB": "SOC_B",
+        "x": 2229.23,
+        "y": 1315.69
+      },
+      {
+        "netA": "SOA_B",
+        "netB": "VBUS_ADC",
+        "x": 1850.15,
+        "y": 1427.13
+      },
+      {
+        "netA": "SOA_B",
+        "netB": "VM_18V",
+        "x": 2200.45,
+        "y": 1324.15
+      },
+      {
+        "netA": "SOA_C",
+        "netB": "SOA_DRV_C",
+        "x": 2462.18,
+        "y": 501.41
+      },
+      {
+        "netA": "SOA_C",
+        "netB": "SOB_C",
+        "x": 1493.47,
+        "y": 1326.79
+      },
+      {
+        "netA": "SOA_C",
+        "netB": "SOC_C",
+        "x": 1510.07,
+        "y": 1312.64
+      },
+      {
+        "netA": "SOA_C",
+        "netB": "VBUS_ADC",
+        "x": 1969.41,
+        "y": 921.27
+      },
+      {
+        "netA": "SOA_C",
+        "netB": "VM_18V",
+        "x": 1850.3,
+        "y": 1022.75
+      },
+      {
+        "netA": "SOA_DRV_A",
+        "netB": "SOB_DRV_A",
+        "x": 2931.92,
+        "y": 2059.4
+      },
+      {
+        "netA": "SOA_DRV_A",
+        "netB": "SOC_DRV_A",
+        "x": 2931.92,
+        "y": 2059.4
+      },
+      {
+        "netA": "SOA_DRV_A",
+        "netB": "VM_18V",
+        "x": 2766.93,
+        "y": 2039.03
+      },
+      {
+        "netA": "SOA_DRV_B",
+        "netB": "SOB_DRV_B",
+        "x": 2931.92,
+        "y": 1309.4
+      },
+      {
+        "netA": "SOA_DRV_B",
+        "netB": "SOC_DRV_B",
+        "x": 2931.92,
+        "y": 1309.4
+      },
+      {
+        "netA": "SOA_DRV_B",
+        "netB": "VM_18V",
+        "x": 2766.93,
+        "y": 1289.03
+      },
+      {
+        "netA": "SOA_DRV_C",
+        "netB": "SOB_DRV_C",
+        "x": 2931.92,
+        "y": 559.4
+      },
+      {
+        "netA": "SOA_DRV_C",
+        "netB": "SOC_DRV_C",
+        "x": 2931.92,
+        "y": 559.4
+      },
+      {
+        "netA": "SOB_A",
+        "netB": "SOB_B",
+        "x": 1902.61,
+        "y": 1649.67
+      },
+      {
+        "netA": "SOB_A",
+        "netB": "SOC_B",
+        "x": 1906.98,
+        "y": 1651.64
+      },
+      {
+        "netA": "SOB_A",
+        "netB": "SOC_DRV_A",
+        "x": 2602.38,
+        "y": 1905
+      },
+      {
+        "netA": "SOB_B",
+        "netB": "SOB_DRV_B",
+        "x": 2454.65,
+        "y": 1168.13
+      },
+      {
+        "netA": "SOB_B",
+        "netB": "SOC_A",
+        "x": 1933.39,
+        "y": 1622.82
+      },
+      {
+        "netA": "SOB_B",
+        "netB": "SOC_B",
+        "x": 1940.94,
+        "y": 1616.24
+      },
+      {
+        "netA": "SOB_B",
+        "netB": "SOC_DRV_B",
+        "x": 2602.38,
+        "y": 1155
+      },
+      {
+        "netA": "SOB_B",
+        "netB": "VM_18V",
+        "x": 2233.03,
+        "y": 1361.45
+      },
+      {
+        "netA": "SOB_C",
+        "netB": "SOB_DRV_C",
+        "x": 2455.52,
+        "y": 418.39
+      },
+      {
+        "netA": "SOB_C",
+        "netB": "SOC_C",
+        "x": 1526.12,
+        "y": 1295.96
+      },
+      {
+        "netA": "SOB_C",
+        "netB": "SOC_DRV_C",
+        "x": 2602.38,
+        "y": 405
+      },
+      {
+        "netA": "SOB_C",
+        "netB": "VBUS_ADC",
+        "x": 1969.08,
+        "y": 877.7
+      },
+      {
+        "netA": "SOB_C",
+        "netB": "VM_18V",
+        "x": 1824.11,
+        "y": 1014.58
+      },
+      {
+        "netA": "SOB_DRV_A",
+        "netB": "SOC_DRV_A",
+        "x": 2931.92,
+        "y": 2059.4
+      },
+      {
+        "netA": "SOB_DRV_A",
+        "netB": "VM_18V",
+        "x": 2800.71,
+        "y": 2020.56
+      },
+      {
+        "netA": "SOB_DRV_B",
+        "netB": "SOC_DRV_B",
+        "x": 2931.92,
+        "y": 1309.4
+      },
+      {
+        "netA": "SOB_DRV_B",
+        "netB": "VM_18V",
+        "x": 2800.71,
+        "y": 1270.56
+      },
+      {
+        "netA": "SOB_DRV_C",
+        "netB": "SOC_DRV_C",
+        "x": 2931.92,
+        "y": 559.4
+      },
+      {
+        "netA": "SOC_A",
+        "netB": "SOC_B",
+        "x": 1934.31,
+        "y": 1623.15
+      },
+      {
+        "netA": "SOC_B",
+        "netB": "SOC_DRV_B",
+        "x": 2451.28,
+        "y": 1084.2
+      },
+      {
+        "netA": "SOC_B",
+        "netB": "VM_18V",
+        "x": 2210.3,
+        "y": 1335.43
+      },
+      {
+        "netA": "SOC_C",
+        "netB": "SOC_DRV_C",
+        "x": 2451.25,
+        "y": 334.18
+      },
+      {
+        "netA": "SOC_C",
+        "netB": "VBUS_ADC",
+        "x": 1968.77,
+        "y": 835.77
+      },
+      {
+        "netA": "SOC_C",
+        "netB": "VM_18V",
+        "x": 1803.08,
+        "y": 1008.02
+      },
+      {
+        "netA": "SOC_DRV_A",
+        "netB": "VM_18V",
+        "x": 2823,
+        "y": 2008.37
+      },
+      {
+        "netA": "SOC_DRV_B",
+        "netB": "VM_18V",
+        "x": 2823,
+        "y": 1258.37
+      },
+      {
+        "netA": "SWCLK",
+        "netB": "UART6_RX",
+        "x": 1044.46,
+        "y": 2308
+      },
+      {
+        "netA": "SWCLK",
+        "netB": "UART6_TX",
+        "x": 1109.19,
+        "y": 2344.8
+      },
+      {
+        "netA": "SW_BK_B",
+        "netB": "VM_18V",
+        "x": 3277.62,
+        "y": 1464.4
+      },
+      {
+        "netA": "SW_BK_C",
+        "netB": "VM_18V",
+        "x": 3277.62,
+        "y": 714.4
+      },
+      {
+        "netA": "UART6_RX",
+        "netB": "VCAP2",
+        "x": 1070.08,
+        "y": 2431.15
+      },
+      {
+        "netA": "VBUS_ADC",
+        "netB": "VM_18V",
+        "x": 1919.59,
+        "y": 1044.37
+      }
+    ],
+    "summary": "score 0/100 (very-hard): 150 comps, 0 short, 0 overlap, 0 off-board, 0 tight; 107 signal nets, ratsnest 113144mil, 507 crossings"
+  }
+}

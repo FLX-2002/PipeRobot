@@ -1,0 +1,14 @@
+{
+  "connections": [
+    {
+      "pin": "C_HF:1",
+      "kind": "net_label",
+      "net": "BUCK_COMP"
+    },
+    {
+      "pin": "C_HF:2",
+      "kind": "ground",
+      "net": "GND"
+    }
+  ]
+}

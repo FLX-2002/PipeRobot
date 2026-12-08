@@ -1,0 +1,125 @@
+{
+  "connections": [
+    {
+      "pin": "U2:1",
+      "kind": "net_label",
+      "net": "BUCK_BOOT"
+    },
+    {
+      "pin": "U2:4",
+      "kind": "net_label",
+      "net": "BUCK_RT"
+    },
+    {
+      "pin": "U2:5",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "U2:6",
+      "kind": "net_label",
+      "net": "BUCK_COMP"
+    },
+    {
+      "pin": "U2:8",
+      "kind": "net_label",
+      "net": "BUCK_SW"
+    },
+    {
+      "pin": "D7:1",
+      "kind": "net_label",
+      "net": "BUCK_SW"
+    },
+    {
+      "pin": "R13:2",
+      "kind": "net_label",
+      "net": "BUCK_RT"
+    },
+    {
+      "pin": "R14:2",
+      "kind": "net_label",
+      "net": "BUCK_COMP"
+    },
+    {
+      "pin": "R14:1",
+      "kind": "net_label",
+      "net": "BUCK_COMP_RC"
+    },
+    {
+      "pin": "C28:2",
+      "kind": "net_label",
+      "net": "BUCK_COMP_RC"
+    },
+    {
+      "pin": "C29:2",
+      "kind": "net_label",
+      "net": "BUCK_COMP"
+    },
+    {
+      "pin": "R6:1",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "R7:2",
+      "kind": "net_label",
+      "net": "BUCK_FB"
+    },
+    {
+      "pin": "U2:2",
+      "kind": "power",
+      "net": "VM_18V"
+    },
+    {
+      "pin": "R6:2",
+      "kind": "power",
+      "net": "+5V"
+    },
+    {
+      "pin": "U2:7",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "U2:9",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "D7:2",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R13:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C28:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "C29:1",
+      "kind": "gnd",
+      "net": "GND"
+    },
+    {
+      "pin": "R7:1",
+      "kind": "gnd",
+      "net": "GND"
+    }
+  ],
+  "rules": {
+    "avoidTitleBlock": true,
+    "avoidPinFanout": true,
+    "staggerLabels": true,
+    "offsetRange": [
+      18,
+      80
+    ],
+    "offsetStep": 6,
+    "minLabelGap": 12
+  }
+}

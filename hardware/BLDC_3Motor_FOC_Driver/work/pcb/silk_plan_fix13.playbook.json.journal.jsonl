@@ -1,0 +1,6 @@
+{"playbookSha256":"ceea22e683d0935f8232565cdfc5208efbae82930ffb15b8284739cdab6fa939","name":"silk-plan","project":"3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb","startedAt":"2026-12-02T12:51:32+08:00"}
+{"idx":1,"id":"silk-0-C201","status":"ok","ms":55}
+{"idx":2,"id":"silk-1-C301","status":"ok","ms":51}
+{"idx":3,"id":"silk-2-D8","status":"ok","ms":49}
+{"idx":4,"id":"silk-3-R13","status":"ok","ms":50}
+{"idx":5,"id":"save","status":"ok","ms":31}

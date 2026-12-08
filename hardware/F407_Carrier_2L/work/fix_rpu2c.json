@@ -1,0 +1,1 @@
+{"connections": [{"pin": "R_PU2_C:1", "kind": "net_label", "net": "+3V3"}, {"pin": "R_PU2_C:2", "kind": "net_label", "net": "HALL2_C"}]}

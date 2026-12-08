@@ -1,0 +1,177 @@
+{
+  "availability": {
+    "components": "available",
+    "copper": "not-requested",
+    "footprintNonPadPrimitives": "unsupported",
+    "layers": "available",
+    "outline": "available",
+    "routedLines": "available",
+    "rules": "available",
+    "silk": "available"
+  },
+  "bytes": 755174,
+  "capture": {
+    "windowId": "53e75190-e191-4717-b859-82337323da29",
+    "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+    "projectName": "PipeRobot_F103_Carrier_2L",
+    "documentUuid": "86cbf146df172191",
+    "documentType": "pcb",
+    "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7",
+    "startedAt": "2026-12-05T23:34:07.5214918Z",
+    "completedAt": "2026-12-05T23:34:07.8825993Z",
+    "consistency": "sequential-response-boundaries",
+    "identityVerified": true,
+    "requests": [
+      {
+        "action": "pcb.components.list",
+        "requestId": "req_4742",
+        "windowId": "53e75190-e191-4717-b859-82337323da29",
+        "startedAt": "2026-12-05T23:34:07.5214918Z",
+        "completedAt": "2026-12-05T23:34:07.6005746Z",
+        "responseCreatedAt": "2026-12-05T23:34:07.5764471Z",
+        "resultSha256": "88771a1086847a35a58e925e1e9ef8d2af89a781ad2d4e72b9c3689126350a63",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 911,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.outline.get",
+        "requestId": "req_4743",
+        "windowId": "53e75190-e191-4717-b859-82337323da29",
+        "startedAt": "2026-12-05T23:34:07.6046977Z",
+        "completedAt": "2026-12-05T23:34:07.6181501Z",
+        "responseCreatedAt": "2026-12-05T23:34:07.6171339Z",
+        "resultSha256": "6f7e68d7a3127a92ee3d239f28ae8fa3d649c315fdde1d7b66ab9837ce9080d2",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 912,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_4744",
+        "windowId": "53e75190-e191-4717-b859-82337323da29",
+        "startedAt": "2026-12-05T23:34:07.6181501Z",
+        "completedAt": "2026-12-05T23:34:07.6513547Z",
+        "responseCreatedAt": "2026-12-05T23:34:07.6343474Z",
+        "resultSha256": "48498721fa148e90e343a0b88cb177bfbadce8fd183e95560e39ea8984875b42",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 913,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.silk.list",
+        "requestId": "req_4745",
+        "windowId": "53e75190-e191-4717-b859-82337323da29",
+        "startedAt": "2026-12-05T23:34:07.6528858Z",
+        "completedAt": "2026-12-05T23:34:07.7932964Z",
+        "responseCreatedAt": "2026-12-05T23:34:07.7737542Z",
+        "resultSha256": "7827721d16351217027a12fe0d10234f78b81514c119320080b50e281a389c6d",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 914,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.drc.rules",
+        "requestId": "req_4746",
+        "windowId": "53e75190-e191-4717-b859-82337323da29",
+        "startedAt": "2026-12-05T23:34:07.7963983Z",
+        "completedAt": "2026-12-05T23:34:07.8269543Z",
+        "responseCreatedAt": "2026-12-05T23:34:07.8238988Z",
+        "resultSha256": "dbc085c8494d4e445af9d260128a36f285aa8cd789150774ccb5d6eb7946c02f",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 915,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.layers.list",
+        "requestId": "req_4747",
+        "windowId": "53e75190-e191-4717-b859-82337323da29",
+        "startedAt": "2026-12-05T23:34:07.8269543Z",
+        "completedAt": "2026-12-05T23:34:07.8825993Z",
+        "responseCreatedAt": "2026-12-05T23:34:07.8779645Z",
+        "resultSha256": "82788987d9e99a55276ecff8271586968a7ce280231693d701c7a748c4ccc9a1",
+        "context": {
+          "projectUuid": "55b4d46b5afa4e7f81e35e14e34f89f7",
+          "projectName": "PipeRobot_F103_Carrier_2L",
+          "documentUuid": "86cbf146df172191",
+          "documentType": "pcb",
+          "tabId": "86cbf146df172191@55b4d46b5afa4e7f81e35e14e34f89f7"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 916,
+          "SeqAbandoned": 0,
+          "Unordered": false,
+          "AbandonedIDs": null
+        },
+        "status": "available"
+      }
+    ]
+  },
+  "capturedAt": "2026-12-05T23:34:07.5214918Z",
+  "kind": "pcb-dump-file",
+  "partial": null,
+  "sha256": "8f1e112b69b320594243a36664fb8f4baf55730ba96c548c931a02070eabc3cf",
+  "snapshot": "pcb_after_import.json",
+  "version": 1
+}

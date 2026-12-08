@@ -1,0 +1,19 @@
+{
+  "activeUuid": "8601d4107250d68b",
+  "documents": [
+    {
+      "uuid": "bd72e44179f90a0c",
+      "type": "pcb",
+      "name": "PCB1",
+      "parent": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+      "active": false
+    },
+    {
+      "uuid": "8601d4107250d68b",
+      "type": "schematic",
+      "name": "P1",
+      "parent": "fa23acca3743b56b",
+      "active": true
+    }
+  ]
+}

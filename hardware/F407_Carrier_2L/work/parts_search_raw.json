@@ -1,0 +1,991 @@
+{
+  "buck_sct2430": {
+    "components": [
+      {
+        "description": "功能类型:降压型;工作电压:3.8V~40V;输出电压:800mV~40V;输出电流:3.5A;输出类型:可调;",
+        "footprintName": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+        "lcsc": "C509397",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SCT(芯洲科技)",
+        "manufacturerId": "SCT2430STER",
+        "name": "SCT2430STER",
+        "score": 3,
+        "symbolName": "SCT2430STER",
+        "uuid": "cc2310e3bd4249c2b3fd5ce8844e4f85"
+      }
+    ],
+    "count": 1,
+    "query": "SCT2430STER"
+  },
+  "buck_sct2432": {
+    "components": [
+      {
+        "description": "功能类型:降压型;工作电压:3.8V~40V;输出电压:800mV~40V;输出电流:3.5A;输出类型:可调;",
+        "footprintName": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+        "lcsc": "C509398",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SCT(芯洲科技)",
+        "manufacturerId": "SCT2432STER",
+        "name": "SCT2432STER",
+        "score": 3,
+        "symbolName": "SCT2432STER",
+        "uuid": "d41fc95571984484890b6f4a86324666"
+      }
+    ],
+    "count": 1,
+    "query": "SCT2432STER"
+  },
+  "buck_lmr14030": {
+    "components": [
+      {
+        "description": "功能类型:降压型;工作电压:4V~40V;输出电压:800mV~28V;输出电流:3.5A;输出类型:可调;",
+        "footprintName": "SO-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+        "lcsc": "C182078",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "LMR14030SDDAR",
+        "name": "LMR14030SDDAR",
+        "score": 3,
+        "symbolName": "LMR14030SDDAR",
+        "uuid": "a7a60d0aa2c74013bf43b0da69338ed7"
+      }
+    ],
+    "count": 1,
+    "query": "LMR14030SDDAR"
+  },
+  "ind_15u_8040": {
+    "components": [
+      {
+        "description": "电感值:15uH;精度:±20%;额定电流:2.6A;饱和电流(Isat):3.4A;类型:-;",
+        "footprintName": "IND-SMD_L8.0-W8.0",
+        "lcsc": "C16853",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Sunlord(顺络)",
+        "manufacturerId": "SWPA8040S150MT",
+        "name": "SWPA8040S150MT",
+        "score": 3,
+        "symbolName": "SWPA8040S150MT",
+        "uuid": "c9ac22e5fb4e4f6f849fe8c8c1dcf62e",
+        "value": "15uH"
+      }
+    ],
+    "count": 1,
+    "query": "SWPA8040S150MT"
+  },
+  "ind_22u_8040": {
+    "components": [
+      {
+        "description": "电感值:22uH;精度:±20%;额定电流:2.1A;饱和电流(Isat):2.4A;类型:-;",
+        "footprintName": "IND-SMD_L8.0-W8.0",
+        "lcsc": "C15857",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Sunlord(顺络)",
+        "manufacturerId": "SWPA8040S220MT",
+        "name": "SWPA8040S220MT",
+        "score": 3,
+        "symbolName": "SWPA8040S220MT",
+        "uuid": "9c0cac5641a94195864859c5d0351b52",
+        "value": "22uH"
+      }
+    ],
+    "count": 1,
+    "query": "SWPA8040S220MT"
+  },
+  "ind_22u_smd": {
+    "components": [
+      {
+        "description": "电感值:22uH;精度:±20%;额定电流:2.1A;饱和电流(Isat):2.4A;类型:磁胶屏蔽电感;",
+        "footprintName": "IND-SMD_L8.0-W8.0_ABG08A40",
+        "lcsc": "C354640",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "CENKER(岑科)",
+        "manufacturerId": "CKCS8040-22uH/M",
+        "name": "CKCS8040-22uH/M",
+        "score": 6,
+        "symbolName": "CKCS8040-22UH/M",
+        "uuid": "e0d6deecb16141b3a74a6aa14e75d955",
+        "value": "22uH"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-SMD_20P-P0.80-FX6-20P-0.8SV",
+        "lcsc": "C9900098163",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "XDBF-8040-2*10P",
+        "name": "XDBF-8040-2*10P",
+        "score": 3,
+        "symbolName": "XDBF-8040-2*10P",
+        "uuid": "70598bd9733942c2b749506113e6cc9b"
+      },
+      {
+        "description": "",
+        "footprintName": "IND-SMD_L8.0-W8.0_MWPY8040",
+        "lcsc": "C7501752",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TAI-TECH(台庆)",
+        "manufacturerId": "HPC 8040NV-470M",
+        "name": "HPC 8040NV-470M",
+        "score": 3,
+        "symbolName": "HPC 8040NV-470M",
+        "uuid": "02ee973cc76e4662a440228d9857eeb3"
+      },
+      {
+        "description": "",
+        "footprintName": "IND-SMD_L8.0-W8.0_SMNR8040",
+        "lcsc": "C9900022851",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "NR8040",
+        "name": "NR8040",
+        "score": 3,
+        "symbolName": "NR8040",
+        "uuid": "400113e4b901420e91c917385df6ad8a"
+      },
+      {
+        "description": "",
+        "footprintName": "IND-SMD_L8.0-W8.0",
+        "lcsc": "C9900011297",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "DTNR8040-470M-S-Z",
+        "name": "DTNR8040-470M-S-Z",
+        "score": 3,
+        "symbolName": "DTNR8040-470M-S-Z",
+        "uuid": "f0b7f70d41cb4f4db9600c5dc562d5f6"
+      }
+    ],
+    "count": 5,
+    "query": "22uH 8040"
+  },
+  "cap_10u_50v_1206": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "CAP-TH_L12.0-W5.0-P10.00-D0.6",
+        "lcsc": "C9900014931",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "RAD104J250V",
+        "name": "RAD104J250V",
+        "score": 3,
+        "symbolName": "RAD104J250V",
+        "uuid": "a1be2c23caae4399bfaa7a5ff8d6cdf0"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+        "lcsc": "C9900023023",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "15uF 450V",
+        "name": "15uF 450V",
+        "score": 3,
+        "symbolName": "15UF 450V",
+        "uuid": "30c677ddcea64effbe9cf87a4cdb2b47"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-SMD_BD10.0-L10.3-W10.3-LS11.3-FD-1",
+        "lcsc": "C9900010952",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "220uF-50V-CC10*12",
+        "name": "220uF-50V-CC10*12",
+        "score": 3,
+        "symbolName": "220UF-50V-CC10*12",
+        "uuid": "f5828ead323f4380b564bb17564c8550"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-TH_BD25.4-P10.00-D2.3-FD",
+        "lcsc": "C9900012295",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "CAPD25F10",
+        "name": "CAPD25F10",
+        "score": 0,
+        "symbolName": "CAPD25F10",
+        "uuid": "8fe430f636884de1bd9483aa844e9de6"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-TH_L10.0-W4.0-P7.00-D0.6-S1.2",
+        "lcsc": "C9900005494",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "CAP_JNC_7R5MM",
+        "name": "CAP_JNC_7R5MM",
+        "score": 0,
+        "symbolName": "CAP_JNC_7R5MM",
+        "uuid": "d9940f2710cd4705a2cd5183e03a05c5"
+      }
+    ],
+    "count": 5,
+    "query": "10uF 50V 1206"
+  },
+  "cap_22u_25v_1206": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "CAP-SMD_BD8.0-L8.3-W8.3-LS9.3-FD-1",
+        "lcsc": "C9900017672",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "220uF/25V-SMT",
+        "name": "220uF/25V-SMT",
+        "score": 3,
+        "symbolName": "220UF/25V-SMT",
+        "uuid": "0ded4bf46f9a4b5189624aabed0a5759"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-SMD_BD8.1-L8.3-W8.3-LS9.3-FD",
+        "lcsc": "C9900016035",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "S8*10.5",
+        "name": "S8*10.5",
+        "score": 0,
+        "symbolName": "S8*10.5",
+        "uuid": "1e88e7d55c154a60869aba53003092c0"
+      },
+      {
+        "description": "正向压降(Vf):1.05V@17.5A;直流反向耐压(Vr):800V;整流电流:35A;正向浪涌电流(Ifsm):500A;",
+        "footprintName": "DIO-BG-TH_S35VB80",
+        "lcsc": "C781508",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "YANGJIE(扬杰)",
+        "manufacturerId": "S35VB80",
+        "name": "S35VB80",
+        "score": 0,
+        "symbolName": "S35VB80-A1-0000",
+        "uuid": "21d0ec69f3244058b4adca787b398193"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-SMD_BM10B-GEZK-TBT",
+        "lcsc": "C9900293172",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "BM10B-GEZK-TBT",
+        "name": "BM10B-GEZK-TBT",
+        "score": 0,
+        "symbolName": "BM10B-GEZK-TBT",
+        "uuid": "741ee18b80e94e68b9b8a7f61422ae4f"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-SMD_L3.5-W2.8-FD",
+        "lcsc": "C9900008861",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "B35281411",
+        "name": "B35281411",
+        "score": 0,
+        "symbolName": "B35281411",
+        "uuid": "a3556a8b14f84287bf4b3168537e29fd"
+      }
+    ],
+    "count": 5,
+    "query": "22uF 25V 1206"
+  },
+  "cap_100n_50v_0805": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "C0805",
+        "lcsc": "C9900011232",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "C0805C629D5GAC7800",
+        "name": "C0805C629D5GAC7800",
+        "score": 3,
+        "symbolName": "C0805C629D5GAC7800",
+        "uuid": "e5dbab18607542c89c9bad654707d4cf"
+      },
+      {
+        "description": "",
+        "footprintName": "C0805",
+        "lcsc": "C9900011191",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "C0805X100J5GAC7800",
+        "name": "C0805X100J5GAC7800",
+        "score": 3,
+        "symbolName": "C0805X100J5GAC7800",
+        "uuid": "f334f5400797411e8002891ba539d15e"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-TH_BD8.3-P3.00-D0.6-FD",
+        "lcsc": "C9900023023",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "15uF 450V",
+        "name": "15uF 450V",
+        "score": 3,
+        "symbolName": "15UF 450V",
+        "uuid": "30c677ddcea64effbe9cf87a4cdb2b47"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-TH_L12.0-W5.0-P10.00-D0.6",
+        "lcsc": "C9900014931",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "RAD104J250V",
+        "name": "RAD104J250V",
+        "score": 3,
+        "symbolName": "RAD104J250V",
+        "uuid": "a1be2c23caae4399bfaa7a5ff8d6cdf0"
+      },
+      {
+        "description": "",
+        "footprintName": "CAP-SMD_BD10.0-L10.3-W10.3-LS11.3-FD-1",
+        "lcsc": "C9900010952",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "220uF-50V-CC10*12",
+        "name": "220uF-50V-CC10*12",
+        "score": 3,
+        "symbolName": "220UF-50V-CC10*12",
+        "uuid": "f5828ead323f4380b564bb17564c8550"
+      }
+    ],
+    "count": 5,
+    "query": "100nF 50V 0805"
+  },
+  "res_100k_0805": {
+    "components": [
+      {
+        "description": "电阻类型:陶瓷电阻;阻值:100kΩ;精度:±0.1%;功率:125mW;温度系数:±25ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C5123589",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Milliohm(毫欧)",
+        "manufacturerId": "HoAR0805-1/8W-100KR-0.1%-TCR25",
+        "name": "HoAR0805-1/8W-100KR-0.1%-TCR25",
+        "score": 9,
+        "symbolName": "HOAR0805-1/8W-100KR-0.1%-TCR25",
+        "uuid": "6aad6183833c4eaeb02ed2c30b4c1cc7",
+        "value": "100kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C269740",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturerId": "RMC0805100K1%N",
+        "name": "RMC0805100K1%N",
+        "score": 9,
+        "symbolName": "RMC0805100K1%N",
+        "uuid": "7f1851ccdb434fd68f7b5920ffec84f1",
+        "value": "100kΩ"
+      },
+      {
+        "description": "电阻类型:陶瓷电阻;阻值:100kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±25ppm/℃;",
+        "footprintName": "R0603",
+        "lcsc": "C2912579",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Milliohm(毫欧)",
+        "manufacturerId": "HoAR0603-1/10W-100KR-1%-TCR25",
+        "name": "HoAR0603-1/10W-100KR-1%-TCR25",
+        "score": 6,
+        "symbolName": "HOAR0603-1/10W-100KR-1%-TCR25",
+        "uuid": "78bc9f44f8f8491699f68672baccf686",
+        "value": "100kΩ"
+      },
+      {
+        "description": "阻值:100kΩ;精度:±1%;功率:100mW;",
+        "footprintName": "R0603",
+        "lcsc": "C2904532",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "HoLTT0603-1/10W-100K-1%",
+        "name": "HoLTT0603-1/10W-100K-1%",
+        "score": 6,
+        "symbolName": "HOLTT0603-1/10W-100K-1%",
+        "uuid": "16eb71cfcca948b2bf0827d5eb64b8ae",
+        "value": "100kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:100kΩ;精度:±0.1%;功率:300mW;温度系数:±10ppm/℃;",
+        "footprintName": "RES-TH_L7.5-W2.2-P5.08_FLCX900R00Q",
+        "lcsc": "C3391765",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Caddock",
+        "manufacturerId": "TK233-100K-0.1%-10PPM",
+        "name": "TK233-100K-0.1%-10PPM",
+        "score": 6,
+        "symbolName": "TK233-100K-0.1%-10PPM",
+        "uuid": "0792f477d336445e914edcc14a29c6d5",
+        "value": "100kΩ"
+      }
+    ],
+    "count": 5,
+    "query": "100k 0805 1%"
+  },
+  "res_10k_0805": {
+    "components": [
+      {
+        "description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C269742",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturerId": "RMC080510K1%N",
+        "name": "RMC080510K1%N",
+        "score": 9,
+        "symbolName": "RMC080510K1%N",
+        "uuid": "f1a2111e4a5342f28f84fd4c297ea099",
+        "value": "10kΩ"
+      },
+      {
+        "description": "电阻类型:陶瓷电阻;阻值:10kΩ;精度:±0.1%;功率:100mW;工作电压:100V;温度系数:±5ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C2912582",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Milliohm(毫欧)",
+        "manufacturerId": "HoAR0805-1/10W-10KR-0.1%-TCR5",
+        "name": "HoAR0805-1/10W-10KR-0.1%-TCR5",
+        "score": 9,
+        "symbolName": "HOAR0805-1/10W-10KR-0.1%-TCR5",
+        "uuid": "a2c7f80a16fa4afdbb5e7fabbe821f4f",
+        "value": "10kΩ"
+      },
+      {
+        "description": "电阻类型:陶瓷电阻;阻值:10kΩ;精度:±0.1%;功率:125mW;工作电压:150V;温度系数:±25ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C2912585",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Milliohm(毫欧)",
+        "manufacturerId": "HoAR0805-1/8W-10KR-0.1%-TCR25",
+        "name": "HoAR0805-1/8W-10KR-0.1%-TCR25",
+        "score": 9,
+        "symbolName": "HOAR0805-1/8W-10KR-0.1%-TCR25",
+        "uuid": "5975d8f474d643f383579f34772f0b1c",
+        "value": "10kΩ"
+      },
+      {
+        "description": "电阻类型:陶瓷电阻;阻值:10kΩ;精度:±1%;功率:125mW;温度系数:±25ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C5123591",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Milliohm(毫欧)",
+        "manufacturerId": "HoAR0805-1/8W-10KR-1%-TCR25",
+        "name": "HoAR0805-1/8W-10KR-1%-TCR25",
+        "score": 9,
+        "symbolName": "HOAR0805-1/8W-10KR-1%-TCR25",
+        "uuid": "6bfa1581ae474e06943c86e55e944a50",
+        "value": "10kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C2889436",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "VO(翔胜)",
+        "manufacturerId": "0805 ±1% 10K",
+        "name": "0805 ±1% 10K",
+        "score": 9,
+        "symbolName": "0805 ±1% 10K",
+        "uuid": "6b39aceed5314d9dab4601574bf6f8b5",
+        "value": "10kΩ"
+      }
+    ],
+    "count": 5,
+    "query": "10k 0805 1%"
+  },
+  "res_52k3_0805": {
+    "components": [
+      {
+        "description": "电阻类型:厚膜电阻;阻值:52.3kΩ;精度:±1%;功率:125mW;工作电压:400V;温度系数:±100ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C2109954",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "ROHM(罗姆)",
+        "manufacturerId": "KTR10EZPF5232",
+        "name": "KTR10EZPF5232",
+        "score": 5,
+        "symbolName": "KTR10EZPF5232",
+        "uuid": "92c6facd72464c759bfa8e0b6cb5fb66",
+        "value": "52.3kΩ"
+      },
+      {
+        "description": "阻值:52.3kΩ;精度:±1%;功率:125mW;",
+        "footprintName": "R0805",
+        "lcsc": "C178191",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "HKR(香港电阻)",
+        "manufacturerId": "RCT0552K3FLF",
+        "name": "RCT0552K3FLF",
+        "score": 5,
+        "symbolName": "RCT0552K3FLF",
+        "uuid": "e46909d47a5c4fb2956bb5e6947f26d1",
+        "value": "52.3kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:52.3kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C104392",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "RALEC(旺诠)",
+        "manufacturerId": "RTT055232FTP",
+        "name": "RTT055232FTP",
+        "score": 5,
+        "symbolName": "RTT055232FTP",
+        "uuid": "6112fc939e30405f8199e9317d84569b",
+        "value": "52.3kΩ"
+      },
+      {
+        "description": "电阻类型:薄膜电阻;阻值:52.3kΩ;精度:±0.1%;功率:125mW;工作电压:150V;温度系数:±25ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C2758300",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Viking(光颉)",
+        "manufacturerId": "ARG05BTC5232",
+        "name": "ARG05BTC5232",
+        "score": 5,
+        "symbolName": "ARG05BTC5232",
+        "uuid": "218109918136479bba7e3c1c8482b361",
+        "value": "52.3kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:52.3kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "footprintName": "R0402",
+        "lcsc": "C325555",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturerId": "RMC040252.3K1%N",
+        "name": "RMC040252.3K1%N",
+        "score": 3,
+        "symbolName": "RMC040252.3K1%N",
+        "uuid": "d4aba88b18e342e08fd61d7863992c58",
+        "value": "52.3kΩ"
+      }
+    ],
+    "count": 5,
+    "query": "52.3k 0805"
+  },
+  "res_51k_0805": {
+    "components": [
+      {
+        "description": "电阻类型:厚膜电阻;阻值:51kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C325782",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturerId": "RMC080551K1%N",
+        "name": "RMC080551K1%N",
+        "score": 9,
+        "symbolName": "RMC080551K1%N",
+        "uuid": "541fb1f984a34d7d806dbfd1ad824c6d",
+        "value": "51kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:51kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C2889458",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "VO(翔胜)",
+        "manufacturerId": "0805 ±1% 51K",
+        "name": "0805 ±1% 51K",
+        "score": 9,
+        "symbolName": "0805 ±1% 51K",
+        "uuid": "80bedae0a12f45f1b3eceef551324aab",
+        "value": "51kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:125mW;工作电压:150V;温度系数:±100ppm/℃;",
+        "footprintName": "R0805",
+        "lcsc": "C269744",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturerId": "RMC08051K1%N",
+        "name": "RMC08051K1%N",
+        "score": 9,
+        "symbolName": "RMC08051K1%N",
+        "uuid": "b280b565a40b476ea8da1452b1946b74",
+        "value": "1kΩ"
+      },
+      {
+        "description": "电阻类型:陶瓷电阻;阻值:51kΩ;精度:±0.1%;功率:100mW;温度系数:±25ppm/℃;",
+        "footprintName": "R0603",
+        "lcsc": "C5123588",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Milliohm(毫欧)",
+        "manufacturerId": "HoAR0603-1/10W-51KR-0.1%-TCR25",
+        "name": "HoAR0603-1/10W-51KR-0.1%-TCR25",
+        "score": 6,
+        "symbolName": "HOAR0603-1/10W-51KR-0.1%-TCR25",
+        "uuid": "bda2f3cf777e478ea54b919e48c76c75",
+        "value": "51kΩ"
+      },
+      {
+        "description": "电阻类型:厚膜电阻;阻值:51kΩ;精度:±1%;功率:100mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "footprintName": "R0603",
+        "lcsc": "C325623",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturerId": "RMC060351K1%N",
+        "name": "RMC060351K1%N",
+        "score": 6,
+        "symbolName": "RMC060351K1%N",
+        "uuid": "274663f6972e4cca88bb12407b5173db",
+        "value": "51kΩ"
+      }
+    ],
+    "count": 5,
+    "query": "51k 0805 1%"
+  },
+  "diode_ss34": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "SMA_L4.3-W2.6-LS5.0-RD",
+        "lcsc": "C9900023345",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "SS34",
+        "name": "SS34",
+        "score": 3,
+        "symbolName": "SS34_C9900023345",
+        "uuid": "8f5432cbd8844407abbc4f3dfc4821ff"
+      },
+      {
+        "description": "间距:2.54mm;安装方式:直插;排数:单排;总PIN位数:5P;触头镀层:金;颜色:黑色;",
+        "footprintName": "HDR-TH_ZW-05-15-S-S-340-110",
+        "lcsc": "C6760472",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMTEC",
+        "manufacturerId": "ZW-05-15-S-S-340-110",
+        "name": "ZW-05-15-S-S-340-110",
+        "score": 0,
+        "symbolName": "ZW-05-15-S-S-340-110",
+        "uuid": "58ee8e6519d54ba8911af2a212ca8f5b"
+      },
+      {
+        "description": "间距:2.54mm;安装方式:直插;排数:单排;总PIN位数:48P;触头镀层:金;颜色:黑色;",
+        "footprintName": "HDR-TH_ZW-48-15-S-S-340-200-LL",
+        "lcsc": "C7177898",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMTEC",
+        "manufacturerId": "DW-48-09-G-S-315",
+        "name": "DW-48-09-G-S-315",
+        "score": 0,
+        "symbolName": "DW-48-09-G-S-315",
+        "uuid": "f4802e83be9147748eafefdff6b3e981"
+      },
+      {
+        "description": "间距:2.54mm;安装方式:直插;排数:单排;总PIN位数:3P;触头镀层:金;颜色:黑色;",
+        "footprintName": "HDR-TH_DW-03-08-S-S-340",
+        "lcsc": "C6602820",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SAMTEC",
+        "manufacturerId": "DW-03-08-S-S-340",
+        "name": "DW-03-08-S-S-340",
+        "score": 0,
+        "symbolName": "DW-03-08-S-S-340",
+        "uuid": "3944bad7709c4a6f9b55450712cae162"
+      },
+      {
+        "description": "电路结构:双刀四掷;安装方式:直插;开关颜色:黑色;额定电流:50mA;额定电压:12V;工作寿命:1万次;",
+        "footprintName": "SW-TH_SS-3456D-02-LX",
+        "lcsc": "C2689711",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "XKB Connection(中国星坤)",
+        "manufacturerId": "SS-3456D-02-L3",
+        "name": "SS-3456D-02-L3",
+        "score": 0,
+        "symbolName": "SS-3456D-02-L3",
+        "uuid": "dd51585ac51d458c9c0519140c73900b"
+      }
+    ],
+    "count": 5,
+    "query": "SS34"
+  },
+  "ic_am26lv32": {
+    "components": [
+      {
+        "description": "类型:接收器;数据速率:-;数据速率:-;",
+        "footprintName": "SOIC-16_L9.9-W3.8-P1.27-LS6.0-BL",
+        "lcsc": "C1543745",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "AM26LV32CD",
+        "name": "AM26LV32CD",
+        "score": 3,
+        "symbolName": "AM26LV32CD",
+        "uuid": "25ce9b4459f04797bb4fe9a65c1eee42"
+      },
+      {
+        "description": "低电压高速四路差分线路接收器 16-SO -40 to 85",
+        "footprintName": "SO-16_L10.2-W5.3-P1.27-LS7.8-BL-1",
+        "lcsc": "C1545081",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "AM26LV32INSG4",
+        "name": "AM26LV32INSG4",
+        "score": 3,
+        "symbolName": "AM26LV32INSG4",
+        "uuid": "a9f659b8fca6444a8aafb71c2dcd2fce"
+      },
+      {
+        "description": "低电压高速四路差分线路接收器 16-SO -40 to 85",
+        "footprintName": "SO-16_L10.3-W5.3-P1.27-LS7.8-BL",
+        "lcsc": "C2861326",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "AM26LV32INS",
+        "name": "AM26LV32INS",
+        "score": 3,
+        "symbolName": "AM26LV32INS",
+        "uuid": "c66585a55e4c444c82265a9bf4e735d6"
+      },
+      {
+        "description": "类型:接收器;驱动器/接收器:0/4;",
+        "footprintName": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+        "lcsc": "C3234652",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "AM26LV32IDG4",
+        "name": "AM26LV32IDG4",
+        "score": 3,
+        "symbolName": "AM26LV32IDG4",
+        "uuid": "bf440c457f6c4069a5e9388a157651f2"
+      },
+      {
+        "description": "类型:接收器;",
+        "footprintName": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+        "lcsc": "C840097",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "AM26LV32EMDREP",
+        "name": "AM26LV32EMDREP",
+        "score": 3,
+        "symbolName": "AM26LV32EMDREP",
+        "uuid": "c0cced5f14754ecaad5fc1b31d125861"
+      }
+    ],
+    "count": 5,
+    "query": "AM26LV32"
+  },
+  "hdr_box_2x5": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "CONN-TH_10P-P1.27_DC3-10P",
+        "lcsc": "C9900016558",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "DC3-10P",
+        "name": "DC3-10P",
+        "score": 3,
+        "symbolName": "DC3-10P",
+        "uuid": "5252af3efd594a838d992b16fe8bf371"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-TH_P2.54_DC3-2X10P",
+        "lcsc": "C9900000893",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "2.54 DC3-10P 简易牛角座",
+        "name": "2.54 DC3-10P 简易牛角座",
+        "score": 3,
+        "symbolName": "2.54 DC3-10P Simple horn seat",
+        "uuid": "b95bc3ae9cba4e50b510fba532261172"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-TH_DC3-10PS",
+        "lcsc": "C9900012100",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "IDC_2x5_2.54mm",
+        "name": "IDC_2x5_2.54mm",
+        "score": 2,
+        "symbolName": "IDC_2X5_2.54MM",
+        "uuid": "8444bb7fb3384e8da1a9da59b1eca172"
+      },
+      {
+        "description": "",
+        "footprintName": "CONN-TH_DC3-10PS",
+        "lcsc": "C9900013828",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "DC3-10",
+        "name": "DC3-10",
+        "score": 2,
+        "symbolName": "DC3-10",
+        "uuid": "0b505ceb8ed24dfe8ff277fa7b921562"
+      }
+    ],
+    "count": 4,
+    "query": "DC3-10P"
+  },
+  "hdr_box_2x5_alt": {
+    "components": [
+      {
+        "description": "",
+        "footprintName": "HDR-TH_10P-P2.54-V-F-R2-C5-S2.54-1",
+        "lcsc": "C9900168935",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "2x5P 2.54mm",
+        "name": "2x5P 2.54mm",
+        "score": 6,
+        "symbolName": "2X5P 2.54MM",
+        "uuid": "d53869182c684135934f44b3ecec5209"
+      },
+      {
+        "description": "",
+        "footprintName": "IDC-TH_3210-26SG0BLT1",
+        "lcsc": "C9900002152",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "弯牛角2.54mm2*13pin",
+        "name": "弯牛角2.54mm2*13pin",
+        "score": 6,
+        "symbolName": "弯牛角2.54MM2*13PIN",
+        "uuid": "0df11520983047f5afbc5be26e0c246c"
+      },
+      {
+        "description": "",
+        "footprintName": "IDC-TH_64P-P2.54_C9045",
+        "lcsc": "C9045",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "BOOMELE(博穆精密)",
+        "manufacturerId": "直针牛角扣-2.54mm-64",
+        "name": "直针牛角扣-2.54mm-64",
+        "score": 6,
+        "symbolName": "2.54mm 2*32P _C9045",
+        "uuid": "a8e18d2971284d7b9b9f35cd2f13a7ef"
+      },
+      {
+        "description": "",
+        "footprintName": "HDR-SMD_10P-P2.54-C9900019339",
+        "lcsc": "C9900019339",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "",
+        "manufacturerId": "2.54mm间距双排母卧式贴片2*5P",
+        "name": "2.54mm间距双排母卧式贴片2*5P",
+        "score": 3,
+        "symbolName": "2.54MM间距双排母卧式贴片2*5P",
+        "uuid": "ba8b094789774ee1a0707a8aa02856cc"
+      },
+      {
+        "description": "插针结构:2x5P;间距:2.54mm;安装方式:直插;总PIN数:10P;排数:2;每排PIN数:5;行距:2.54mm;额定电流:3A;触头材质:黄铜;触头镀层:金;工作温度:-40℃~+105℃;工作温度:-40℃~+105℃;",
+        "footprintName": "IDC-TH_10P-P2.54-V-R2-C5-S2.54",
+        "lcsc": "C7497904",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Sullins",
+        "manufacturerId": "SBH11-PBPC-D05-ST-BK",
+        "name": "SBH11-PBPC-D05-ST-BK",
+        "score": 2,
+        "symbolName": "SBH11-PBPC-D05-ST-BK",
+        "uuid": "7b9c076baef94a9983be2f09e1e49c28"
+      }
+    ],
+    "count": 5,
+    "query": "2x5P 2.54mm 牛角"
+  },
+  "ic_sn65hvd230": {
+    "components": [
+      {
+        "description": "类型:CAN收发器;数据速率:1Mbps;",
+        "footprintName": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "lcsc": "C12084",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "SN65HVD230DR",
+        "name": "SN65HVD230DR",
+        "score": 3,
+        "symbolName": "SN65HVD230DR",
+        "uuid": "14d8fbe6c235474fbc2f32fbb26640f9"
+      },
+      {
+        "description": "类型:CAN收发器;数据速率:1Mbps;",
+        "footprintName": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "lcsc": "C5342107",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Tokmas(托克马斯)",
+        "manufacturerId": "SN65HVD230DR",
+        "name": "SN65HVD230DR_C5342107",
+        "score": 3,
+        "symbolName": "SN65HVD230DR_C5342107",
+        "uuid": "acc64e4e87424a63807ab539358cc8fa"
+      },
+      {
+        "description": "类型:收发器;数据速率:1Mbps;",
+        "footprintName": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "lcsc": "C55214303",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "Tudi(钍地半导体)",
+        "manufacturerId": "SN65HVD230DR-TUDI",
+        "name": "SN65HVD230DR-TUDI",
+        "score": 3,
+        "symbolName": "SN65HVD230DR-TUDI",
+        "uuid": "90c9386b58ff42e2bd0c390bdd86c31b"
+      },
+      {
+        "description": "类型:CAN收发器;数据速率:1Mbps;",
+        "footprintName": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "lcsc": "C2652875",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "TI(德州仪器)",
+        "manufacturerId": "SN65HVD230DRG4",
+        "name": "SN65HVD230DRG4",
+        "score": 3,
+        "symbolName": "SN65HVD230DRG4",
+        "uuid": "3809430df3e04a89a2d392c1c01ce3db"
+      },
+      {
+        "description": "类型:CAN收发器;数据速率:5Mbps;",
+        "footprintName": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "lcsc": "C46596299",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "JSMSEMI(杰盛微)",
+        "manufacturerId": "SN65HVD230DR-JSM",
+        "name": "SN65HVD230DR-JSM",
+        "score": 3,
+        "symbolName": "SN65HVD230DR-JSM",
+        "uuid": "0cfe53e09f1747249dd872d64daf12ba"
+      }
+    ],
+    "count": 5,
+    "query": "SN65HVD230DR"
+  },
+  "ic_sit65hvd230": {
+    "components": [
+      {
+        "description": "类型:CAN收发器;数据速率:1Mbps;",
+        "footprintName": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+        "lcsc": "C496619",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "SIT(芯力特)",
+        "manufacturerId": "SIT65HVD230DR",
+        "name": "SIT65HVD230DR",
+        "score": 3,
+        "symbolName": "SIT65HVD230DR",
+        "uuid": "af664c48a3314eb3a0537d176b71be4c"
+      },
+      {
+        "description": "类型:CAN收发器;数据速率:5Mbps;",
+        "footprintName": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+        "lcsc": "C46596305",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "manufacturer": "JSMSEMI(杰盛微)",
+        "manufacturerId": "SSIT65HVD230DR-JSM",
+        "name": "SSIT65HVD230DR-JSM",
+        "score": 3,
+        "symbolName": "SSIT65HVD230DR",
+        "uuid": "d3307fae7ef7417fa39251ddcec328e1"
+      }
+    ],
+    "count": 2,
+    "query": "SIT65HVD230DR"
+  }
+}

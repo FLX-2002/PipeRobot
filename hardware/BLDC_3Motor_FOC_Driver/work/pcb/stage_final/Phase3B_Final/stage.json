@@ -1,0 +1,256 @@
+{
+  "availability": {
+    "components.json": "available",
+    "drc.json": "available",
+    "nets.json": "available",
+    "pours.json": "available",
+    "snapshot.png": "unknown",
+    "tracks.json": "available",
+    "vias.json": "available"
+  },
+  "blank": false,
+  "capture": {
+    "windowId": "da7a9551-7c40-48a1-b6e4-0e15e6dbc3c8",
+    "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+    "documentUuid": "bd72e44179f90a0c",
+    "documentType": "pcb",
+    "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+    "startedAt": "2026-12-01T11:34:08.0603659Z",
+    "completedAt": "2026-12-01T11:34:12.3642731Z",
+    "consistency": "sequential-response-boundaries",
+    "identityVerified": false,
+    "missing": [
+      "pcb.snapshot: context missing"
+    ],
+    "requests": [
+      {
+        "action": "pcb.snapshot",
+        "requestId": "req_4064",
+        "windowId": "da7a9551-7c40-48a1-b6e4-0e15e6dbc3c8",
+        "startedAt": "2026-12-01T11:34:08.0603659Z",
+        "completedAt": "2026-12-01T11:34:08.0731439Z",
+        "responseCreatedAt": "2026-12-01T11:34:08.0731439Z",
+        "resultSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "sequence": {
+          "Known": true,
+          "Seq": 13275,
+          "SeqAbandoned": 3,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_14119",
+            "req_14161",
+            "req_14173"
+          ]
+        },
+        "status": "unknown",
+        "error": "pcb.snapshot failed: The EasyEDA tab is hidden, so the canvas is not repainted and a capture would be stale (nothing was captured). Bring the EasyEDA window to the front and retry, or render from fresh readback (no tracks/pours): `easyeda pcb dump --include-copper --out board.json \u0026\u0026 easyeda pcb layout render --actual --board board.json --out board.svg`. Schematic pages export in the background with `easyeda sch export-image`."
+      },
+      {
+        "action": "pcb.components.list",
+        "requestId": "req_4065",
+        "windowId": "da7a9551-7c40-48a1-b6e4-0e15e6dbc3c8",
+        "startedAt": "2026-12-01T11:34:08.0736612Z",
+        "completedAt": "2026-12-01T11:34:08.2191173Z",
+        "responseCreatedAt": "2026-12-01T11:34:08.1778851Z",
+        "resultSha256": "bbd8c805a8afc5b279aeb885f215dd326ccd02bfb4bfbdf5af6f13c27d5db68f",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 13276,
+          "SeqAbandoned": 3,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_14119",
+            "req_14161",
+            "req_14173"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.line.list",
+        "requestId": "req_4066",
+        "windowId": "da7a9551-7c40-48a1-b6e4-0e15e6dbc3c8",
+        "startedAt": "2026-12-01T11:34:08.2384689Z",
+        "completedAt": "2026-12-01T11:34:08.2925769Z",
+        "responseCreatedAt": "2026-12-01T11:34:08.2588079Z",
+        "resultSha256": "af137c783dfa57c57541329df3dd7cc568d9d77f1cc334f2d749339c5163c911",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 13277,
+          "SeqAbandoned": 3,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_14119",
+            "req_14161",
+            "req_14173"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.via.list",
+        "requestId": "req_4067",
+        "windowId": "da7a9551-7c40-48a1-b6e4-0e15e6dbc3c8",
+        "startedAt": "2026-12-01T11:34:08.3100634Z",
+        "completedAt": "2026-12-01T11:34:08.3236004Z",
+        "responseCreatedAt": "2026-12-01T11:34:08.3175817Z",
+        "resultSha256": "266fa43775fd1b0f416779e74341dc4e02fa645470fc724f41689f2f3747dcde",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 13278,
+          "SeqAbandoned": 3,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_14119",
+            "req_14161",
+            "req_14173"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.pour.list",
+        "requestId": "req_4068",
+        "windowId": "da7a9551-7c40-48a1-b6e4-0e15e6dbc3c8",
+        "startedAt": "2026-12-01T11:34:08.3292207Z",
+        "completedAt": "2026-12-01T11:34:08.3337452Z",
+        "responseCreatedAt": "2026-12-01T11:34:08.3337452Z",
+        "resultSha256": "0f5290edf4b6d2915d2b8517365612289c7abaf4c000bd0b4019fdca6747e038",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 13279,
+          "SeqAbandoned": 3,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_14119",
+            "req_14161",
+            "req_14173"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.nets.list",
+        "requestId": "req_4069",
+        "windowId": "da7a9551-7c40-48a1-b6e4-0e15e6dbc3c8",
+        "startedAt": "2026-12-01T11:34:08.3413348Z",
+        "completedAt": "2026-12-01T11:34:08.3474929Z",
+        "responseCreatedAt": "2026-12-01T11:34:08.3459591Z",
+        "resultSha256": "530c56021107e54123538179d7c97e79ebb74dd5fa797967b6c16c6a4696eaee",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 13280,
+          "SeqAbandoned": 3,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_14119",
+            "req_14161",
+            "req_14173"
+          ]
+        },
+        "status": "available"
+      },
+      {
+        "action": "pcb.drc.check",
+        "requestId": "req_4070",
+        "windowId": "da7a9551-7c40-48a1-b6e4-0e15e6dbc3c8",
+        "startedAt": "2026-12-01T11:34:08.3536589Z",
+        "completedAt": "2026-12-01T11:34:12.3642731Z",
+        "responseCreatedAt": "2026-12-01T11:34:12.3622523Z",
+        "resultSha256": "154d017e77ddc9ccb55157c420637a672eab22e3c2f9d362c4371698592b2b42",
+        "context": {
+          "projectUuid": "3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb",
+          "projectName": "PipeRobot_BLDC_3Motor_FOC_Driver",
+          "documentUuid": "bd72e44179f90a0c",
+          "documentType": "pcb",
+          "tabId": "bd72e44179f90a0c@3980c5a72a2b5187a1c0acb4c773435abf436a7aa77b3a4e2ed78a1ff8d174fb"
+        },
+        "sequence": {
+          "Known": true,
+          "Seq": 13281,
+          "SeqAbandoned": 3,
+          "Unordered": false,
+          "AbandonedIDs": [
+            "req_14119",
+            "req_14161",
+            "req_14173"
+          ]
+        },
+        "status": "available"
+      }
+    ]
+  },
+  "captureKind": null,
+  "dataFiles": [
+    "components.json",
+    "tracks.json",
+    "vias.json",
+    "pours.json",
+    "nets.json",
+    "drc.json"
+  ],
+  "dir": "d:\\Robot Cortorl\\hardware\\BLDC_3Motor_FOC_Driver\\work\\pcb\\stage_final\\Phase3B_Final",
+  "drcPassKnown": true,
+  "drcPassed": true,
+  "fileHashes": {
+    "components.json": "6362ede669abbdad7576e2276765720e010e2e5b00cf7b845250cb193d5a08e1",
+    "drc.json": "0adf2161214843baf9b6ed41e8cfad06e2c8474843e04ca775077787e2174b89",
+    "nets.json": "3ab553bfd6f1fb211b272aae65c0d525f9df8367b9937455fa1569e12ea8cba5",
+    "pours.json": "11e8cb15c1ba2181520e398d38234fe279495bd2d8429ddd0be98fb5e2ddc969",
+    "tracks.json": "bcf948b7a8f79cbeeecb01df49c1018b3ffb9cbd681746f029d9eb0315748bde",
+    "vias.json": "7e5d147fee5d69e718acc4526ecf89a67309869399c3c95666d1d5d7826633fa"
+  },
+  "fitApi": null,
+  "fitMode": null,
+  "frameColors": 0,
+  "frameContent": 0,
+  "imageError": "pcb.snapshot failed: The EasyEDA tab is hidden, so the canvas is not repainted and a capture would be stale (nothing was captured). Bring the EasyEDA window to the front and retry, or render from fresh readback (no tracks/pours): `easyeda pcb dump --include-copper --out board.json \u0026\u0026 easyeda pcb layout render --actual --board board.json --out board.svg`. Schematic pages export in the background with `easyeda sch export-image`.",
+  "imageValid": false,
+  "objectLevelExport": null,
+  "partial": [
+    "pcb.snapshot failed: The EasyEDA tab is hidden, so the canvas is not repainted and a capture would be stale (nothing was captured). Bring the EasyEDA window to the front and retry, or render from fresh readback (no tracks/pours): `easyeda pcb dump --include-copper --out board.json \u0026\u0026 easyeda pcb layout render --actual --board board.json --out board.svg`. Schematic pages export in the background with `easyeda sch export-image`.",
+    "capture provenance: pcb.snapshot: context missing"
+  ],
+  "sameImageAsPrevious": false,
+  "sha256": "",
+  "sha256Source": "unavailable",
+  "snapshot": "",
+  "stage": "Phase3B_Final",
+  "stale": false
+}

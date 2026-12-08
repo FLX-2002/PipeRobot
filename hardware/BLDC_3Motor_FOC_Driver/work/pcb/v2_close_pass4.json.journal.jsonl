@@ -1,0 +1,8 @@
+{"playbookSha256":"d9d2db20cc968f5e70a96364d4568cab82e6800a29b1979dada0d5a8bdbdbcf8","name":"v2_close_pass4","startedAt":"2026-12-02T12:42:19+08:00"}
+{"idx":1,"id":"del4","status":"ok","ms":90}
+{"idx":2,"id":"p4l1","status":"ok","ms":99}
+{"idx":3,"id":"p4l2","status":"ok","ms":51}
+{"idx":4,"id":"p4l3","status":"ok","ms":24}
+{"idx":5,"id":"p4l4","status":"ok","ms":26}
+{"idx":6,"id":"p4l5","status":"ok","ms":24}
+{"idx":7,"id":"p4l6","status":"ok","ms":27}

@@ -1,0 +1,105 @@
+{
+  "lineIds": [
+    "00b2adcd47c0d2dc",
+    "00e0b0d6184ec182",
+    "04e35bd094e59d68",
+    "09f72eda4aa9b057",
+    "15a0a511ac1c9a32",
+    "1a23bfdf478f0895",
+    "2794f2376f969ede",
+    "2d250f3ab6a7fd70",
+    "2f9a46f7e5347390",
+    "326fe769184ca6b8",
+    "3cd3163c091ffeb5",
+    "3cf208e7852104c0",
+    "3e855833f4837d07",
+    "3fb7233e595a1e37",
+    "46ed0e748600dbf4",
+    "5d9fc271a39e7188",
+    "5f630393a5eec376",
+    "6003ab716e6a2a4b",
+    "649d25b34a497e9f",
+    "6acc9c1df574f641",
+    "6bf14ddae19fb457",
+    "6c25814aec9a6988",
+    "6d4a50af6bcb6eb6",
+    "6f82be43e066dbef",
+    "713c6f7f0ff70859",
+    "7360ae7c2ef1a3a2",
+    "759b7fb20968a908",
+    "786515fc0c0d95af",
+    "81d01a7699a67a1c",
+    "840b5b19d6b4b88c",
+    "8682962f9e9b2a33",
+    "8abe1ad46ed85840",
+    "8d687009ddef0a59",
+    "948f38f9b1230661",
+    "94c91123dd3f1870",
+    "9d2fba9a5fb6c6f9",
+    "9e1b14d12d9378ca",
+    "9ede77f04ab6da7f",
+    "a2c5b2713f19af03",
+    "a324a0cf71a2ba82",
+    "a6c213688497db62",
+    "aa5be566f502c1fb",
+    "ab538e55fbf1c205",
+    "ad15d78fc0662b44",
+    "ad1cfaa5841ce4a4",
+    "af02183e8d511375",
+    "b065d941fabf88c5",
+    "c0ed1aabf9392d36",
+    "c5341392bc157e9d",
+    "c81469568a016808",
+    "cb81304e33c8cef2",
+    "d4616466965db75e",
+    "d6078af43a92d3de",
+    "e3824c661e45f1e2",
+    "ec5f9988ddeb6e7c",
+    "ed449f24d31dea08",
+    "eed1add4813dccd6",
+    "f130a66cfbaf7b61",
+    "f71564215a052c7a",
+    "fa5ed60f5431442b",
+    "fca967ad7d9719c2",
+    "ff1066a7db7923fb"
+  ],
+  "viaIds": [
+    "0d4868cf8bcda318",
+    "22a276feb8138349",
+    "417c061cc7196a84",
+    "485d845a39fd8f60",
+    "58a363bdbd4d36ec",
+    "6d283011c63e2f33",
+    "df8ba97dcefe3fbf"
+  ],
+  "stillFailed": [
+    [
+      "HALL3_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "AVDD_A",
+      "comp 3 unrouted"
+    ],
+    [
+      "AVDD_C",
+      "comp 3 unrouted"
+    ],
+    [
+      "AVDD_C",
+      "comp 4 unrouted"
+    ],
+    [
+      "PWM_V_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_W_B",
+      "comp 1 unrouted"
+    ],
+    [
+      "PWM_V_A",
+      "comp 1 unrouted"
+    ]
+  ]
+}
