@@ -1,0 +1,88 @@
+H_A1|={Manufacturer Part}|1=GND 2=GND 3=ENC_B 4=- 5=- 6=- 7=- 8=ENC_I 9=HALL3_A 10=HALL2_B 11=PWM_W_C 12=- 13=- 14=- 15=- 16=HALL1_A 17=- 18=- 19=- 20=CS2_C 21=- 22=PWM_W_D 23=- 24=CS3_B 25=CS1_B 26=- 27=- 28=CS2_A 29=-
+H_A2|={Manufacturer Part}|1=GND 2=GND 3=ENC_A 4=- 5=- 6=- 7=- 8=- 9=HALL1_B 10=- 11=- 12=PWM_W_A 13=PWM_V_A 14=PWM_U_A 15=- 16=HALL2_A 17=- 18=- 19=- 20=CS3_C 21=CS1_C 22=- 23=- 24=- 25=CS2_B 26=- 27=- 28=CS1_A 29=CS3_A
+H_B1|={Manufacturer Part}|1=+5V 2=+3V3 3=- 4=HALL1_C 5=HALL3_C 6=PWM_V_B 7=- 8=UART1_TX 9=- 10=- 11=CAN1_RX 12=- 13=- 14=- 15=- 16=- 17=PWM_V_C 18=PWM_V_D 19=- 20=- 21=EN_A 22=- 23=EN_C 24=- 25=- 26=- 27=- 28=CS1_D 29=CS3_D
+H_B2|={Manufacturer Part}|1=+5V 2=+3V3 3=- 4=HALL3_B 5=HALL2_C 6=PWM_U_B 7=PWM_W_B 8=UART1_RX 9=- 10=- 11=CAN1_TX 12=- 13=- 14=- 15=- 16=- 17=PWM_U_D 18=- 19=- 20=EN_B 21=- 22=- 23=EN_D 24=- 25=PWM_U_C 26=- 27=- 28=CS2_D 29=VM_SENSE
+J_PWR_IN|={Manufacturer Part}|1=VM_RAW 2=GND 3=GND 4=GND
+C_VS|={Value}|2=GND 1=VM_SENSE
+C_CAN|={Value}|2=GND 1=+3V3
+C_5V_MCU|={Value}|2=GND 1=+5V
+J_UART|={Manufacturer Part}|1=- 2=UART1_TX 3=UART1_RX 4=GND
+J_CAN|={Manufacturer Part}|1=- 2=CANH 3=CANL 4=GND
+U_CAN|={Manufacturer Part}|1=CAN1_TX 2=GND 3=+3V3 4=CAN1_RX 5=- 6=CANL 7=CANH 8=GND
+JP_CAN|={Manufacturer Part}|1=CANH 2=CAN_TERM_SW
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|ENC_B|1=-
+|ENC_I|1=-
+|HALL3_A|1=-
+|HALL2_B|1=-
+|PWM_W_C|1=-
+|HALL1_A|1=-
+|CS2_C|1=-
+|PWM_W_D|1=-
+|CS3_B|1=-
+|CS1_B|1=-
+|CS2_A|1=-
+|ENC_A|1=-
+|HALL1_B|1=-
+|PWM_W_A|1=-
+|PWM_V_A|1=-
+|PWM_U_A|1=-
+|HALL2_A|1=-
+|CS3_C|1=-
+|CS1_C|1=-
+|CS2_B|1=-
+|CS1_A|1=-
+|CS3_A|1=-
+|HALL1_C|1=-
+|HALL3_C|1=-
+|PWM_V_B|1=-
+|UART1_TX|1=-
+|PWM_V_C|1=-
+|PWM_V_D|1=-
+|EN_A|1=-
+|EN_C|1=-
+|CS1_D|1=-
+|CS3_D|1=-
+|HALL3_B|1=-
+|HALL2_C|1=-
+|PWM_U_B|1=-
+|PWM_W_B|1=-
+|UART1_RX|1=-
+|PWM_U_D|1=-
+|EN_B|1=-
+|EN_D|1=-
+|PWM_U_C|1=-
+|CS2_D|1=-
+|UART1_TX|1=-
+|UART1_RX|1=-
+|+3V3|1=-
+|+3V3|1=-
+|+3V3|1=-
+|+3V3|1=-
+|VM_24V|1=-
+|+5V|1=-
+|+5V|1=-
+|+5V|1=-
+|+5V|1=-
+R_VS1|={Value}|2=VM_SENSE 1=VM_24V
+R_VS2|={Value}|2=GND 1=VM_SENSE
+R_CAN_TERM|={Value}|2=CANL 1=CAN_TERM_SW
+D_TVS|={Manufacturer Part}|2=GND 1=VM_24V
+F1|={Manufacturer Part}|1=VM_RAW 2=VM_24V
+J_5V_IN|={Manufacturer Part}|1=+5V 2=GND

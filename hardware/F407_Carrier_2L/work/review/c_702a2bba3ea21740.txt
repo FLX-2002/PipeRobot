@@ -1,0 +1,118 @@
+J_HALL_A|={Manufacturer Part}|1=+5V 2=GND 3=HALL1_A 4=HALL2_A 5=HALL3_A
+J_HALL_B|={Manufacturer Part}|1=+5V 2=GND 3=HALL1_B 4=HALL2_B 5=HALL3_B
+J_HALL_C|={Manufacturer Part}|1=+5V 2=GND 3=HALL1_C 4=HALL2_C 5=HALL3_C
+C_ENC|={Value}|2=GND 1=+3V3
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|GND|1=-
+|HALL1_B|1=-
+|HALL2_B|1=-
+|HALL3_B|1=-
+|ENC_A|1=-
+|ENC_B|1=-
+|ENC_I|1=-
+|HALL1_A|1=-
+|HALL2_A|1=-
+|HALL3_A|1=-
+|HALL1_C|1=-
+|HALL2_C|1=-
+|HALL3_C|1=-
+|+5V|1=-
+|+3V3|1=-
+|+3V3|1=-
+|+3V3|1=-
+|+3V3|1=-
+|VM_24V|1=-
+|VM_24V|1=-
+|VM_24V|1=-
+|VM_24V|1=-
+|+5V|1=-
+|+5V|1=-
+|+5V|1=-
+C_DRV_A|={Value}|1=VM_24V 2=GND
+C_DRV_B|={Value}|1=VM_24V 2=GND
+C_DRV_C|={Value}|1=VM_24V 2=GND
+C_DRV_D|={Value}|1=VM_24V 2=GND
+R_CS1_A|={Value}|2=CS1_A 1=CS1_A_RAW
+R_CS2_A|={Value}|2=CS2_A 1=CS2_A_RAW
+R_CS3_A|={Value}|2=CS3_A 1=CS3_A_RAW
+R_CS1_B|={Value}|2=CS1_B 1=CS1_B_RAW
+R_CS2_B|={Value}|2=CS2_B 1=CS2_B_RAW
+R_CS3_B|={Value}|2=CS3_B 1=CS3_B_RAW
+R_CS1_C|={Value}|2=CS1_C 1=CS1_C_RAW
+R_CS2_C|={Value}|2=CS2_C 1=CS2_C_RAW
+R_CS3_C|={Value}|2=CS3_C 1=CS3_C_RAW
+R_CS1_D|={Value}|2=CS1_D 1=CS1_D_RAW
+R_CS2_D|={Value}|2=CS2_D 1=CS2_D_RAW
+R_CS3_D|={Value}|2=CS3_D 1=CS3_D_RAW
+R_PU1_A|={Value}|2=HALL1_A 1=+3V3
+R_PU2_A|={Value}|2=HALL2_A 1=+3V3
+R_PU3_A|={Value}|2=HALL3_A 1=+3V3
+R_PU1_B|={Value}|2=HALL1_B 1=+3V3
+R_PU2_B|={Value}|2=HALL2_B 1=+3V3
+R_PU3_B|={Value}|2=HALL3_B 1=+3V3
+R_PU1_C|={Value}|2=HALL1_C 1=+3V3
+R_PU3_C|={Value}|2=HALL3_C 1=+3V3
+R_PU2_C|={Value}|2=HALL2_C 1=+3V3
+C_CS1_A|={Value}|1=CS1_A 2=GND
+C_CS2_A|={Value}|1=CS2_A 2=GND
+C_CS3_A|={Value}|1=CS3_A 2=GND
+C_CS1_B|={Value}|1=CS1_B 2=GND
+C_CS2_B|={Value}|1=CS2_B 2=GND
+C_CS3_B|={Value}|1=CS3_B 2=GND
+C_CS1_C|={Value}|1=CS1_C 2=GND
+C_CS2_C|={Value}|1=CS2_C 2=GND
+C_CS3_C|={Value}|1=CS3_C 2=GND
+C_CS1_D|={Value}|1=CS1_D 2=GND
+C_CS2_D|={Value}|1=CS2_D 2=GND
+C_CS3_D|={Value}|1=CS3_D 2=GND
+R_ENC_A|={Value}|2=ENC_A_N 1=ENC_A_P
+R_ENC_B|={Value}|2=ENC_B_N 1=ENC_B_P
+R_ENC_I|={Value}|2=ENC_I_N 1=ENC_I_P
+J_PWR_A|={Manufacturer Part}|1=VM_24V 2=GND
+J_PWR_B|={Manufacturer Part}|1=VM_24V 2=GND
+J_PWR_C|={Manufacturer Part}|1=VM_24V 2=GND
+J_PWR_D|={Manufacturer Part}|1=VM_24V 2=GND
+J_DRV_A|={Manufacturer Part}|1=GND 10=- 3=EN_A 8=CS1_A_RAW 5=PWM_W_A 6=CS2_A_RAW 7=PWM_V_A 4=CS3_A_RAW 9=PWM_U_A 2=-
+J_DRV_B|={Manufacturer Part}|1=GND 10=- 3=EN_B 8=CS1_B_RAW 5=PWM_W_B 6=CS2_B_RAW 7=PWM_V_B 4=CS3_B_RAW 9=PWM_U_B 2=-
+J_DRV_C|={Manufacturer Part}|1=GND 10=- 3=EN_C 8=CS1_C_RAW 5=PWM_W_C 6=CS2_C_RAW 7=PWM_V_C 4=CS3_C_RAW 9=PWM_U_C 2=-
+J_DRV_D|={Manufacturer Part}|1=GND 10=- 3=EN_D 8=CS1_D_RAW 5=PWM_W_D 6=CS2_D_RAW 7=PWM_V_D 4=CS3_D_RAW 9=PWM_U_D 2=-
+R_EN_A|={Value}|2=GND 1=EN_A
+R_EN_B|={Value}|2=GND 1=EN_B
+R_EN_C|={Value}|2=GND 1=EN_C
+R_EN_D|={Value}|2=GND 1=EN_D
+J_ENC_D|={Manufacturer Part}|1=- 2=+5V 3=GND 4=- 5=ENC_A_N 6=ENC_A_P 7=ENC_B_N 8=ENC_B_P 9=ENC_I_N 10=ENC_I_P
+U_ENC|={Manufacturer Part}|1=ENC_A_N 2=ENC_A_P 3=ENC_A 4=+3V3 5=ENC_B 6=ENC_B_P 7=ENC_B_N 8=GND 9=ENC_I_N 10=ENC_I_P 11=ENC_I 12=GND 13=- 14=+3V3 15=GND 16=+3V3
