@@ -1,6 +1,6 @@
 # PipeRobot × `pcb-rules` — AI Agent 驱动的嘉立创 EDA 闭环硬件开发框架
 
-> 参赛话题：**`#嘉立创EDA AI生态热身赛`**
+> 参赛赛道：**AI Agent 赛道** ｜ 参赛话题：**`#嘉立创EDA AI生态热身赛`**
 >
 > 用「AI Agent + 审查门禁插件 + EasyEDA Pro CLI 自动化脚本」打通 **方案 → 原理图 → PCB → 独立审查 → 装配图 → 打样实测 → 固件闭环** 的完整硬件开发链路，并以四节管道检测机器人载板 **`F407_Carrier_2L`** 完成真实回板与无刷电机 FOC 闭环验证。
 
@@ -27,7 +27,7 @@ AI 辅助画板常见问题是「能生成草稿，但易违背工艺红线、�
 | [docs/01_整体方案设计.md](docs/01_整体方案设计.md) | 整机拓扑（4 节 11 电机）、器件选型约束、实测参数与通信框架（v2.0） |
 | [docs/02_目标验收表.md](docs/02_目标验收表.md) | 对照立项目标的验收项、证据路径与当前完成状态（如实标注待补项） |
 | [docs/03_测试案例与复现.md](docs/03_测试案例与复现.md) | **4 个可独立运行的实测案例**（正常 / 边界 / 异常拦截 / 闭环放行）与预期输出 |
-| [docs/04_模型验证记录.md](docs/04_模型验证记录.md) | 模型厂商与版本验证记录模板（待补齐实际测试的模型版本号与日志） |
+| [docs/04_模型验证记录.md](docs/04_模型验证记录.md) | 模型厂商与版本验证记录（Google Gemini Neon，含复现命令） |
 | [hardware/F407_Carrier_2L/装配图/贴片位号清单.md](hardware/F407_Carrier_2L/装配图/贴片位号清单.md) | 由 EasyEDA 现场回读数据自动生成的 76 位号贴片与焊接清单 |
 
 ---
@@ -146,7 +146,7 @@ docs/
   ├── 01_整体方案设计.md           系统方案（v2.0）
   ├── 02_目标验收表.md             赛事目标验收表与证据索引
   ├── 03_测试案例与复现.md         可运行测试案例与实测输出
-  ├── 04_模型验证记录.md           模型兼容性验证记录模板（待补全）
+  ├── 04_模型验证记录.md           模型兼容性验证记录（Google Gemini Neon）
   └── _archive/                    历史方案版本归档（v0.2 / v1.0）
 firmware/piperobot/                STM32F407 固件（CubeMX + Makefile + EIDE）
 hardware/
@@ -161,7 +161,8 @@ hardware/
 - ✅ `pcb-rules` 插件（画前红线、`schematic-tidy`、`pcb-pre-production-review`、`review_gate.py`、`diff_baseline.py`）已完成并跑通 4 个可复现测试案例
 - ✅ `F407_Carrier_2L` 完成两轮审校（`review_v2/pcb_drc.json` 零违例）、打样回板与供电验证
 - ✅ C 路单电机 Hall FOC 闭环实测跑通（`0 / 2000 / 8000 rpm`）
-- ⬜ **赛事材料待补**：正式演示视频链接（带 `#嘉立创EDA AI生态热身赛`）、模型验证记录（实测模型名称与版本号）、`F407_Carrier_2L` 最终导出工程文件（`.epro2` / BOM / CPL / 原理图 PDF）
+- ✅ `BLDC_3Motor_FOC_Driver`（AI 辅助设计的 4 层一体化对比方案）已归档完整制造文件（含 `.epro2` / 原理图 PDF / BOM / CPL / Gerber）
+- 🟡 **赛事材料收尾**：已记录模型 `Google / Gemini Neon` 与 `AI Agent 赛道`；**待补**正式演示视频链接（带 `#嘉立创EDA AI生态热身赛`），以及可选补导 `F407_Carrier_2L` 制造包（`.epro2` / BOM / CPL / 原理图 PDF / Gerber）
 - ⬜ **整机后续开发**：A / B / D 通道与 `TIM4` / `CAN1` / `SPI2` 验证、4 路并行 FOC 整合与树莓派上位机联调
 
 ---
