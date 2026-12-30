@@ -41,6 +41,7 @@ typedef struct
     float    theta_e;           /* 电角度 rad */
 
     float    ia, ib, ic;        /* 三相电流 A */
+    uint16_t adc_raw[3];        /* ADC 原始读数 (0A ≈ 2048) */
     float    id, iq;            /* dq 电流 A */
     float    iq_ref;            /* q 轴电流指令 */
 
@@ -60,5 +61,6 @@ void  motor_update(void);               /* 10 kHz 调用：整个控制环 */
 
 /* 由串口调参用 */
 void  motor_calib_enable(void);         /* 强制重新标定 Hall 角度表 */
+void  motor_test_en(uint8_t on);        /* 仅切换 EN_C 电平（保持 IDLE，用于静态排查） */
 
 #endif /* __MOTOR_H */

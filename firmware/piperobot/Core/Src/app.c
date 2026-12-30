@@ -24,7 +24,7 @@
 #include <string.h>
 
 #define LINE_MAX     40
-#define STATUS_MS    200u
+#define STATUS_MS    1000u
 
 static uint8_t  s_rx_byte;
 static char     s_line[LINE_MAX];
@@ -35,35 +35,37 @@ static volatile uint8_t s_line_ready;
 
 static void uart_puts(const char *s)
 {
-    HAL_UART_Transmit(&huart6, (uint8_t *)s, (uint16_t)strlen(s), 100);
+    HAL_UART_Transmit(&huart1, (uint8_t *)s, (uint16_t)strlen(s), 100);
 }
 
 static void print_help(void)
 {
     uart_puts("\r\n"
-              "  e        使能电机\r\n"
-              "  d        停机\r\n"
-              "  m1000    目标转速 rpm，负数反转\r\n"
-              "  c        重新标定 Hall 角度表\r\n"
-              "  s        打印状态\r\n"
-              "  ?        帮助\r\n");
+              "  t        hold EN_C=1 (no fault, for ADC/voltage check)\r\n"
+              "  e        enable motor\r\n"
+              "  d        disable motor (EN_C=0)\r\n"
+              "  m1000    target rpm (negative=reverse)\r\n"
+              "  c        re-calibrate Hall table on next enable\r\n"
+              "  s        print status once\r\n"
+              "  ?        help\r\n");
 }
 
 static void print_status(void)
 {
     motor_t *m = &g_motor;
-    char buf[176];
+    unsigned en = (HAL_GPIO_ReadPin(NSLEEP_GPIO_Port, NSLEEP_Pin) == GPIO_PIN_SET) ? 1u : 0u;
+    char buf[224];
 
     int n = snprintf(buf, sizeof(buf),
-        "st=%u flt=%u hall=%u cal=%u | rpm=%d tgt=%d | th=%d | ia=%d ib=%d ic=%d | id=%d iq=%d\r\n",
-        (unsigned)m->state, (unsigned)m->fault,
+        "st=%u flt=%u en=%u hall=%u cal=%u | rpm=%d tgt=%d | adc=%u,%u,%u | ia=%d ib=%d ic=%d | id=%d iq=%d\r\n",
+        (unsigned)m->state, (unsigned)m->fault, en,
         (unsigned)m->hall_code, (unsigned)m->hall_ready,
         (int)m->speed_rpm, (int)m->target_rpm,
-        (int)(m->theta_e * 57.2957795f),
+        (unsigned)m->adc_raw[0], (unsigned)m->adc_raw[1], (unsigned)m->adc_raw[2],
         (int)(m->ia * 1000.0f), (int)(m->ib * 1000.0f), (int)(m->ic * 1000.0f),
         (int)(m->id * 1000.0f), (int)(m->iq * 1000.0f));
 
-    if (n > 0) HAL_UART_Transmit(&huart6, (uint8_t *)buf, (uint16_t)n, 100);
+    if (n > 0) HAL_UART_Transmit(&huart1, (uint8_t *)buf, (uint16_t)n, 100);
 }
 
 /* ======================== 命令解析 ======================== */
@@ -78,6 +80,12 @@ static void handle_line(char *line)
 
     switch (cmd)
     {
+        case 't':
+        case 'T':
+            motor_test_en(1);
+            uart_puts("test EN_C=1 (hold)\r\n");
+            break;
+
         case 'e':
         case 'E':
             motor_enable();
@@ -118,7 +126,7 @@ static void handle_line(char *line)
 
             char buf[48];
             int n = snprintf(buf, sizeof(buf), "target=%d rpm\r\n", (int)rpm);
-            if (n > 0) HAL_UART_Transmit(&huart6, (uint8_t *)buf, (uint16_t)n, 100);
+            if (n > 0) HAL_UART_Transmit(&huart1, (uint8_t *)buf, (uint16_t)n, 100);
             break;
         }
 
@@ -135,10 +143,10 @@ static void handle_line(char *line)
 
 /* ======================== 中断回调 ======================== */
 
-/* USART6 收 1 字节 */
+/* USART1 收 1 字节 */
 void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
 {
-    if (huart->Instance != USART6) return;
+    if (huart->Instance != USART1) return;
 
     char c = (char)s_rx_byte;
 
@@ -155,7 +163,7 @@ void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
         s_line[s_len++] = c;
     }
 
-    HAL_UART_Receive_IT(&huart6, &s_rx_byte, 1);
+    HAL_UART_Receive_IT(&huart1, &s_rx_byte, 1);
 }
 
 /* 10 kHz 控制节拍 */
@@ -177,9 +185,9 @@ void app_init(void)
     HAL_TIM_Base_Start_IT(&htim6);
 
     /* 开串口接收 */
-    HAL_UART_Receive_IT(&huart6, &s_rx_byte, 1);
+    HAL_UART_Receive_IT(&huart1, &s_rx_byte, 1);
 
-    uart_puts("\r\nPipeRobot FOC v0.1\r\n");
+    uart_puts("\r\nPipeRobot F407 Ch-C FOC Test\r\n");
     uart_puts("? for help\r\n");
 }
 

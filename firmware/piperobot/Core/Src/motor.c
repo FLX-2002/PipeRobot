@@ -24,36 +24,34 @@
 #include "foc.h"
 #include "motor.h"
 
-/* ======================== 硬件绑定 ======================== */
-#define PWM_TIM         TIM1
+/* ======================== 硬件绑定 (F407_Carrier_2L Channel C) ======================== */
+#define PWM_TIM         TIM2
 #define PWM_ARR         2099u
-#define HALL_TIM        TIM3
 
 /* ======================== 电机参数 ======================== */
 #define MOTOR_PP        1           /* 极对数 */
 #define VBUS_NOM        24.0f       /* 母线电压 V（电机标称 15 V，靠 V_LIMIT 限压） */
 #define V_LIMIT         8.5f        /* 单相电压幅值上限 V（×√3 ≈ 14.7 V，不超过电机 15 V 额定电压） */
-#define I_LIMIT         0.6f        /* q 轴电流限幅 A（保护 0.44 A 额定电机及 546:1 减速箱） */
-#define I_MAX           1.2f        /* 过流保护阈值 A */
+#define I_LIMIT         0.55f       /* q 轴电流限幅 A（保护 0.44 A 额定电机及 546:1 减速箱） */
+#define I_MAX           1.5f        /* 过流保护阈值 A（电机堵转电流 2.85 A，DRV8316C OCP 8 A） */
+#define OC_TICKS        5u          /* 过流消抖：连续 5 拍（0.5 ms）超限才报故障 */
+#define RPM_RAMP_RATE   4000.0f     /* 速度指令斜坡 rpm/s（防阶跃猛拉过流） */
 
-/* 电流采样：DRV8316C RGAIN 悬空 → 0.3 V/A，12 位 ADC，3.3V 参考 */
-#define I_LSB_A         0.0026855f  /* A / LSB */
+/* 电流采样：SimpleFOC Mini V2 的 DRV8316C GAIN 接 GND → 0.15 V/A，12 位 ADC，3.3V 参考 */
+#define I_LSB_A         0.0053711f  /* A / LSB (3.3 / 4096 / 0.15) */
 #define I_ZERO_LSB      2048.0f     /* 双向零点（VREF/2） */
 
 /* ======================== 时间常数 ======================== */
 #define DT              0.0001f     /* 10 kHz */
 #define ALIGN_TIME      0.30f       /* 对齐时长 s */
-#define ALIGN_V         2.2f        /* 对齐电压 V（5.27 Ω 下约 0.42 A，确保带减速箱能拖动） */
+#define ALIGN_V         1.6f        /* 对齐电压 V（5.27 Ω 下约 0.60 A 实际值，确保带减速箱能拖动） */
 #define OL_ACCEL        100.0f      /* 开环加速度 rad/s² */
 #define OL_TARGET_W     60.0f       /* 开环目标电角速度 rad/s（≈573 rpm） */
+#define WAKE_BLANK_TIME 0.10f       /* EN 拉高后等 DRV8316C 唤醒稳定的消隐时间 s */
 #define STALL_TIME      0.30f       /* 堵转判定：电流顶限且这么久没有 Hall 边沿 s */
 
 /* Hall 超时：超过这么久没有新边沿就认为转速为 0（0.6 s ≈ 机械 17 rpm 以下） */
 #define HALL_TIMEOUT    0.60f
-#define HALL_PERIOD_MAX 60000u      /* 计数（×10 µs = 600 ms），须小于 TIM3 计满 65535 */
-
-/* 每 1 个 TIM3 计数（10 µs）对应多少电角速度： (π/3) / 10e-6 */
-#define HALL_W_PER_TICK 104719.755f
 
 /* ======================== 全局数据 ======================== */
 motor_t g_motor;
@@ -70,15 +68,21 @@ static uint32_t s_hall_cnt[8];
 static uint8_t s_hall_ready;
 
 /* Hall 边沿跟踪（软件） */
-static uint8_t s_last_code;     /* 上一拍的 Hall 码 */
+static uint8_t s_hall_prev_raw; /* 上一拍 Hall 原始码（2 拍消抖用） */
+static uint8_t s_hall_stable;   /* 消抖后的稳定 Hall 码 */
+static uint8_t s_last_code;     /* 上一次接受的 Hall 码 */
 static int8_t  s_dir = 1;       /* 最近一次边沿的方向 +1/-1 */
 static uint8_t s_edge_run;      /* 连续有效边沿数，≥2 时 CCR1 才可信 */
 static float   s_no_edge_t;     /* 距上一个边沿的时间 s */
+static float   s_sector_period; /* 上一个扇区的持续时间 s */
 
 static float s_timer;           /* 状态机计时 */
 static float s_ol_theta;        /* 开环角度 */
 static float s_ol_omega;        /* 开环电角速度 */
+static float s_rpm_cmd;         /* 斜坡后的内部速度指令 rpm */
 static float s_stall_timer;
+static float s_wake_timer;
+static uint8_t s_oc_cnt;        /* 连续过流拍数 */
 
 /* ======================== 底层工具 ======================== */
 
@@ -89,15 +93,14 @@ static void dwt_init(void)
     DWT->CTRL |= DWT_CTRL_CYCCNTENA_Msk;
 }
 
-/* 读 Hall 原始码：PA6=H1, PA7=H2, PB0=H3 */
+/* 读 Hall 原始码：PG6=H1, PG7=H2, PG8=H3 (J_HALL_C) */
 static inline uint8_t hall_read(void)
 {
-    uint32_t pa = GPIOA->IDR;
-    uint32_t pb = GPIOB->IDR;
+    uint32_t pg = GPIOG->IDR;
     uint8_t code = 0;
-    if (pa & GPIO_PIN_6) code |= 0x01u;
-    if (pa & GPIO_PIN_7) code |= 0x02u;
-    if (pb & GPIO_PIN_0) code |= 0x04u;
+    if (pg & GPIO_PIN_6) code |= 0x01u;
+    if (pg & GPIO_PIN_7) code |= 0x02u;
+    if (pg & GPIO_PIN_8) code |= 0x04u;
     return code;
 }
 
@@ -113,35 +116,49 @@ static void hall_track(uint8_t code)
 
     if (now_ok && last_ok && code != s_last_code)
     {
-        if (s_hall_ready)
+        /* 最小扇区周期 0.5 ms（对应 20,000 rpm），滤掉开关噪声导致的假边沿 */
+        if (s_no_edge_t >= 0.0005f)
         {
-            float d = foc_wrap(s_hall_center[code] - s_hall_center[s_last_code]);
-            s_dir = (d >= 0.0f) ? 1 : -1;
-        }
-        else
-        {
-            s_dir = 1;
-        }
+            if (s_hall_ready)
+            {
+                float d = foc_wrap(s_hall_center[code] - s_hall_center[s_last_code]);
+                s_dir = (d >= 0.0f) ? 1 : -1;
+            }
+            else
+            {
+                s_dir = 1;
+            }
 
-        g_motor.hall_edges += s_dir;
-        if (s_edge_run < 255u) s_edge_run++;
-        s_no_edge_t = 0.0f;
+            s_sector_period = s_no_edge_t;
+            g_motor.hall_edges += s_dir;
+            if (s_edge_run < 255u) s_edge_run++;
+            s_no_edge_t = 0.0f;
+            s_last_code = code;
+        }
+        else if (s_no_edge_t < 10.0f)
+        {
+            s_no_edge_t += DT;
+        }
     }
     else
     {
         if (s_no_edge_t < 10.0f) s_no_edge_t += DT;
-        if (s_no_edge_t > HALL_TIMEOUT) s_edge_run = 0u;
+        if (s_no_edge_t > HALL_TIMEOUT)
+        {
+            s_edge_run = 0u;
+            s_sector_period = 0.0f;
+        }
+        if (now_ok && !last_ok) s_last_code = code;
     }
-
-    if (now_ok) s_last_code = code;
 }
 
-/* Hall 是否在转（有新鲜的边沿，且 CCR1 是有效周期） */
+/* Hall 是否在转（有新鲜的边沿，且上一扇区周期有效） */
 static inline uint8_t hall_moving(void)
 {
-    if (s_edge_run < 2u || s_no_edge_t > HALL_TIMEOUT) return 0u;
-    uint32_t period = HALL_TIM->CCR1;
-    return (period != 0u && period <= HALL_PERIOD_MAX) ? 1u : 0u;
+    return (s_edge_run >= 2u &&
+            s_no_edge_t <= HALL_TIMEOUT &&
+            s_sector_period > 0.0f &&
+            s_sector_period <= HALL_TIMEOUT) ? 1u : 0u;
 }
 
 /* 电角速度 rad/s，带方向 */
@@ -150,11 +167,8 @@ static float hall_omega(void)
     if (!hall_moving()) return 0.0f;
 
     /* 本扇区已经比上个扇区还久了，说明在减速，用已过时间估算 */
-    uint32_t period  = HALL_TIM->CCR1;
-    uint32_t elapsed = HALL_TIM->CNT;
-    if (elapsed > period) period = elapsed;
-
-    return (float)s_dir * HALL_W_PER_TICK / (float)period;
+    float p = (s_no_edge_t > s_sector_period) ? s_no_edge_t : s_sector_period;
+    return (float)s_dir * (FOC_PI / 3.0f) / p;
 }
 
 /* 由 Hall 插值出当前电角度 */
@@ -166,11 +180,8 @@ static float hall_angle(uint8_t code)
     if (!hall_moving()) return foc_wrap(theta);
 
     /* 正转从扇区起点（中心 -30°）往前推，反转从中心 +30° 往回推 */
-    uint32_t period  = HALL_TIM->CCR1;
-    uint32_t elapsed = HALL_TIM->CNT;
-    if (elapsed > period) elapsed = period;      /* 没有新边沿，夹在本扇区末尾 */
-
-    float advance = (FOC_PI / 3.0f) * (float)elapsed / (float)period;
+    float el = (s_no_edge_t < s_sector_period) ? s_no_edge_t : s_sector_period;
+    float advance = (FOC_PI / 3.0f) * el / s_sector_period;
     theta += (float)s_dir * (advance - FOC_PI / 6.0f);
     return foc_wrap(theta);
 }
@@ -203,6 +214,7 @@ static void motor_fault(uint8_t code)
 {
     g_motor.fault |= code;
     g_motor.state = MOTOR_FAULT;
+    HAL_GPIO_WritePin(NSLEEP_GPIO_Port, NSLEEP_Pin, GPIO_PIN_RESET);
     pwm_zero();
     pi_reset(&s_speed_pi);
     pi_reset(&s_id_pi);
@@ -211,14 +223,26 @@ static void motor_fault(uint8_t code)
 
 static void motor_protect(void)
 {
-    /* 驱动板硬件报错（过流/过温/欠压） */
-    if (HAL_GPIO_ReadPin(NFAULT_GPIO_Port, NFAULT_Pin) == GPIO_PIN_RESET)
+    /* SimpleFOC Mini V2 2x5P header does not expose nFAULT; PE3 is EN_D (pulled low).
+     * Keep software overcurrent and stall protection active. */
+
+    /* 待机/故障时驱动休眠，SOA/B/C 不是 1.65V 零点，不做过流判断 */
+    if (g_motor.state == MOTOR_IDLE || g_motor.state == MOTOR_FAULT)
     {
-        motor_fault(FAULT_NFAULT);
+        s_stall_timer = 0.0f;
+        s_oc_cnt = 0u;
         return;
     }
 
-    /* 软件过流 */
+    /* EN 拉高后等驱动芯片 AVDD 与电流采样偏置建立完成 */
+    if (s_wake_timer < WAKE_BLANK_TIME)
+    {
+        s_wake_timer += DT;
+        s_oc_cnt = 0u;
+        return;
+    }
+
+    /* 软件过流（连续 OC_TICKS 拍超限才触发，避开单拍噪声毛刺） */
     float ia = g_motor.ia, ib = g_motor.ib, ic = g_motor.ic;
     float m = ia < 0.0f ? -ia : ia;
     float t = ib < 0.0f ? -ib : ib;
@@ -228,8 +252,15 @@ static void motor_protect(void)
 
     if (m > I_MAX)
     {
-        motor_fault(FAULT_OVERCUR);
-        return;
+        if (++s_oc_cnt >= OC_TICKS)
+        {
+            motor_fault(FAULT_OVERCUR);
+            return;
+        }
+    }
+    else
+    {
+        s_oc_cnt = 0u;
     }
 
     /* 堵转：闭环运行中，电流顶到限幅后连续 STALL_TIME 没有任何 Hall 边沿。
@@ -294,8 +325,8 @@ static void do_openloop(void)
     s_ol_theta += s_ol_omega * DT;
     if (s_ol_theta >= FOC_2PI) s_ol_theta -= FOC_2PI;
 
-    /* 边转边标定：对每个 Hall 码累计它出现过的角度的圆均值 */
-    uint8_t code = hall_read();
+    /* 边转边标定：对每个 Hall 码（已消抖）累计它出现过的角度的圆均值 */
+    uint8_t code = g_motor.hall_code;
     if (code >= 1u && code <= 6u)
     {
         s_hall_sin[code] += foc_sin(s_ol_theta);
@@ -331,6 +362,7 @@ static void do_openloop(void)
             pi_reset(&s_speed_pi);
             pi_reset(&s_id_pi);
             pi_reset(&s_iq_pi);
+            s_rpm_cmd = g_motor.speed_rpm;
             g_motor.state = MOTOR_CLOSED;
         }
         else
@@ -349,7 +381,7 @@ static void do_openloop(void)
 
 static void do_closed(void)
 {
-    uint8_t code = hall_read();
+    uint8_t code = g_motor.hall_code;
     if (code < 1u || code > 6u)
     {
         /* Hall 信号丢了，退回开环保命 */
@@ -371,9 +403,16 @@ static void do_closed(void)
     foc_clarke(g_motor.ia, g_motor.ib, g_motor.ic, &alpha, &beta);
     foc_park(alpha, beta, theta, &g_motor.id, &g_motor.iq);
 
+    /* 速度斜坡：限制内部指令每秒变化率，避免阶跃猛拉过流 */
+    float max_step = RPM_RAMP_RATE * DT;
+    float err_cmd = g_motor.target_rpm - s_rpm_cmd;
+    if (err_cmd >  max_step) err_cmd =  max_step;
+    if (err_cmd < -max_step) err_cmd = -max_step;
+    s_rpm_cmd += err_cmd;
+
     /* 速度环 → q 轴电流指令 */
     g_motor.iq_ref = pi_step(&s_speed_pi,
-                             g_motor.target_rpm - g_motor.speed_rpm,
+                             s_rpm_cmd - g_motor.speed_rpm,
                              DT);
 
     /* 电流环 */
@@ -418,25 +457,30 @@ void motor_init(void)
         s_hall_cnt[i]    = 0u;
     }
 
-    /* 电流环：按新电机 R=5.27Ω / L=300µH 等比例调整 */
-    pi_init(&s_iq_pi,    1.80f, 9500.0f, -V_LIMIT, V_LIMIT);
-    pi_init(&s_id_pi,    1.80f, 9500.0f, -V_LIMIT, V_LIMIT);
-    /* 速度环：输出是 q 轴电流指令，单位 A/rpm */
-    pi_init(&s_speed_pi, 0.004f, 0.06f, -I_LIMIT, I_LIMIT);
+    /* 电流环：按新电机 R=5.27Ω / L=300µH 及真实 0.15 V/A 增益调整 */
+    pi_init(&s_iq_pi,    0.90f, 4500.0f, -V_LIMIT, V_LIMIT);
+    pi_init(&s_id_pi,    0.90f, 4500.0f, -V_LIMIT, V_LIMIT);
+    /* 速度环：输出是 q 轴电流指令，单位 A/rpm（适配低转动惯量 22mm 空心杯 + 6 步 Hall 测速） */
+    pi_init(&s_speed_pi, 0.00015f, 0.0020f, -I_LIMIT, I_LIMIT);
 
-    /* 启动 PWM 四个通道：CH1~CH3 驱动，CH4 只负责给 ADC 发触发 */
-    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_1);
-    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_2);
-    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_3);
-    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_4);
+    /* 启动 TIM2 PWM 四个通道：CH1~CH3 驱动，CH4 内部产生 OC4REF/TRGO 给 ADC1 触发 */
+    HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_1);
+    HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2);
+    HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_3);
+    HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_4);
 
-    /* 启动 Hall 捕获 */
-    HAL_TIMEx_HallSensor_Start(&htim3);
-    s_last_code = hall_read();
-    s_edge_run  = 0u;
-    s_no_edge_t = HALL_TIMEOUT + DT;
+    /* 软件 Hall 跟踪初始状态（PG6/PG7/PG8） */
+    s_hall_prev_raw = hall_read();
+    s_hall_stable   = s_hall_prev_raw;
+    s_last_code     = s_hall_stable;
+    s_edge_run      = 0u;
+    s_no_edge_t     = HALL_TIMEOUT + DT;
+    s_sector_period = 0.0f;
+    s_wake_timer    = 0.0f;
+    s_rpm_cmd       = 0.0f;
+    s_oc_cnt        = 0u;
 
-    /* 启动 ADC1 注入组，之后每次 TIM1_CH4 上升沿自动采一轮 */
+    /* 启动 ADC1 注入组，之后每次 TIM2_TRGO (OC4REF) 上升沿自动采一轮 */
     HAL_ADCEx_InjectedStart(&hadc1);
 
     pwm_zero();
@@ -454,10 +498,14 @@ void motor_enable(void)
 
     s_timer = 0.0f;
     s_stall_timer = 0.0f;
+    s_wake_timer = 0.0f;
+    s_rpm_cmd = 0.0f;
+    s_oc_cnt = 0u;
     pi_reset(&s_speed_pi);
     pi_reset(&s_id_pi);
     pi_reset(&s_iq_pi);
 
+    g_motor.speed_rpm = 0.0f;
     g_motor.iq_ref = 0.0f;
     g_motor.hall_ready = s_hall_ready;
 
@@ -472,6 +520,9 @@ void motor_disable(void)
     g_motor.state = MOTOR_IDLE;
     g_motor.speed_rpm = 0.0f;
     g_motor.iq_ref = 0.0f;
+    s_rpm_cmd = 0.0f;
+    s_wake_timer = 0.0f;
+    s_oc_cnt = 0u;
     pi_reset(&s_speed_pi);
     pi_reset(&s_id_pi);
     pi_reset(&s_iq_pi);
@@ -488,6 +539,7 @@ void motor_clear_fault(void)
 {
     g_motor.fault = FAULT_NONE;
     s_stall_timer = 0.0f;
+    s_oc_cnt = 0u;
     if (g_motor.state == MOTOR_FAULT) g_motor.state = MOTOR_IDLE;
 }
 
@@ -498,22 +550,48 @@ void motor_calib_enable(void)
     g_motor.hall_ready = 0u;
 }
 
+void motor_test_en(uint8_t on)
+{
+    g_motor.state = MOTOR_IDLE;
+    g_motor.fault = FAULT_NONE;
+    g_motor.speed_rpm = 0.0f;
+    g_motor.iq_ref = 0.0f;
+    s_rpm_cmd = 0.0f;
+    s_wake_timer = 0.0f;
+    s_stall_timer = 0.0f;
+    s_oc_cnt = 0u;
+    pi_reset(&s_speed_pi);
+    pi_reset(&s_id_pi);
+    pi_reset(&s_iq_pi);
+    pwm_zero();
+    HAL_GPIO_WritePin(NSLEEP_GPIO_Port, NSLEEP_Pin,
+                      on ? GPIO_PIN_SET : GPIO_PIN_RESET);
+}
+
 /**
   * @brief  10 kHz 控制环，从 TIM6 中断里调
   */
 void motor_update(void)
 {
-    /* 采样三相电流（注入组由 TIM1_CH4 硬件触发，这里只是取结果） */
-    g_motor.ia = adc_current(ADC1->JDR1);
-    g_motor.ib = adc_current(ADC1->JDR2);
-    g_motor.ic = adc_current(ADC1->JDR3);
+    /* 采样三相电流（注入组由 TIM2_TRGO 硬件触发，这里只是取结果） */
+    g_motor.adc_raw[0] = (uint16_t)ADC1->JDR1;
+    g_motor.adc_raw[1] = (uint16_t)ADC1->JDR2;
+    g_motor.adc_raw[2] = (uint16_t)ADC1->JDR3;
+    g_motor.ia = adc_current(g_motor.adc_raw[0]);
+    g_motor.ib = adc_current(g_motor.adc_raw[1]);
+    g_motor.ic = adc_current(g_motor.adc_raw[2]);
 
-    g_motor.hall_code = hall_read();
+    /* Hall 2 拍消抖（过滤 PWM 开关耦合毛刺） */
+    uint8_t raw_h = hall_read();
+    if (raw_h == s_hall_prev_raw) s_hall_stable = raw_h;
+    s_hall_prev_raw = raw_h;
+    g_motor.hall_code = s_hall_stable;
     hall_track(g_motor.hall_code);
 
-    /* 转速：电角速度 → 机械 rpm（带方向，停转后自动归零） */
+    /* 转速：电角速度 → 机械 rpm（带方向，10 ms 一阶低通，停转后自动归零） */
     float w_e = hall_omega();
-    g_motor.speed_rpm = w_e * (60.0f / FOC_2PI) / (float)MOTOR_PP;
+    float raw_rpm = w_e * (60.0f / FOC_2PI) / (float)MOTOR_PP;
+    g_motor.speed_rpm += (raw_rpm - g_motor.speed_rpm) * 0.01f;
 
     motor_protect();
     if (g_motor.state == MOTOR_FAULT) { pwm_zero(); return; }

@@ -57,10 +57,12 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define NFAULT_Pin GPIO_PIN_3
-#define NFAULT_GPIO_Port GPIOE
-#define NSLEEP_Pin GPIO_PIN_0
+#define NSLEEP_Pin GPIO_PIN_2
 #define NSLEEP_GPIO_Port GPIOE
+#define HALL1_C_Pin GPIO_PIN_6
+#define HALL2_C_Pin GPIO_PIN_7
+#define HALL3_C_Pin GPIO_PIN_8
+#define HALL_C_GPIO_Port GPIOG
 
 /* USER CODE BEGIN Private defines */
 
