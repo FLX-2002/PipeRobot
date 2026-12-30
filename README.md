@@ -120,7 +120,7 @@ python -m pip install pillow   # 仅在运行 render_assembly_map.py 时需要
 - **电机与保护**：
   - 行走（A/B/C 路）：鸣志 `ECU22032H24-S003 + PG22M-0546`（15 V 额定、545.84:1、2 极 / `PP=1`、额定 `2 N·m / 0.44 A`）；24 V 母线供电，`PF6` 电压采样，固件 `V_LIMIT = 8.5 V` 限压保护
   - 撑开丝杠（D 路）：鸣志 `ECU30064H24-S102 + M24-1024 + PG32M-0103`（24 V、102.84:1、`5 N·m / 2.74 A`、`0.4 Ω / 95.8 µH`、1024 线差分编码器接 `J_ENC_D / TIM4`）；须单独用低对齐电压（`0.25–0.35 V`）并限流 `≤ 2.2–2.5 A`
-- **外设接口**：4 路 Hall（`4.7 kΩ` 上拉）、D 路差分编码器（`TIM4`）、`CAN1`、`SPI2`、`USART1` 调试串口（`115200 8N1`）
+- **外设接口**：3 路 Hall（A/B/C，`4.7 kΩ` 上拉）、D 路差分编码器（`AM26LV32IDR` → `TIM4`）、板载 `CAN1`（`SN65HVD230DR`）与 `USART1` 调试串口（`115200 8N1`）
 - **历史方案归档**：[`hardware/BLDC_3Motor_FOC_Driver/`](hardware/BLDC_3Motor_FOC_Driver/)（早期 4 层板，保留原理图 PDF、Gerber、BOM、CPL）
 
 <p align="center">
