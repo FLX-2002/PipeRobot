@@ -1,0 +1,4 @@
+{
+  "name": "pcb-rules",
+  "description": "Global pre-drawing rules (schematic & PCB), milestone review gate hook, and incremental diff helper for EasyEDA / PCB workflows."
+}

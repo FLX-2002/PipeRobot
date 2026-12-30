@@ -1,0 +1,16 @@
+{
+  "pcb-milestone-gate": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/review_gate.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
