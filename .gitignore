@@ -7,4 +7,5 @@ __pycache__/
 .agents/plugins/pcb-rules/state/
 hardware/*/装配图/_crop*.png
 hardware/*/work/assembly/*.err
+hardware/*/work/_tmp_*
 演示视频.mp4

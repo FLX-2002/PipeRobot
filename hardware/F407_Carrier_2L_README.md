@@ -32,6 +32,7 @@
 
 ## 3. 目录说明
 
+- `output/`：完整导出制造包（`PipeRobot_F407_Carrier_2L.epro2`、`Schematic.pdf`、`BOM.csv`、`CPL.csv`、`Gerber.zip`）。
 - `装配图/`：由 EasyEDA 现场回读数据生成的顶面/分区贴片位号图、`位号总表.csv` 与 `贴片位号清单.md`。
 - `tools/`：装配图与位号清单生成脚本。
 - `work/`：原理图/PCB 自动化布局布线脚本、中间快照与 DRC/DFM 检查记录。

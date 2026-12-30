@@ -147,22 +147,23 @@ docs/
   ├── 02_目标验收表.md             赛事目标验收表与证据索引
   ├── 03_测试案例与复现.md         可运行测试案例与实测输出
   ├── 04_模型验证记录.md           模型兼容性验证记录（Google Gemini Neon）
+  ├── evidence/                    可复现 CLI 验证输出日志（JSON）
   └── _archive/                    历史方案版本归档（v0.2 / v1.0）
 firmware/piperobot/                STM32F407 固件（CubeMX + Makefile + EIDE）
 hardware/
-  ├── F407_Carrier_2L/             现行 2 层四电机载板（脚本、review/review_v2 快照、装配图）
-  └── BLDC_3Motor_FOC_Driver/      早期 4 层三电机驱动板（归档，含原理图/BOM/CPL）
+  ├── F407_Carrier_2L/             现行 2 层四电机载板（output 制造包、脚本、review 快照、装配图）
+  └── BLDC_3Motor_FOC_Driver/      早期 4 层三电机驱动板（归档，含原理图/BOM/CPL/Gerber）
 ```
 
 ---
 
 ## 8. 当前进度与待完善项
 
-- ✅ `pcb-rules` 插件（画前红线、`schematic-tidy`、`pcb-pre-production-review`、`review_gate.py`、`diff_baseline.py`）已完成并跑通 4 个可复现测试案例
-- ✅ `F407_Carrier_2L` 完成两轮审校（`review_v2/pcb_drc.json` 零违例）、打样回板与供电验证
+- ✅ `pcb-rules` 插件（画前红线、`schematic-tidy`、`pcb-pre-production-review`、`review_gate.py`、`diff_baseline.py`）已完成并跑通 4 个可复现测试案例（原始 JSON 输出归档于 [`docs/evidence/`](docs/evidence/)）
+- ✅ `F407_Carrier_2L` 完成两轮审校（`review_v2/pcb_drc.json` 零违例）、打样回板、供电验证，并已导出完整制造包（[`hardware/F407_Carrier_2L/output/`](hardware/F407_Carrier_2L/output/)：`.epro2` / 原理图 PDF / `BOM.csv` / `CPL.csv` / `Gerber.zip`）
 - ✅ C 路单电机 Hall FOC 闭环实测跑通（`0 / 2000 / 8000 rpm`）
 - ✅ `BLDC_3Motor_FOC_Driver`（AI 辅助设计的 4 层一体化对比方案）已归档完整制造文件（含 `.epro2` / 原理图 PDF / BOM / CPL / Gerber）
-- 🟡 **赛事材料收尾**：已记录模型 `Google / Gemini Neon` 与 `AI Agent 赛道`；**待补**正式演示视频链接（带 `#嘉立创EDA AI生态热身赛`），以及可选补导 `F407_Carrier_2L` 制造包（`.epro2` / BOM / CPL / 原理图 PDF / Gerber）
+- 🟡 **赛事材料收尾**：已记录模型 `Google / Gemini Neon` 与 `AI Agent 赛道`（原始 CLI 验证日志已归档）；**待补**正式演示视频链接（带 `#嘉立创EDA AI生态热身赛`），可选补 1 张 `Gemini Neon` 界面调用截图
 - ⬜ **整机后续开发**：A / B / D 通道与 `TIM4` / `CAN1` / `SPI2` 验证、4 路并行 FOC 整合与树莓派上位机联调
 
 ---

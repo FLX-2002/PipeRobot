@@ -1,0 +1,42 @@
+{
+  "kind": "pcb",
+  "tier": "full",
+  "changed_components": [],
+  "changed_nets": [
+    "+5V",
+    "CS1_A",
+    "CS1_B_RAW",
+    "CS1_C",
+    "CS1_C_RAW",
+    "CS1_D",
+    "CS1_D_RAW",
+    "CS2_A",
+    "CS2_C",
+    "CS2_D_RAW",
+    "CS3_A",
+    "GND",
+    "HALL2_A",
+    "HALL3_A",
+    "HALL3_B",
+    "PWM_U_B",
+    "PWM_U_C",
+    "PWM_W_A",
+    "PWM_W_C"
+  ],
+  "changed_lines": 129,
+  "changed_vias": 16,
+  "changed_pours": 0,
+  "affected_bbox_mil": [
+    145.0,
+    845.0,
+    3471.0,
+    4070.0
+  ],
+  "reasons": [
+    "变动网络 19 > 5",
+    "变动走线段 129 > 60"
+  ],
+  "project": "PipeRobot",
+  "baseline_exists": true,
+  "baseline": "hardware\\F407_Carrier_2L\\work\\review\\pcb.json"
+}

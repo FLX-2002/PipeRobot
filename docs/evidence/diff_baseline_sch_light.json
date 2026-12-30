@@ -1,0 +1,13 @@
+{
+  "kind": "sch",
+  "tier": "light",
+  "changed_components": [],
+  "changed_nets": [],
+  "affected_bbox_mil": null,
+  "reasons": [
+    "0 电气/引脚/型号变化（纯版面/文字/注解整理）"
+  ],
+  "project": "PipeRobot",
+  "baseline_exists": true,
+  "baseline": "hardware\\F407_Carrier_2L\\work\\review\\sch_3fbf7a910a2428c3.json"
+}
